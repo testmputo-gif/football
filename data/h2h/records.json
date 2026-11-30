@@ -1061,12 +1061,12 @@
       "avg_cards": 0.0
     },
     "team_79_dsc_arminia_bielefeld_team_79_spvgg_greuther_f_rth": {
-      "matches_played": 2,
+      "matches_played": 3,
       "home_wins": 0,
       "away_wins": 2,
-      "draws": 0,
-      "avg_goals": 3.5,
-      "btts_rate": 1.0,
+      "draws": 1,
+      "avg_goals": 2.333,
+      "btts_rate": 0.667,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -2601,22 +2601,22 @@
       "avg_cards": 0.0
     },
     "team_78_fc_augsburg_team_78_tsg_hoffenheim": {
-      "matches_played": 2,
-      "home_wins": 0,
+      "matches_played": 3,
+      "home_wins": 1,
       "away_wins": 1,
       "draws": 1,
-      "avg_goals": 3.5,
-      "btts_rate": 0.5,
+      "avg_goals": 3.667,
+      "btts_rate": 0.333,
       "avg_corners": null,
       "avg_cards": 0.0
     },
     "team_78_bayer_04_leverkusen_team_78_borussia_dortmund": {
-      "matches_played": 2,
-      "home_wins": 1,
+      "matches_played": 3,
+      "home_wins": 2,
       "away_wins": 1,
       "draws": 0,
-      "avg_goals": 2.0,
-      "btts_rate": 0.5,
+      "avg_goals": 2.333,
+      "btts_rate": 0.667,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -3341,12 +3341,12 @@
       "avg_cards": 0.0
     },
     "team_78_rb_leipzig_team_78_sc_freiburg": {
-      "matches_played": 2,
+      "matches_played": 3,
       "home_wins": 1,
       "away_wins": 1,
-      "draws": 0,
-      "avg_goals": 3.5,
-      "btts_rate": 0.5,
+      "draws": 1,
+      "avg_goals": 3.667,
+      "btts_rate": 0.667,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -5590,12 +5590,52 @@
       "avg_corners": null,
       "avg_cards": 0.0
     },
+    "team_71_athletico_pr_team_71_mirassol": {
+      "matches_played": 2,
+      "home_wins": 1,
+      "away_wins": 1,
+      "draws": 0,
+      "avg_goals": 2.0,
+      "btts_rate": 0.0,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
+    "team_71_coritiba_team_71_flamengo": {
+      "matches_played": 2,
+      "home_wins": 0,
+      "away_wins": 1,
+      "draws": 1,
+      "avg_goals": 3.5,
+      "btts_rate": 0.5,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
     "team_71_bahia_team_71_botafogo": {
       "matches_played": 2,
       "home_wins": 2,
       "away_wins": 0,
       "draws": 0,
       "avg_goals": 3.0,
+      "btts_rate": 1.0,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
+    "team_71_corinthians_team_71_gr_mio": {
+      "matches_played": 2,
+      "home_wins": 2,
+      "away_wins": 0,
+      "draws": 0,
+      "avg_goals": 4.0,
+      "btts_rate": 1.0,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
+    "team_71_santos_team_71_vit_ria": {
+      "matches_played": 2,
+      "home_wins": 2,
+      "away_wins": 0,
+      "draws": 0,
+      "avg_goals": 4.5,
       "btts_rate": 1.0,
       "avg_corners": null,
       "avg_cards": 0.0
@@ -5630,12 +5670,32 @@
       "avg_corners": null,
       "avg_cards": 0.0
     },
+    "team_71_internacional_team_71_red_bull_bragantino": {
+      "matches_played": 2,
+      "home_wins": 1,
+      "away_wins": 1,
+      "draws": 0,
+      "avg_goals": 2.5,
+      "btts_rate": 0.5,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
     "team_71_chapecoense_team_71_palmeiras": {
       "matches_played": 2,
       "home_wins": 1,
       "away_wins": 1,
       "draws": 0,
       "avg_goals": 2.0,
+      "btts_rate": 0.0,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
+    "team_71_atl_tico_mg_team_71_vasco_da_gama": {
+      "matches_played": 2,
+      "home_wins": 1,
+      "away_wins": 1,
+      "draws": 0,
+      "avg_goals": 1.5,
       "btts_rate": 0.0,
       "avg_corners": null,
       "avg_cards": 0.0
@@ -5720,6 +5780,16 @@
       "avg_corners": null,
       "avg_cards": 0.0
     },
+    "team_113_bk_h_cken_team_113_djurg_rden": {
+      "matches_played": 2,
+      "home_wins": 0,
+      "away_wins": 2,
+      "draws": 0,
+      "avg_goals": 3.5,
+      "btts_rate": 0.5,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
     "team_103_aalesund_team_103_molde": {
       "matches_played": 2,
       "home_wins": 1,
@@ -5777,6 +5847,16 @@
       "draws": 0,
       "avg_goals": 4.0,
       "btts_rate": 0.0,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
+    "team_113_gais_team_113_if_elfsborg": {
+      "matches_played": 2,
+      "home_wins": 1,
+      "away_wins": 0,
+      "draws": 1,
+      "avg_goals": 1.5,
+      "btts_rate": 0.5,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -6080,6 +6160,16 @@
       "avg_corners": null,
       "avg_cards": 0.0
     },
+    "team_113_ifk_g_teborg_team_113_ik_sirius": {
+      "matches_played": 2,
+      "home_wins": 0,
+      "away_wins": 2,
+      "draws": 0,
+      "avg_goals": 3.0,
+      "btts_rate": 0.5,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
     "team_103_sk_brann_team_103_v_lerenga": {
       "matches_played": 2,
       "home_wins": 0,
@@ -6187,6 +6277,16 @@
       "draws": 1,
       "avg_goals": 2.5,
       "btts_rate": 0.5,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
+    "team_113_if_brommapojkarna_team_113_malm_ff": {
+      "matches_played": 2,
+      "home_wins": 0,
+      "away_wins": 1,
+      "draws": 1,
+      "avg_goals": 2.5,
+      "btts_rate": 1.0,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -6380,6 +6480,16 @@
       "avg_corners": null,
       "avg_cards": 0.0
     },
+    "team_179_celtic_team_179_heart_of_midlothian": {
+      "matches_played": 2,
+      "home_wins": 1,
+      "away_wins": 1,
+      "draws": 0,
+      "avg_goals": 6.0,
+      "btts_rate": 1.0,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
     "team_253_d_c_united_team_253_fc_cincinnati": {
       "matches_played": 2,
       "home_wins": 0,
@@ -6411,12 +6521,12 @@
       "avg_cards": 0.0
     },
     "team_262_cruz_azul_team_262_le_n": {
-      "matches_played": 2,
+      "matches_played": 3,
       "home_wins": 2,
       "away_wins": 0,
-      "draws": 0,
-      "avg_goals": 3.5,
-      "btts_rate": 0.5,
+      "draws": 1,
+      "avg_goals": 3.667,
+      "btts_rate": 0.667,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -6459,7 +6569,17 @@
       "btts_rate": 0.5,
       "avg_corners": null,
       "avg_cards": 0.0
+    },
+    "team_262_guadalajara_team_262_pachuca": {
+      "matches_played": 2,
+      "home_wins": 1,
+      "away_wins": 1,
+      "draws": 0,
+      "avg_goals": 4.0,
+      "btts_rate": 1.0,
+      "avg_corners": null,
+      "avg_cards": 0.0
     }
   },
-  "last_updated": "2026-11-29T13:02:51.323093"
+  "last_updated": "2026-11-30T15:01:33.186493"
 }

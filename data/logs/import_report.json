@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-29T13:02:51.132329+00:00",
-  "total_history": 4092,
-  "total_upcoming": 814,
-  "new_history": 73,
-  "leagues_covered": 20,
+  "generated_at": "2026-11-30T15:01:33.054961+00:00",
+  "total_history": 4155,
+  "total_upcoming": 757,
+  "new_history": 63,
+  "leagues_covered": 19,
   "sources": [
     {
       "source": "openligadb",
       "fixtures": 0,
-      "history": 9,
+      "history": 6,
       "leagues": [
         "Bundesliga",
         "2. Bundesliga"
@@ -28,8 +28,8 @@
     },
     {
       "source": "espn",
-      "fixtures": 52,
-      "history": 64,
+      "fixtures": 13,
+      "history": 57,
       "leagues": [
         "Premier League",
         "Championship",
@@ -39,14 +39,12 @@
         "Ligue 1",
         "Eredivisie",
         "Primeira Liga",
-        "MLS",
         "Brasileirao",
         "Argentine Primera",
-        "J1 League",
         "Turkey Super Lig",
+        "Allsvenskan",
         "Eliteserien",
         "Liga MX",
-        "A-League",
         "Scottish Prem",
         "Greek Super League"
       ],
@@ -63,29 +61,28 @@
     }
   ],
   "upcoming_by_league": {
-    "Bundesliga": 251,
-    "2. Bundesliga": 228,
-    "Championship": 37,
-    "Premier League": 35,
-    "La Liga": 27,
-    "Serie A": 24,
-    "Eredivisie": 22,
-    "Eliteserien": 22,
-    "Turkey Super Lig": 21,
-    "Ligue 1": 21,
-    "Primeira Liga": 21,
+    "Bundesliga": 247,
+    "2. Bundesliga": 219,
+    "Championship": 36,
+    "Premier League": 30,
+    "La Liga": 24,
+    "Serie A": 22,
+    "Turkey Super Lig": 20,
+    "Primeira Liga": 20,
     "J1 League": 20,
-    "Scottish Prem": 17,
-    "Greek Super League": 17,
-    "Brasileirao": 16,
+    "Ligue 1": 18,
+    "Eliteserien": 17,
+    "Eredivisie": 17,
+    "Scottish Prem": 16,
+    "Greek Super League": 14,
     "MLS": 12,
+    "Brasileirao": 10,
     "A-League": 9,
-    "Allsvenskan": 8,
-    "Argentine Primera": 4,
-    "Liga MX": 2
+    "Liga MX": 4,
+    "Argentine Primera": 2
   },
   "upcoming_by_source": {
-    "espn": 350,
-    "openligadb": 464
+    "espn": 305,
+    "openligadb": 452
   }
 }
