@@ -1,18 +1,15 @@
 {
-  "generated_at": "2026-11-30T15:01:33.054961+00:00",
-  "total_history": 4155,
+  "generated_at": "2026-12-01T22:21:50.268912+00:00",
+  "total_history": 4164,
   "total_upcoming": 757,
-  "new_history": 63,
+  "new_history": 9,
   "leagues_covered": 19,
   "sources": [
     {
       "source": "openligadb",
       "fixtures": 0,
-      "history": 6,
-      "leagues": [
-        "Bundesliga",
-        "2. Bundesliga"
-      ],
+      "history": 0,
+      "leagues": [],
       "errors": [
         "Austrian Bundesliga: no data"
       ],
@@ -28,25 +25,18 @@
     },
     {
       "source": "espn",
-      "fixtures": 13,
-      "history": 57,
+      "fixtures": 9,
+      "history": 9,
       "leagues": [
         "Premier League",
-        "Championship",
         "La Liga",
-        "Bundesliga",
         "Serie A",
-        "Ligue 1",
-        "Eredivisie",
         "Primeira Liga",
-        "Brasileirao",
-        "Argentine Primera",
+        "MLS",
         "Turkey Super Lig",
-        "Allsvenskan",
         "Eliteserien",
         "Liga MX",
-        "Scottish Prem",
-        "Greek Super League"
+        "A-League"
       ],
       "errors": [],
       "status": "ok"
@@ -64,21 +54,21 @@
     "Bundesliga": 247,
     "2. Bundesliga": 219,
     "Championship": 36,
-    "Premier League": 30,
-    "La Liga": 24,
-    "Serie A": 22,
-    "Turkey Super Lig": 20,
-    "Primeira Liga": 20,
+    "Premier League": 29,
+    "La Liga": 23,
     "J1 League": 20,
+    "Serie A": 20,
+    "Turkey Super Lig": 18,
     "Ligue 1": 18,
-    "Eliteserien": 17,
+    "Primeira Liga": 18,
     "Eredivisie": 17,
     "Scottish Prem": 16,
+    "MLS": 16,
+    "Eliteserien": 16,
     "Greek Super League": 14,
-    "MLS": 12,
     "Brasileirao": 10,
-    "A-League": 9,
-    "Liga MX": 4,
+    "A-League": 10,
+    "Liga MX": 8,
     "Argentine Primera": 2
   },
   "upcoming_by_source": {
