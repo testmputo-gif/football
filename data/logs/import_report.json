@@ -1,15 +1,18 @@
 {
-  "generated_at": "2026-12-04T05:02:47.347820+00:00",
-  "total_history": 4195,
-  "total_upcoming": 732,
-  "new_history": 4,
+  "generated_at": "2026-12-05T13:03:44.428304+00:00",
+  "total_history": 4216,
+  "total_upcoming": 763,
+  "new_history": 21,
   "leagues_covered": 18,
   "sources": [
     {
       "source": "openligadb",
       "fixtures": 0,
-      "history": 0,
-      "leagues": [],
+      "history": 3,
+      "leagues": [
+        "Bundesliga",
+        "2. Bundesliga"
+      ],
       "errors": [
         "Austrian Bundesliga: no data"
       ],
@@ -25,19 +28,24 @@
     },
     {
       "source": "espn",
-      "fixtures": 14,
-      "history": 4,
+      "fixtures": 51,
+      "history": 18,
       "leagues": [
         "Premier League",
         "Championship",
+        "La Liga",
         "Bundesliga",
         "Serie A",
+        "Ligue 1",
         "Eredivisie",
-        "MLS",
+        "Primeira Liga",
         "J1 League",
         "Turkey Super Lig",
+        "Eliteserien",
         "Liga MX",
-        "A-League"
+        "A-League",
+        "Scottish Prem",
+        "Greek Super League"
       ],
       "errors": [],
       "status": "ok"
@@ -52,27 +60,27 @@
     }
   ],
   "upcoming_by_league": {
-    "Bundesliga": 248,
-    "2. Bundesliga": 219,
-    "Championship": 37,
-    "J1 League": 24,
-    "Serie A": 22,
-    "La Liga": 21,
-    "Turkey Super Lig": 20,
-    "Premier League": 20,
-    "Eredivisie": 18,
-    "Ligue 1": 18,
-    "Primeira Liga": 18,
-    "Eliteserien": 16,
-    "Greek Super League": 15,
-    "A-League": 12,
-    "Scottish Prem": 10,
+    "Bundesliga": 249,
+    "2. Bundesliga": 217,
+    "Championship": 47,
+    "J1 League": 26,
+    "Premier League": 25,
+    "La Liga": 24,
+    "Serie A": 24,
+    "Turkey Super Lig": 21,
+    "Eredivisie": 20,
+    "Primeira Liga": 19,
+    "Greek Super League": 18,
+    "Ligue 1": 17,
+    "Eliteserien": 15,
+    "Scottish Prem": 14,
+    "A-League": 13,
     "MLS": 7,
     "Liga MX": 4,
     "Argentine Primera": 3
   },
   "upcoming_by_source": {
-    "espn": 280,
-    "openligadb": 452
+    "openligadb": 449,
+    "espn": 314
   }
 }

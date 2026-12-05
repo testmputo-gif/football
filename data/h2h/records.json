@@ -621,12 +621,12 @@
       "avg_cards": 0.0
     },
     "team_79_dsc_arminia_bielefeld_team_79_dynamo_dresden": {
-      "matches_played": 2,
+      "matches_played": 3,
       "home_wins": 0,
       "away_wins": 1,
-      "draws": 1,
-      "avg_goals": 2.5,
-      "btts_rate": 1.0,
+      "draws": 2,
+      "avg_goals": 1.667,
+      "btts_rate": 0.667,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -3831,12 +3831,12 @@
       "avg_cards": 0.0
     },
     "team_98_shimizu_s_pulse_team_98_v_varen_nagasaki": {
-      "matches_played": 2,
+      "matches_played": 3,
       "home_wins": 1,
       "away_wins": 1,
-      "draws": 0,
-      "avg_goals": 3.0,
-      "btts_rate": 0.5,
+      "draws": 1,
+      "avg_goals": 3.333,
+      "btts_rate": 0.667,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -5007,6 +5007,16 @@
       "draws": 0,
       "avg_goals": 3.0,
       "btts_rate": 0.5,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
+    "team_98_fc_tokyo_team_98_kawasaki_frontale": {
+      "matches_played": 2,
+      "home_wins": 2,
+      "away_wins": 0,
+      "draws": 0,
+      "avg_goals": 1.5,
+      "btts_rate": 0.0,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -6650,6 +6660,16 @@
       "avg_corners": null,
       "avg_cards": 0.0
     },
+    "team_262_guadalajara_team_262_monterrey": {
+      "matches_played": 2,
+      "home_wins": 1,
+      "away_wins": 0,
+      "draws": 1,
+      "avg_goals": 0.5,
+      "btts_rate": 0.0,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
     "team_103_tromso_team_103_viking_fk": {
       "matches_played": 2,
       "home_wins": 1,
@@ -6731,5 +6751,5 @@
       "avg_cards": 0.0
     }
   },
-  "last_updated": "2026-12-04T05:02:47.475021"
+  "last_updated": "2026-12-05T13:03:44.606402"
 }
