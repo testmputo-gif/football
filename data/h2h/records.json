@@ -541,11 +541,11 @@
       "avg_cards": 0.0
     },
     "team_78_eintracht_frankfurt_team_78_sv_werder_bremen": {
-      "matches_played": 2,
-      "home_wins": 1,
+      "matches_played": 3,
+      "home_wins": 2,
       "away_wins": 0,
       "draws": 1,
-      "avg_goals": 5.5,
+      "avg_goals": 4.667,
       "btts_rate": 1.0,
       "avg_corners": null,
       "avg_cards": 0.0
@@ -901,12 +901,12 @@
       "avg_cards": 0.0
     },
     "team_78_1_fsv_mainz_05_team_78_rb_leipzig": {
-      "matches_played": 2,
-      "home_wins": 1,
+      "matches_played": 3,
+      "home_wins": 2,
       "away_wins": 1,
       "draws": 0,
-      "avg_goals": 2.0,
-      "btts_rate": 0.5,
+      "avg_goals": 2.667,
+      "btts_rate": 0.667,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -951,12 +951,12 @@
       "avg_cards": 0.0
     },
     "team_79_hannover_96_team_79_hertha_bsc": {
-      "matches_played": 2,
+      "matches_played": 3,
       "home_wins": 1,
       "away_wins": 1,
-      "draws": 0,
-      "avg_goals": 4.0,
-      "btts_rate": 0.5,
+      "draws": 1,
+      "avg_goals": 4.667,
+      "btts_rate": 0.667,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -971,12 +971,12 @@
       "avg_cards": 0.0
     },
     "team_79_1_fc_kaiserslautern_team_79_spvgg_greuther_f_rth": {
-      "matches_played": 2,
-      "home_wins": 2,
+      "matches_played": 3,
+      "home_wins": 3,
       "away_wins": 0,
       "draws": 0,
-      "avg_goals": 2.0,
-      "btts_rate": 0.0,
+      "avg_goals": 3.0,
+      "btts_rate": 0.333,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -1161,22 +1161,22 @@
       "avg_cards": 0.0
     },
     "team_79_1_fc_n_rnberg_team_79_vfl_bochum": {
-      "matches_played": 2,
+      "matches_played": 3,
       "home_wins": 1,
-      "away_wins": 0,
+      "away_wins": 1,
       "draws": 1,
-      "avg_goals": 2.5,
+      "avg_goals": 3.0,
       "btts_rate": 1.0,
       "avg_corners": null,
       "avg_cards": 0.0
     },
     "team_79_holstein_kiel_team_79_karlsruher_sc": {
-      "matches_played": 2,
-      "home_wins": 1,
+      "matches_played": 3,
+      "home_wins": 2,
       "away_wins": 1,
       "draws": 0,
-      "avg_goals": 3.5,
-      "btts_rate": 0.5,
+      "avg_goals": 2.667,
+      "btts_rate": 0.333,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -1211,11 +1211,11 @@
       "avg_cards": 0.0
     },
     "team_78_bayer_04_leverkusen_team_78_borussia_m_nchengladbach": {
-      "matches_played": 2,
-      "home_wins": 0,
+      "matches_played": 3,
+      "home_wins": 1,
       "away_wins": 0,
       "draws": 2,
-      "avg_goals": 2.0,
+      "avg_goals": 2.667,
       "btts_rate": 1.0,
       "avg_corners": null,
       "avg_cards": 0.0
@@ -1381,12 +1381,12 @@
       "avg_cards": 0.0
     },
     "team_78_sc_freiburg_team_78_tsg_hoffenheim": {
-      "matches_played": 2,
+      "matches_played": 3,
       "home_wins": 0,
       "away_wins": 1,
-      "draws": 1,
-      "avg_goals": 2.5,
-      "btts_rate": 0.5,
+      "draws": 2,
+      "avg_goals": 2.333,
+      "btts_rate": 0.667,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -1401,12 +1401,12 @@
       "avg_cards": 0.0
     },
     "team_78_1_fc_union_berlin_team_78_hamburger_sv": {
-      "matches_played": 2,
+      "matches_played": 3,
       "home_wins": 0,
-      "away_wins": 1,
+      "away_wins": 2,
       "draws": 1,
-      "avg_goals": 2.5,
-      "btts_rate": 0.5,
+      "avg_goals": 2.667,
+      "btts_rate": 0.667,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -1691,12 +1691,12 @@
       "avg_cards": 0.0
     },
     "team_78_1_fc_k_ln_team_78_fc_augsburg": {
-      "matches_played": 2,
+      "matches_played": 3,
       "home_wins": 0,
-      "away_wins": 1,
+      "away_wins": 2,
       "draws": 1,
       "avg_goals": 2.0,
-      "btts_rate": 0.5,
+      "btts_rate": 0.333,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -3640,6 +3640,16 @@
       "avg_corners": null,
       "avg_cards": 0.0
     },
+    "team_98_sanfrecce_hiroshima_team_98_vissel_kobe": {
+      "matches_played": 2,
+      "home_wins": 0,
+      "away_wins": 2,
+      "draws": 0,
+      "avg_goals": 2.0,
+      "btts_rate": 0.5,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
     "team_71_botafogo_fr_team_71_ca_paranaense": {
       "matches_played": 2,
       "home_wins": 0,
@@ -5210,6 +5220,16 @@
       "avg_corners": null,
       "avg_cards": 0.0
     },
+    "team_88_fortuna_sittard_team_88_pec_zwolle": {
+      "matches_played": 2,
+      "home_wins": 1,
+      "away_wins": 0,
+      "draws": 1,
+      "avg_goals": 2.5,
+      "btts_rate": 0.5,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
     "team_71_botafogo_fr_team_71_ca_mineiro": {
       "matches_played": 2,
       "home_wins": 0,
@@ -6541,12 +6561,12 @@
       "avg_cards": 0.0
     },
     "team_262_cruz_azul_team_262_toluca": {
-      "matches_played": 2,
-      "home_wins": 0,
+      "matches_played": 3,
+      "home_wins": 1,
       "away_wins": 1,
       "draws": 1,
-      "avg_goals": 4.5,
-      "btts_rate": 1.0,
+      "avg_goals": 3.667,
+      "btts_rate": 0.667,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -6566,6 +6586,26 @@
       "away_wins": 0,
       "draws": 0,
       "avg_goals": 2.5,
+      "btts_rate": 0.0,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
+    "team_179_dundee_team_179_falkirk": {
+      "matches_played": 2,
+      "home_wins": 2,
+      "away_wins": 0,
+      "draws": 0,
+      "avg_goals": 2.0,
+      "btts_rate": 0.5,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
+    "team_179_heart_of_midlothian_team_179_st_mirren": {
+      "matches_played": 2,
+      "home_wins": 2,
+      "away_wins": 0,
+      "draws": 0,
+      "avg_goals": 5.0,
       "btts_rate": 0.0,
       "avg_corners": null,
       "avg_cards": 0.0
@@ -6620,6 +6660,16 @@
       "avg_corners": null,
       "avg_cards": 0.0
     },
+    "team_179_kilmarnock_team_179_motherwell": {
+      "matches_played": 2,
+      "home_wins": 2,
+      "away_wins": 0,
+      "draws": 0,
+      "avg_goals": 3.0,
+      "btts_rate": 0.5,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
     "team_179_dundee_united_team_179_st_johnstone": {
       "matches_played": 2,
       "home_wins": 0,
@@ -6647,6 +6697,16 @@
       "draws": 0,
       "avg_goals": 2.5,
       "btts_rate": 0.5,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
+    "team_179_aberdeen_team_179_dundee_united": {
+      "matches_played": 2,
+      "home_wins": 0,
+      "away_wins": 2,
+      "draws": 0,
+      "avg_goals": 4.0,
+      "btts_rate": 1.0,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -6751,5 +6811,5 @@
       "avg_cards": 0.0
     }
   },
-  "last_updated": "2026-12-05T13:03:44.606402"
+  "last_updated": "2026-12-06T13:00:28.392425"
 }
