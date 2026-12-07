@@ -871,12 +871,12 @@
       "avg_cards": 0.0
     },
     "team_79_eintracht_braunschweig_team_79_sv_darmstadt_98": {
-      "matches_played": 2,
+      "matches_played": 3,
       "home_wins": 0,
-      "away_wins": 1,
+      "away_wins": 2,
       "draws": 1,
-      "avg_goals": 3.5,
-      "btts_rate": 1.0,
+      "avg_goals": 2.667,
+      "btts_rate": 0.667,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -5900,6 +5900,16 @@
       "avg_corners": null,
       "avg_cards": 0.0
     },
+    "team_103_hamarkameratene_team_103_sandefjord": {
+      "matches_played": 2,
+      "home_wins": 0,
+      "away_wins": 0,
+      "draws": 2,
+      "avg_goals": 5.0,
+      "btts_rate": 1.0,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
     "team_113_djurg_rden_team_113_halmstads_bk": {
       "matches_played": 2,
       "home_wins": 1,
@@ -6721,12 +6731,12 @@
       "avg_cards": 0.0
     },
     "team_262_guadalajara_team_262_monterrey": {
-      "matches_played": 2,
+      "matches_played": 3,
       "home_wins": 1,
       "away_wins": 0,
-      "draws": 1,
-      "avg_goals": 0.5,
-      "btts_rate": 0.0,
+      "draws": 2,
+      "avg_goals": 1.0,
+      "btts_rate": 0.333,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -6811,5 +6821,5 @@
       "avg_cards": 0.0
     }
   },
-  "last_updated": "2026-12-06T13:00:28.392425"
+  "last_updated": "2026-12-07T14:51:20.274220"
 }
