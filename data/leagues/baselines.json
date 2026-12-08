@@ -132,16 +132,16 @@
     },
     "197": {
       "league_id": 197,
-      "sample_matches": 61,
-      "avg_goals_home": 3.3934,
-      "avg_goals_away": 3.0328,
-      "avg_goals_total": 6.4262,
+      "sample_matches": 62,
+      "avg_goals_home": 3.371,
+      "avg_goals_away": 3.0,
+      "avg_goals_total": 6.371,
       "avg_corners": 10.0,
       "avg_cards": 0.0,
-      "home_win_rate": 0.4918,
-      "draw_rate": 0.1803,
-      "away_win_rate": 0.3279,
-      "home_advantage_factor": 1.1189
+      "home_win_rate": 0.5,
+      "draw_rate": 0.1774,
+      "away_win_rate": 0.3226,
+      "home_advantage_factor": 1.1237
     },
     "40": {
       "league_id": 40,
@@ -171,16 +171,16 @@
     },
     "135": {
       "league_id": 135,
-      "sample_matches": 193,
-      "avg_goals_home": 1.5492,
-      "avg_goals_away": 1.3316,
-      "avg_goals_total": 2.8808,
+      "sample_matches": 195,
+      "avg_goals_home": 1.559,
+      "avg_goals_away": 1.3282,
+      "avg_goals_total": 2.8872,
       "avg_corners": 10.0,
       "avg_cards": 0.0,
-      "home_win_rate": 0.4197,
-      "draw_rate": 0.2332,
-      "away_win_rate": 0.3472,
-      "home_advantage_factor": 1.1634
+      "home_win_rate": 0.4256,
+      "draw_rate": 0.2308,
+      "away_win_rate": 0.3436,
+      "home_advantage_factor": 1.1737
     },
     "61": {
       "league_id": 61,
@@ -197,16 +197,16 @@
     },
     "94": {
       "league_id": 94,
-      "sample_matches": 130,
-      "avg_goals_home": 1.4538,
-      "avg_goals_away": 1.2154,
-      "avg_goals_total": 2.6692,
+      "sample_matches": 131,
+      "avg_goals_home": 1.4733,
+      "avg_goals_away": 1.2214,
+      "avg_goals_total": 2.6947,
       "avg_corners": 10.0,
       "avg_cards": 0.0,
-      "home_win_rate": 0.4231,
-      "draw_rate": 0.2538,
-      "away_win_rate": 0.3231,
-      "home_advantage_factor": 1.1962
+      "home_win_rate": 0.4275,
+      "draw_rate": 0.2519,
+      "away_win_rate": 0.3206,
+      "home_advantage_factor": 1.2062
     },
     "39": {
       "league_id": 39,
@@ -223,16 +223,16 @@
     },
     "140": {
       "league_id": 140,
-      "sample_matches": 183,
-      "avg_goals_home": 1.5464,
-      "avg_goals_away": 1.3224,
-      "avg_goals_total": 2.8689,
+      "sample_matches": 184,
+      "avg_goals_home": 1.5707,
+      "avg_goals_away": 1.3207,
+      "avg_goals_total": 2.8913,
       "avg_corners": 10.0,
       "avg_cards": 0.0,
-      "home_win_rate": 0.4372,
-      "draw_rate": 0.224,
-      "away_win_rate": 0.3388,
-      "home_advantage_factor": 1.1694
+      "home_win_rate": 0.4402,
+      "draw_rate": 0.2228,
+      "away_win_rate": 0.337,
+      "home_advantage_factor": 1.1893
     },
     "88": {
       "league_id": 88,
@@ -262,16 +262,16 @@
     },
     "203": {
       "league_id": 203,
-      "sample_matches": 92,
-      "avg_goals_home": 1.7717,
-      "avg_goals_away": 1.337,
-      "avg_goals_total": 3.1087,
+      "sample_matches": 93,
+      "avg_goals_home": 1.7634,
+      "avg_goals_away": 1.3333,
+      "avg_goals_total": 3.0968,
       "avg_corners": 10.0,
       "avg_cards": 0.0,
-      "home_win_rate": 0.4891,
-      "draw_rate": 0.163,
-      "away_win_rate": 0.3478,
-      "home_advantage_factor": 1.3252
+      "home_win_rate": 0.4839,
+      "draw_rate": 0.172,
+      "away_win_rate": 0.3441,
+      "home_advantage_factor": 1.3226
     },
     "292": {
       "league_id": 292,
@@ -314,15 +314,15 @@
     },
     "179": {
       "league_id": 179,
-      "sample_matches": 70,
-      "avg_goals_home": 1.7143,
-      "avg_goals_away": 1.7,
-      "avg_goals_total": 3.4143,
+      "sample_matches": 71,
+      "avg_goals_home": 1.7042,
+      "avg_goals_away": 1.7042,
+      "avg_goals_total": 3.4085,
       "avg_corners": 10.0,
       "avg_cards": 0.0,
-      "home_win_rate": 0.4429,
-      "draw_rate": 0.1857,
-      "away_win_rate": 0.3714,
+      "home_win_rate": 0.4366,
+      "draw_rate": 0.1831,
+      "away_win_rate": 0.3803,
       "home_advantage_factor": 1.05
     },
     "188": {
@@ -339,5 +339,5 @@
       "home_advantage_factor": 1.6
     }
   },
-  "last_updated": "2026-12-07T14:51:20.248308"
+  "last_updated": "2026-12-08T15:17:07.479360"
 }
