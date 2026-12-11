@@ -2621,12 +2621,12 @@
       "avg_cards": 0.0
     },
     "team_79_1_fc_magdeburg_team_79_1_fc_n_rnberg": {
-      "matches_played": 2,
+      "matches_played": 3,
       "home_wins": 1,
       "away_wins": 1,
-      "draws": 0,
+      "draws": 1,
       "avg_goals": 2.0,
-      "btts_rate": 0.0,
+      "btts_rate": 0.333,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -2921,12 +2921,12 @@
       "avg_cards": 0.0
     },
     "team_79_1_fc_kaiserslautern_team_79_dsc_arminia_bielefeld": {
-      "matches_played": 2,
+      "matches_played": 3,
       "home_wins": 1,
       "away_wins": 0,
-      "draws": 1,
-      "avg_goals": 1.0,
-      "btts_rate": 0.0,
+      "draws": 2,
+      "avg_goals": 2.0,
+      "btts_rate": 0.333,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -6780,6 +6780,16 @@
       "avg_corners": null,
       "avg_cards": 0.0
     },
+    "team_262_cruz_azul_team_262_guadalajara": {
+      "matches_played": 2,
+      "home_wins": 1,
+      "away_wins": 1,
+      "draws": 0,
+      "avg_goals": 2.0,
+      "btts_rate": 0.5,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
     "team_253_lafc_team_253_st_louis_city_sc": {
       "matches_played": 3,
       "home_wins": 1,
@@ -6821,5 +6831,5 @@
       "avg_cards": 0.0
     }
   },
-  "last_updated": "2026-12-10T19:21:23.550980"
+  "last_updated": "2026-12-11T20:35:00.978833"
 }
