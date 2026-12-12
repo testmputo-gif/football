@@ -1,15 +1,16 @@
 {
-  "generated_at": "2026-12-11T20:35:00.767292+00:00",
-  "total_history": 4359,
-  "total_upcoming": 651,
-  "new_history": 6,
+  "generated_at": "2026-12-12T19:23:09.899885+00:00",
+  "total_history": 4408,
+  "total_upcoming": 624,
+  "new_history": 49,
   "leagues_covered": 18,
   "sources": [
     {
       "source": "openligadb",
-      "fixtures": 0,
-      "history": 2,
+      "fixtures": 2,
+      "history": 8,
       "leagues": [
+        "Bundesliga",
         "2. Bundesliga"
       ],
       "errors": [
@@ -27,12 +28,22 @@
     },
     {
       "source": "espn",
-      "fixtures": 0,
-      "history": 4,
+      "fixtures": 25,
+      "history": 41,
       "leagues": [
+        "Premier League",
+        "Championship",
+        "La Liga",
+        "Bundesliga",
+        "Serie A",
+        "Ligue 1",
+        "Eredivisie",
+        "Primeira Liga",
+        "J1 League",
         "Turkey Super Lig",
-        "Liga MX",
-        "A-League"
+        "A-League",
+        "Scottish Prem",
+        "Greek Super League"
       ],
       "errors": [],
       "status": "ok"
@@ -47,27 +58,27 @@
     }
   ],
   "upcoming_by_league": {
-    "Bundesliga": 232,
-    "2. Bundesliga": 202,
-    "Championship": 24,
-    "J1 League": 22,
-    "Serie A": 20,
-    "La Liga": 20,
-    "Premier League": 20,
-    "Primeira Liga": 18,
-    "Turkey Super Lig": 17,
-    "Eredivisie": 17,
-    "Greek Super League": 16,
-    "A-League": 11,
-    "Scottish Prem": 10,
-    "Ligue 1": 9,
+    "Bundesliga": 221,
+    "2. Bundesliga": 199,
+    "Championship": 25,
+    "Premier League": 24,
+    "J1 League": 19,
+    "La Liga": 17,
+    "Serie A": 17,
+    "Eredivisie": 16,
+    "Primeira Liga": 16,
+    "Greek Super League": 15,
+    "Turkey Super Lig": 14,
+    "Scottish Prem": 12,
+    "A-League": 9,
     "Eliteserien": 8,
+    "Ligue 1": 7,
     "MLS": 3,
     "Argentine Primera": 1,
     "Liga MX": 1
   },
   "upcoming_by_source": {
-    "openligadb": 423,
-    "espn": 228
+    "espn": 212,
+    "openligadb": 412
   }
 }
