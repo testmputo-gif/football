@@ -721,12 +721,12 @@
       "avg_cards": 0.0
     },
     "team_78_bayer_04_leverkusen_team_78_sv_werder_bremen": {
-      "matches_played": 2,
-      "home_wins": 1,
+      "matches_played": 3,
+      "home_wins": 2,
       "away_wins": 0,
       "draws": 1,
-      "avg_goals": 3.5,
-      "btts_rate": 0.5,
+      "avg_goals": 3.333,
+      "btts_rate": 0.333,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -6630,6 +6630,16 @@
       "avg_corners": null,
       "avg_cards": 0.0
     },
+    "team_197_aek_athens_team_197_volos_nfc": {
+      "matches_played": 2,
+      "home_wins": 2,
+      "away_wins": 0,
+      "draws": 0,
+      "avg_goals": 3.5,
+      "btts_rate": 0.5,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
     "team_253_real_salt_lake_team_253_seattle_sounders_fc": {
       "matches_played": 2,
       "home_wins": 0,
@@ -6911,12 +6921,12 @@
       "avg_cards": 0.0
     },
     "team_262_cruz_azul_team_262_guadalajara": {
-      "matches_played": 2,
+      "matches_played": 3,
       "home_wins": 1,
-      "away_wins": 1,
+      "away_wins": 2,
       "draws": 0,
-      "avg_goals": 2.0,
-      "btts_rate": 0.5,
+      "avg_goals": 2.333,
+      "btts_rate": 0.667,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -6961,5 +6971,5 @@
       "avg_cards": 0.0
     }
   },
-  "last_updated": "2026-12-13T18:55:58.626390"
+  "last_updated": "2026-12-14T20:32:42.420505"
 }
