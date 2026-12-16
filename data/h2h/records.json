@@ -5120,6 +5120,16 @@
       "avg_corners": null,
       "avg_cards": 0.0
     },
+    "team_98_kashima_antlers_team_98_machida_zelvia": {
+      "matches_played": 2,
+      "home_wins": 1,
+      "away_wins": 0,
+      "draws": 1,
+      "avg_goals": 1.5,
+      "btts_rate": 0.5,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
     "team_88_feyenoord_rotterdam_team_88_fortuna_sittard": {
       "matches_played": 2,
       "home_wins": 1,
@@ -6971,5 +6981,5 @@
       "avg_cards": 0.0
     }
   },
-  "last_updated": "2026-12-16T00:07:02.101144"
+  "last_updated": "2026-12-16T15:12:04.662631"
 }

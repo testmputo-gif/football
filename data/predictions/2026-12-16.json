@@ -1,335 +1,9 @@
 {
   "model_version": "v1.0.0",
   "ml_active": false,
-  "total_fixtures": 576,
-  "predictions_made": 572,
+  "total_fixtures": 574,
+  "predictions_made": 570,
   "fixtures": [
-    {
-      "league_id": 98,
-      "league_name": "J1 League",
-      "home_team_id": "team_98_gamba_osaka",
-      "home_team_name": "Gamba Osaka",
-      "away_team_id": "team_98_kashiwa_reysol",
-      "away_team_name": "Kashiwa Reysol",
-      "match_date": "2026-12-16T10:00:00+00:00",
-      "season": 2025,
-      "referee_name": null,
-      "venue": "Suita City Football Stadium",
-      "data_source": "espn",
-      "home_corners": null,
-      "away_corners": null,
-      "home_yellow_cards": null,
-      "away_yellow_cards": null,
-      "home_red_cards": null,
-      "away_red_cards": null,
-      "id": "98_team_98_gamba_osaka_team_98_kashiwa_reysol_20261216",
-      "api_fixture_id": "espn_401877526",
-      "fixture_date": "2026-12-16T10:00:00+00:00",
-      "league_country": "Japan",
-      "league_logo": null,
-      "round": "",
-      "home_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7102.png",
-      "away_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7476.png",
-      "status": "NS",
-      "is_featured": false,
-      "home_xg_adjustment": 1.0,
-      "away_xg_adjustment": 1.0,
-      "xg_home": 1.346,
-      "xg_away": 1.422,
-      "home_win_probability": 0.33992,
-      "draw_probability": 0.28589,
-      "away_win_probability": 0.3742,
-      "most_likely_score": "1-1",
-      "score_matrix": [
-        [
-          0.07852864357598506,
-          0.07375308931211345,
-          0.06354137627562824,
-          0.030109471917758087,
-          0.010700668827588657,
-          0.003042346638838123,
-          0.0007208173323853338
-        ],
-        [
-          0.06900376968917363,
-          0.13597433466895242,
-          0.0855295681909239,
-          0.04052871188077106,
-          0.014403584527469208,
-          0.004095136264883502,
-          0.0009702527517821178
-        ],
-        [
-          0.05696923523186266,
-          0.08098566739958278,
-          0.05756333481976958,
-          0.02727674020987708,
-          0.009693938322110525,
-          0.0027561193740843,
-          0.0006530020575570209
-        ],
-        [
-          0.025561056302444228,
-          0.0363367911762658,
-          0.025827617946706117,
-          0.01223857559986796,
-          0.004349493234996113,
-          0.0012366204708646699,
-          0.0002929901075711034
-        ],
-        [
-          0.008601584653158086,
-          0.012227741358908186,
-          0.008691285662430713,
-          0.004118419161193777,
-          0.0014636536853752785,
-          0.00041613678003414654,
-          9.859448619773012e-05
-        ],
-        [
-          0.002315624445876124,
-          0.003291818653222518,
-          0.002339772769501026,
-          0.0011087157160655893,
-          0.00039402882036478,
-          0.00011202778784737667,
-          2.6542528112449182e-05
-        ],
-        [
-          0.0005194892172543259,
-          0.0007384894811208243,
-          0.0005249066733363108,
-          0.0002487302552545665,
-          8.839677082848313e-05,
-          2.513241209005646e-05,
-          5.954574014643476e-06
-        ]
-      ],
-      "home_elo": 1495.3,
-      "away_elo": 1532.0,
-      "home_form": "LLWDW",
-      "away_form": "WLWWD",
-      "home_attack_strength": 0.866,
-      "away_attack_strength": 1.312,
-      "home_defense_strength": 0.875,
-      "away_defense_strength": 0.811,
-      "predictions": {
-        "winner": {
-          "pick": "no_pick",
-          "confidence": null
-        },
-        "over15": {
-          "pick": "over",
-          "confidence": 68.5
-        },
-        "over25": {
-          "pick": "no_pick",
-          "confidence": null
-        },
-        "over35": {
-          "pick": "no_pick",
-          "confidence": null
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null
-        },
-        "corners_85": {
-          "pick": "under",
-          "confidence": 58.2
-        },
-        "corners_95": {
-          "pick": "under",
-          "confidence": 59.0
-        },
-        "cards_35": {
-          "pick": "no_pick",
-          "confidence": null
-        },
-        "fh_over05": {
-          "pick": "over",
-          "confidence": 55.7
-        }
-      },
-      "expected_corners": 4.0,
-      "expected_cards": 1.0,
-      "red_card_probability": 0.05,
-      "reasoning": {
-        "winner": "Model favours Kashiwa Reysol win (37%). xG: Gamba Osaka 1.35 — Kashiwa Reysol 1.42. Elo gap of 37 pts favours away. Home form: 43%, Away form: 64%.",
-        "over25": "Combined xG 2.77 goals expected. Poisson model gives Over 2.5 a 52% probability. Gamba Osaka scores 1.3/game at home, Kashiwa Reysol concedes 1.2/game away.",
-        "btts": "Gamba Osaka scored in 67% of home games. Kashiwa Reysol scored in 38% of away games. BTTS probability: 58%.",
-        "corners": "Expected 4.0 total corners. Gamba Osaka avg 0.0 at home, Kashiwa Reysol avg 0.0 away.",
-        "cards": "Expected 1.0 total cards. Gamba Osaka avg 0.0 yellows at home, Kashiwa Reysol avg 0.0 away."
-      },
-      "no_prediction_reason": null,
-      "data_freshness_score": 100.0,
-      "home_matches_used": 21,
-      "away_matches_used": 19,
-      "ml_used": false
-    },
-    {
-      "league_id": 98,
-      "league_name": "J1 League",
-      "home_team_id": "team_98_kashima_antlers",
-      "home_team_name": "Kashima Antlers",
-      "away_team_id": "team_98_machida_zelvia",
-      "away_team_name": "Machida Zelvia",
-      "match_date": "2026-12-16T10:00:00+00:00",
-      "season": 2025,
-      "referee_name": null,
-      "venue": "Kashima Soccer Stadium",
-      "data_source": "espn",
-      "home_corners": null,
-      "away_corners": null,
-      "home_yellow_cards": null,
-      "away_yellow_cards": null,
-      "home_red_cards": null,
-      "away_red_cards": null,
-      "id": "98_team_98_kashima_antlers_team_98_machida_zelvia_20261216",
-      "api_fixture_id": "espn_401877544",
-      "fixture_date": "2026-12-16T10:00:00+00:00",
-      "league_country": "Japan",
-      "league_logo": null,
-      "round": "",
-      "home_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7115.png",
-      "away_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22167.png",
-      "status": "NS",
-      "is_featured": false,
-      "home_xg_adjustment": 1.0,
-      "away_xg_adjustment": 1.0,
-      "xg_home": 1.077,
-      "xg_away": 1.021,
-      "home_win_probability": 0.34701,
-      "draw_probability": 0.33478,
-      "away_win_probability": 0.31822,
-      "most_likely_score": "1-1",
-      "score_matrix": [
-        [
-          0.14033747650976314,
-          0.10778725695559846,
-          0.0639615564528767,
-          0.02176133646269763,
-          0.005552817085427193,
-          0.0011335251449125336,
-          0.00019282693726772423
-        ],
-        [
-          0.11467954640056896,
-          0.15250243330650953,
-          0.06887413052117737,
-          0.023432718197708643,
-          0.005979301785498302,
-          0.0012205856628467184,
-          0.00020763703045845454
-        ],
-        [
-          0.0711897790207154,
-          0.07266168085432219,
-          0.037082007678651704,
-          0.012616235291303384,
-          0.003219271343899553,
-          0.0006571664365072041,
-          0.0001117923072069183
-        ],
-        [
-          0.025552505827772142,
-          0.026080822964003204,
-          0.013310031725741366,
-          0.004528408856442251,
-          0.0011555092726476418,
-          0.0002358800579192729,
-          4.0126175705274266e-05
-        ],
-        [
-          0.006878767181118102,
-          0.0070209908284747805,
-          0.0035830775279644283,
-          0.0012190534436948952,
-          0.00031106457095598497,
-          6.349921264206591e-05,
-          1.080201771229904e-05
-        ],
-        [
-          0.0014814183235399101,
-          0.0015120477534489793,
-          0.0007716552348451194,
-          0.00026253659432190626,
-          6.69911836067366e-05,
-          1.3675255269073261e-05,
-          2.3263335636839193e-06
-        ],
-        [
-          0.00026586646893936094,
-          0.000271363456688298,
-          0.00013848704938157743,
-          4.7116790841996254e-05,
-          1.2022741417854233e-05,
-          2.454264114639154e-06,
-          4.1750130960567997e-07
-        ]
-      ],
-      "home_elo": 1494.5,
-      "away_elo": 1563.0,
-      "home_form": "LDDLL",
-      "away_form": "DDWDW",
-      "home_attack_strength": 1.154,
-      "away_attack_strength": 1.312,
-      "home_defense_strength": 0.628,
-      "away_defense_strength": 0.487,
-      "predictions": {
-        "winner": {
-          "pick": "no_pick",
-          "confidence": null
-        },
-        "over15": {
-          "pick": "no_pick",
-          "confidence": null
-        },
-        "over25": {
-          "pick": "no_pick",
-          "confidence": null
-        },
-        "over35": {
-          "pick": "no_pick",
-          "confidence": null
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null
-        },
-        "corners_85": {
-          "pick": "under",
-          "confidence": 58.2
-        },
-        "corners_95": {
-          "pick": "under",
-          "confidence": 59.0
-        },
-        "cards_35": {
-          "pick": "no_pick",
-          "confidence": null
-        },
-        "fh_over05": {
-          "pick": "no_pick",
-          "confidence": null
-        }
-      },
-      "expected_corners": 4.0,
-      "expected_cards": 1.0,
-      "red_card_probability": 0.05,
-      "reasoning": {
-        "winner": "Model favours Kashima Antlers win (35%). xG: Kashima Antlers 1.08 — Machida Zelvia 1.02. Elo gap of 69 pts favours away. Home form: 55%, Away form: 76%.",
-        "over25": "Combined xG 2.10 goals expected. Poisson model gives Over 2.5 a 35% probability. Kashima Antlers scores 1.8/game at home, Machida Zelvia concedes 0.8/game away.",
-        "btts": "Kashima Antlers scored in 100% of home games. Machida Zelvia scored in 75% of away games. BTTS probability: 44%.",
-        "corners": "Expected 4.0 total corners. Kashima Antlers avg 0.0 at home, Machida Zelvia avg 0.0 away.",
-        "cards": "Expected 1.0 total cards. Kashima Antlers avg 0.0 yellows at home, Machida Zelvia avg 0.0 away."
-      },
-      "no_prediction_reason": null,
-      "data_freshness_score": 100.0,
-      "home_matches_used": 19,
-      "away_matches_used": 19,
-      "ml_used": false
-    },
     {
       "league_id": 197,
       "league_name": "Greek Super League",
@@ -2512,85 +2186,85 @@
       "is_featured": false,
       "home_xg_adjustment": 1.0,
       "away_xg_adjustment": 1.0,
-      "xg_home": 2.019,
-      "xg_away": 1.009,
-      "home_win_probability": 0.59275,
-      "draw_probability": 0.23701,
-      "away_win_probability": 0.17024,
+      "xg_home": 2.036,
+      "xg_away": 1.018,
+      "home_win_probability": 0.5943,
+      "draw_probability": 0.23552,
+      "away_win_probability": 0.17018,
       "most_likely_score": "1-1",
       "score_matrix": [
         [
-          0.061509905116490356,
-          0.036202279973236676,
-          0.02477491398100357,
-          0.00833635852358522,
-          0.0021037875294048804,
-          0.0004247343207572156,
-          7.145812045641186e-05
+          0.06017472053971409,
+          0.03548666321619093,
+          0.0245681722333277,
+          0.008337978068283675,
+          0.0021223153356786065,
+          0.00043216447413695476,
+          7.333426909058276e-05
         ],
         [
-          0.08529315701428562,
-          0.11198830012976609,
-          0.05002069216139947,
-          0.016831155247402543,
-          0.004247558980912755,
-          0.0008575410080240038,
-          0.0001442743514073582
+          0.08373675752375774,
+          0.11103592745171742,
+          0.05002236725986905,
+          0.016976655698083494,
+          0.004321169525934569,
+          0.0008799144615496225,
+          0.00014931325400783892
         ],
         [
-          0.09910972509239392,
-          0.10004646662075285,
-          0.05049603090900698,
-          0.016991099060860243,
-          0.004287922863920638,
-          0.0008656900849592239,
-          0.00014564536781170098
+          0.09825107765623083,
+          0.10003373342990378,
+          0.050924366748105826,
+          0.01728277745102037,
+          0.004399088523264876,
+          0.0008957810116048543,
+          0.0001520056591473711
         ],
         [
-          0.06670103278459831,
-          0.06733146160816246,
-          0.03398392448383704,
-          0.011435041863432355,
-          0.0028857802123613057,
-          0.000582611067524778,
-          9.801960851245153e-05
+          0.06668182236651203,
+          0.06789168935704634,
+          0.03456175401460298,
+          0.011729612778611745,
+          0.0029856083666509013,
+          0.0006079557773821658,
+          0.00010316440901986154
         ],
         [
-          0.03366744108903921,
-          0.03398565093365618,
-          0.01715343417888025,
-          0.005771853631278439,
-          0.0014566016632657514,
-          0.00029407376430072216,
-          4.947553669552257e-05
+          0.033942111935479725,
+          0.034557953545117266,
+          0.017592484455543414,
+          0.005970560128113942,
+          0.0015197223138169976,
+          0.0003094591946558771,
+          5.251233086377503e-05
         ],
         [
-          0.013594950988472942,
-          0.013723444485503984,
-          0.006926576223275679,
-          0.0023306810583657946,
-          0.0005881774076460165,
-          0.00011874732035888603,
-          1.997827796669114e-05
+          0.013821661397415074,
+          0.01407243996473079,
+          0.007163884314153019,
+          0.002431288324090306,
+          0.0006188503319888611,
+          0.0001260157356437002,
+          2.1383691673865473e-05
         ],
         [
-          0.004574713887773319,
-          0.004617952071261797,
-          0.0023307994615211903,
-          0.0007842763842780027,
-          0.00019792225492494978,
-          3.9958585804558486e-05,
-          6.722709463646519e-06
+          0.004690297511734517,
+          0.00477539770746766,
+          0.0024310209754747607,
+          0.0008250430428662231,
+          0.00021000313123039442,
+          4.276268057323267e-05,
+          7.256426920455932e-06
         ]
       ],
       "home_elo": 1511.7,
       "away_elo": 1468.0,
       "home_form": "WLLWW",
       "away_form": "LDLDL",
-      "home_attack_strength": 0.927,
-      "away_attack_strength": 1.009,
-      "home_defense_strength": 0.808,
-      "away_defense_strength": 1.136,
+      "home_attack_strength": 0.93,
+      "away_attack_strength": 1.018,
+      "home_defense_strength": 0.815,
+      "away_defense_strength": 1.139,
       "predictions": {
         "winner": {
           "pick": "no_pick",
@@ -2598,7 +2272,7 @@
         },
         "over15": {
           "pick": "over",
-          "confidence": 71.4
+          "confidence": 71.9
         },
         "over25": {
           "pick": "no_pick",
@@ -2626,16 +2300,16 @@
         },
         "fh_over05": {
           "pick": "over",
-          "confidence": 57.8
+          "confidence": 58.2
         }
       },
       "expected_corners": 4.0,
       "expected_cards": 1.0,
       "red_card_probability": 0.05,
       "reasoning": {
-        "winner": "Model favours JEF United Ichihara-Chiba win (59%). xG: JEF United Ichihara-Chiba 2.02 — Cerezo Osaka 1.01. Elo gap of 44 pts favours home. Home form: 67%, Away form: 33%.",
-        "over25": "Combined xG 3.03 goals expected. Poisson model gives Over 2.5 a 58% probability. JEF United Ichihara-Chiba scores 1.4/game at home, Cerezo Osaka concedes 1.8/game away.",
-        "btts": "JEF United Ichihara-Chiba scored in 86% of home games. Cerezo Osaka scored in 83% of away games. BTTS probability: 56%.",
+        "winner": "Model favours JEF United Ichihara-Chiba win (59%). xG: JEF United Ichihara-Chiba 2.04 — Cerezo Osaka 1.02. Elo gap of 44 pts favours home. Home form: 67%, Away form: 33%.",
+        "over25": "Combined xG 3.05 goals expected. Poisson model gives Over 2.5 a 59% probability. JEF United Ichihara-Chiba scores 1.4/game at home, Cerezo Osaka concedes 1.8/game away.",
+        "btts": "JEF United Ichihara-Chiba scored in 86% of home games. Cerezo Osaka scored in 83% of away games. BTTS probability: 57%.",
         "corners": "Expected 4.0 total corners. JEF United Ichihara-Chiba avg 0.0 at home, Cerezo Osaka avg 0.0 away.",
         "cards": "Expected 1.0 total cards. JEF United Ichihara-Chiba avg 0.0 yellows at home, Cerezo Osaka avg 0.0 away."
       },
@@ -2675,85 +2349,85 @@
       "is_featured": false,
       "home_xg_adjustment": 1.0,
       "away_xg_adjustment": 1.0,
-      "xg_home": 2.318,
-      "xg_away": 1.909,
-      "home_win_probability": 0.46585,
-      "draw_probability": 0.21709,
-      "away_win_probability": 0.31706,
+      "xg_home": 2.338,
+      "xg_away": 1.925,
+      "home_win_probability": 0.4667,
+      "draw_probability": 0.21595,
+      "away_win_probability": 0.31735,
       "most_likely_score": "2-1",
       "score_matrix": [
         [
-          0.02330783737257539,
-          0.019733790101942348,
-          0.02695624261292284,
-          0.01715117279821158,
-          0.008184450979819355,
-          0.0031244621521416133,
-          0.000993984789392766
+          0.022638509523625033,
+          0.019139193360311547,
+          0.02646302575956757,
+          0.01698013095678029,
+          0.008171538562776574,
+          0.003145984805554463,
+          0.0010093183310121343
         ],
         [
-          0.025787074529204344,
-          0.0739775623626693,
-          0.06248090311732876,
-          0.039754085216605305,
-          0.018970443918377093,
-          0.007242078201512121,
-          0.002303921515247627
+          0.025033309374826708,
+          0.0726273795778903,
+          0.0618606852232309,
+          0.039693213682749647,
+          0.019102009702675615,
+          0.007354139225863492,
+          0.002359409847235802
         ],
         [
-          0.03974877956569609,
-          0.07587164835678353,
-          0.07241111660876481,
-          0.04607228059570101,
-          0.02198545408529244,
-          0.008393076011637328,
-          0.0026700883177818335
+          0.03902513122110043,
+          0.07512200359404199,
+          0.07230360600212392,
+          0.0463939652902175,
+          0.022326687433335067,
+          0.008595617445115441,
+          0.0027577101575332165
         ],
         [
-          0.03071075447146707,
-          0.0586200529799804,
-          0.055946372378580564,
-          0.035596426173954955,
-          0.016986430520242433,
-          0.006484669453252939,
-          0.002062967156236874
+          0.030408734312262854,
+          0.05853574291278614,
+          0.056339622083021464,
+          0.036150596296772364,
+          0.017397156268013688,
+          0.006697782658499839,
+          0.0021488326334009825
         ],
         [
-          0.017795837705807647,
-          0.033968326962035174,
-          0.03241901998867885,
-          0.02062691828971549,
-          0.009843058757155035,
-          0.0037576453966024943,
-          0.001195419302997318
+          0.01777107008112677,
+          0.03420868421789084,
+          0.03292525634576689,
+          0.021126653074981502,
+          0.010167015834214069,
+          0.003914229503605369,
+          0.0012557923302115683
         ],
         [
-          0.008249666153807567,
-          0.01574679213604644,
-          0.015028575578262001,
-          0.009562078081690246,
-          0.0045629742202212215,
-          0.0017419421641638047,
-          0.0005541638627288008
+          0.008308426877233436,
+          0.01599342921350376,
+          0.015393394067670318,
+          0.009877247201932893,
+          0.004753338275783007,
+          0.0018300017648319887,
+          0.0005871148276903231
         ],
         [
-          0.003186933969914949,
-          0.006083153650089703,
-          0.005805698938216038,
-          0.003693932686894599,
-          0.001762725578847514,
-          0.0006729308256963299,
-          0.00021407940710601708
+          0.0032370005885598544,
+          0.006231112163851746,
+          0.005997335764429885,
+          0.0038482200636102,
+          0.0018519220333388956,
+          0.0007129769422486892,
+          0.00022874258519304977
         ]
       ],
       "home_elo": 1509.1,
       "away_elo": 1493.3,
       "home_form": "WWWLL",
       "away_form": "WWDDD",
-      "home_attack_strength": 1.206,
-      "away_attack_strength": 0.954,
-      "home_defense_strength": 1.615,
-      "away_defense_strength": 1.003,
+      "home_attack_strength": 1.209,
+      "away_attack_strength": 0.963,
+      "home_defense_strength": 1.629,
+      "away_defense_strength": 1.006,
       "predictions": {
         "winner": {
           "pick": "no_pick",
@@ -2765,7 +2439,7 @@
         },
         "over25": {
           "pick": "over",
-          "confidence": 67.2
+          "confidence": 67.8
         },
         "over35": {
           "pick": "no_pick",
@@ -2773,7 +2447,7 @@
         },
         "btts": {
           "pick": "yes",
-          "confidence": 65.0
+          "confidence": 65.5
         },
         "corners_85": {
           "pick": "under",
@@ -2789,15 +2463,15 @@
         },
         "fh_over05": {
           "pick": "over",
-          "confidence": 72.8
+          "confidence": 73.1
         }
       },
       "expected_corners": 4.0,
       "expected_cards": 1.0,
       "red_card_probability": 0.05,
       "reasoning": {
-        "winner": "Model favours Kyoto Sanga win (47%). xG: Kyoto Sanga 2.32 — Fagiano Okayama 1.91. Teams are closely matched on Elo. Home form: 57%, Away form: 44%.",
-        "over25": "Combined xG 4.23 goals expected. Poisson model gives Over 2.5 a 79% probability. Kyoto Sanga scores 1.9/game at home, Fagiano Okayama concedes 1.5/game away.",
+        "winner": "Model favours Kyoto Sanga win (47%). xG: Kyoto Sanga 2.34 — Fagiano Okayama 1.93. Teams are closely matched on Elo. Home form: 57%, Away form: 44%.",
+        "over25": "Combined xG 4.26 goals expected. Poisson model gives Over 2.5 a 80% probability. Kyoto Sanga scores 1.9/game at home, Fagiano Okayama concedes 1.5/game away.",
         "btts": "Kyoto Sanga scored in 86% of home games. Fagiano Okayama scored in 100% of away games. BTTS probability: 78%.",
         "corners": "Expected 4.0 total corners. Kyoto Sanga avg 0.0 at home, Fagiano Okayama avg 0.0 away.",
         "cards": "Expected 1.0 total cards. Kyoto Sanga avg 0.0 yellows at home, Fagiano Okayama avg 0.0 away."
@@ -3001,93 +2675,93 @@
       "is_featured": false,
       "home_xg_adjustment": 1.0,
       "away_xg_adjustment": 1.0,
-      "xg_home": 0.479,
-      "xg_away": 2.592,
-      "home_win_probability": 0.04152,
-      "draw_probability": 0.1418,
-      "away_win_probability": 0.81668,
+      "xg_home": 0.483,
+      "xg_away": 2.614,
+      "home_win_probability": 0.04125,
+      "draw_probability": 0.1402,
+      "away_win_probability": 0.81855,
       "most_likely_score": "0-2",
       "score_matrix": [
         [
-          0.054788437906656905,
-          0.11469017592744653,
-          0.15851629223808208,
-          0.1369717265678169,
-          0.08876652494554228,
-          0.04602115282240424,
-          0.019883119494299165
+          0.05353595600630168,
+          0.11269775813936245,
+          0.1571834173486518,
+          0.13698251949941645,
+          0.08953335042391931,
+          0.046816022175246906,
+          0.020399660405273887
         ],
         [
-          0.014971223380922946,
-          0.06614488745508658,
-          0.075869307870809,
-          0.06555761521952502,
-          0.04248556861019776,
-          0.022026713864896436,
-          0.009516488766210616
+          0.014653129454185775,
+          0.065578924343366,
+          0.07586396334590349,
+          0.06611407878531136,
+          0.043212922389452096,
+          0.0225955705138154,
+          0.009845816533062234
         ],
         [
-          0.005403831268156327,
-          0.014008126642947826,
-          0.018156341520246384,
-          0.01568864254311414,
-          0.010167253597227059,
-          0.005271229575216388,
-          0.002277398133209907
+          0.005356794337248269,
+          0.014005049587301806,
+          0.018307723014389453,
+          0.015954851135764732,
+          0.0104282742273986,
+          0.005452831991295845,
+          0.00237602247480698
         ],
         [
-          0.0008621299686341462,
-          0.002234863596588225,
-          0.0028966718923297136,
-          0.002502973951705563,
-          0.001622088771817514,
-          0.0008409746275988315,
-          0.00036333724791181264
+          0.0008618119648739815,
+          0.0022531608538830343,
+          0.002945383703400584,
+          0.0025668488915048682,
+          0.0016777219613728397,
+          0.0008772626979292185,
+          0.00038225932688131127
         ],
         [
-          0.00010315848783025123,
-          0.00026741344984929083,
-          0.0003466023720605997,
-          0.000299494295907054,
-          0.00019409164617282122,
-          0.00010062713748849964,
-          4.3475255971403646e-05
+          0.00010398754591465436,
+          0.00027186982462064623,
+          0.00035539448925895256,
+          0.00030971990160333016,
+          0.00020243649032627775,
+          0.00010585185492692419,
+          4.612399331353877e-05
         ],
         [
-          9.874774336666167e-06,
-          2.5597966075233336e-05,
-          3.3178270452001966e-05,
-          2.8668882700833956e-05,
-          1.8579287530294902e-05,
-          9.632462589784302e-06,
-          4.1616385716398075e-06
+          1.0037836693932214e-05,
+          2.624338210452429e-05,
+          3.4305952830473326e-05,
+          2.9897020511538586e-05,
+          1.954103650504173e-05,
+          1.0217796988673176e-05,
+          4.45231309654436e-06
         ],
         [
-          7.877132414650553e-07,
-          2.0419562153601696e-06,
-          2.6466390089451086e-06,
-          2.2869240097571274e-06,
-          1.4820744561481158e-06,
-          7.683839722510093e-07,
-          3.3197495935680746e-07
+          8.074537885587052e-07,
+          2.1110443366448903e-06,
+          2.7596057225982386e-06,
+          2.4049467245519005e-06,
+          1.5719008427281813e-06,
+          8.219299776230851e-07,
+          3.581485919000309e-07
         ]
       ],
       "home_elo": 1450.0,
       "away_elo": 1634.3,
       "home_form": "WWWDD",
       "away_form": "WDDWW",
-      "home_attack_strength": 0.577,
-      "away_attack_strength": 2.333,
-      "home_defense_strength": 0.897,
-      "away_defense_strength": 0.433,
+      "home_attack_strength": 0.579,
+      "away_attack_strength": 2.353,
+      "home_defense_strength": 0.905,
+      "away_defense_strength": 0.434,
       "predictions": {
         "winner": {
           "pick": "away",
-          "confidence": 75.2
+          "confidence": 75.4
         },
         "over15": {
           "pick": "over",
-          "confidence": 74.2
+          "confidence": 74.7
         },
         "over25": {
           "pick": "no_pick",
@@ -3115,15 +2789,15 @@
         },
         "fh_over05": {
           "pick": "over",
-          "confidence": 61.5
+          "confidence": 61.9
         }
       },
       "expected_corners": 4.0,
       "expected_cards": 1.0,
       "red_card_probability": 0.05,
       "reasoning": {
-        "winner": "Model favours FC Tokyo win (82%). xG: Mito Hollyhock 0.48 — FC Tokyo 2.59. Elo gap of 184 pts favours away. Home form: 53%, Away form: 82%.",
-        "over25": "Combined xG 3.07 goals expected. Poisson model gives Over 2.5 a 59% probability. Mito Hollyhock scores 0.9/game at home, FC Tokyo concedes 0.7/game away.",
+        "winner": "Model favours FC Tokyo win (82%). xG: Mito Hollyhock 0.48 — FC Tokyo 2.61. Elo gap of 184 pts favours away. Home form: 53%, Away form: 82%.",
+        "over25": "Combined xG 3.10 goals expected. Poisson model gives Over 2.5 a 59% probability. Mito Hollyhock scores 0.9/game at home, FC Tokyo concedes 0.7/game away.",
         "btts": "Mito Hollyhock scored in 67% of home games. FC Tokyo scored in 100% of away games. BTTS probability: 36%.",
         "corners": "Expected 4.0 total corners. Mito Hollyhock avg 0.0 at home, FC Tokyo avg 0.0 away.",
         "cards": "Expected 1.0 total cards. Mito Hollyhock avg 0.0 yellows at home, FC Tokyo avg 0.0 away."
@@ -3164,85 +2838,85 @@
       "is_featured": false,
       "home_xg_adjustment": 1.0,
       "away_xg_adjustment": 1.0,
-      "xg_home": 1.439,
-      "xg_away": 1.05,
-      "home_win_probability": 0.44339,
-      "draw_probability": 0.29737,
-      "away_win_probability": 0.25923,
+      "xg_home": 1.451,
+      "xg_away": 1.059,
+      "home_win_probability": 0.44454,
+      "draw_probability": 0.29588,
+      "away_win_probability": 0.25959,
       "most_likely_score": "1-1",
       "score_matrix": [
         [
-          0.0993948026724694,
-          0.07090259133191731,
-          0.04578188143333974,
-          0.016020953033838273,
-          0.00420479010598617,
-          0.0008828568337005294,
-          0.00015447385980536736
+          0.09760450247766461,
+          0.06988641208808007,
+          0.0455970023698161,
+          0.01609173757239272,
+          0.0042592276570932374,
+          0.0009018799941689838,
+          0.00015914221805911333
         ],
         [
-          0.10323353952501191,
-          0.14182124517513625,
-          0.06587927644697715,
-          0.02305385363851952,
-          0.006050614809203785,
-          0.0012704145742709649,
-          0.00022228501309556187
+          0.10180482436632535,
+          0.14123552950594465,
+          0.06616425505948796,
+          0.023350171584852617,
+          0.006180419992847852,
+          0.001308687301048269,
+          0.00023092584510261724
         ],
         [
-          0.08601458011341363,
-          0.0903000600944368,
-          0.04739952716334482,
-          0.016587033445005638,
-          0.00435336112464166,
-          0.0009140514797598204,
-          0.00015993200114618132
+          0.08565145686852446,
+          0.09068232745495951,
+          0.048004346997105374,
+          0.01694131881623107,
+          0.004484098334633496,
+          0.0009494957549774097,
+          0.0001675443090674712
         ],
         [
-          0.04125779401772734,
-          0.04331336936426763,
-          0.022735679528568486,
-          0.007956144276201331,
-          0.0020881352478664015,
-          0.0004384343633812443,
-          7.671305901199278e-05
+          0.04142863597700898,
+          0.043862010887289714,
+          0.0232191569153325,
+          0.008194323317645871,
+          0.0021689073879478968,
+          0.00045926030254285006,
+          8.103927760423774e-05
         ],
         [
-          0.01484229968597875,
-          0.015581783365289172,
-          0.008179055064902225,
-          0.0028621859336814205,
-          0.0007511969525169456,
-          0.0001577247249608085,
-          2.759716651828126e-05
+          0.015028920187108764,
+          0.015911667022708596,
+          0.008423131678439595,
+          0.002972625774997946,
+          0.0007868068850924509,
+          0.00016660424050297766,
+          2.9398332974586406e-05
         ],
         [
-          0.0042715586756529094,
-          0.0044843793296413335,
-          0.002353901643296599,
-          0.00082372647197646,
-          0.00021619169047496485,
-          4.539258952625592e-05,
-          7.942361935729149e-06
+          0.0043615907048609,
+          0.004617775470297352,
+          0.0024445038217725187,
+          0.000862695176223118,
+          0.00022834172740390218,
+          4.835074627593659e-05,
+          8.531783670682277e-06
         ],
         [
-          0.0010244489233241093,
-          0.0010754897508988934,
-          0.0005645367855604748,
-          0.0001975545137983774,
-          5.18493040493805e-05,
-          1.0886515438058031e-05,
-          1.9048185338258147e-06
+          0.0010548259200643595,
+          0.0011167827493942665,
+          0.00059118935438585,
+          0.00020863792468662107,
+          5.5223148845551244e-05,
+          1.1693353154268461e-05,
+          2.063363384874171e-06
         ]
       ],
       "home_elo": 1527.6,
       "away_elo": 1547.3,
       "home_form": "DWWDD",
       "away_form": "DDLLW",
-      "home_attack_strength": 0.909,
-      "away_attack_strength": 0.954,
-      "home_defense_strength": 0.888,
-      "away_defense_strength": 0.826,
+      "home_attack_strength": 0.911,
+      "away_attack_strength": 0.963,
+      "home_defense_strength": 0.896,
+      "away_defense_strength": 0.829,
       "predictions": {
         "winner": {
           "pick": "no_pick",
@@ -3250,7 +2924,7 @@
         },
         "over15": {
           "pick": "over",
-          "confidence": 61.7
+          "confidence": 62.3
         },
         "over25": {
           "pick": "no_pick",
@@ -3285,9 +2959,9 @@
       "expected_cards": 1.0,
       "red_card_probability": 0.05,
       "reasoning": {
-        "winner": "Model favours Nagoya Grampus win (44%). xG: Nagoya Grampus 1.44 — Sanfrecce Hiroshima 1.05. Teams are closely matched on Elo. Home form: 47%, Away form: 36%.",
-        "over25": "Combined xG 2.49 goals expected. Poisson model gives Over 2.5 a 45% probability. Nagoya Grampus scores 1.4/game at home, Sanfrecce Hiroshima concedes 1.3/game away.",
-        "btts": "Nagoya Grampus scored in 90% of home games. Sanfrecce Hiroshima scored in 73% of away games. BTTS probability: 51%.",
+        "winner": "Model favours Nagoya Grampus win (44%). xG: Nagoya Grampus 1.45 — Sanfrecce Hiroshima 1.06. Teams are closely matched on Elo. Home form: 47%, Away form: 36%.",
+        "over25": "Combined xG 2.51 goals expected. Poisson model gives Over 2.5 a 46% probability. Nagoya Grampus scores 1.4/game at home, Sanfrecce Hiroshima concedes 1.3/game away.",
+        "btts": "Nagoya Grampus scored in 90% of home games. Sanfrecce Hiroshima scored in 73% of away games. BTTS probability: 52%.",
         "corners": "Expected 4.0 total corners. Nagoya Grampus avg 0.0 at home, Sanfrecce Hiroshima avg 0.0 away.",
         "cards": "Expected 1.0 total cards. Nagoya Grampus avg 0.0 yellows at home, Sanfrecce Hiroshima avg 0.0 away."
       },
@@ -3327,85 +3001,85 @@
       "is_featured": false,
       "home_xg_adjustment": 1.0,
       "away_xg_adjustment": 1.0,
-      "xg_home": 1.674,
-      "xg_away": 1.211,
-      "home_win_probability": 0.46651,
-      "draw_probability": 0.27116,
-      "away_win_probability": 0.26233,
+      "xg_home": 1.688,
+      "xg_away": 1.222,
+      "home_win_probability": 0.46767,
+      "draw_probability": 0.26971,
+      "away_win_probability": 0.26262,
       "most_likely_score": "1-1",
       "score_matrix": [
         [
-          0.07070393223717318,
-          0.05303230176932451,
-          0.04105394361529559,
-          0.016577060680078616,
-          0.0050202048194091025,
-          0.001216256942781432,
-          0.0002455545480841809
+          0.06923519877140616,
+          0.052065286486075515,
+          0.04074772981578556,
+          0.016594549032886857,
+          0.00506860858598443,
+          0.0012385171996901593,
+          0.00025219361288650273
         ],
         [
-          0.07890999021474843,
-          0.12820429958943316,
-          0.0687176108422401,
-          0.027747297930653145,
-          0.008403004699406368,
-          0.0020358159026429828,
-          0.00041101829422068257
+          0.07752703139864973,
+          0.12724185791753714,
+          0.06878676007621198,
+          0.028013468923510813,
+          0.008556382510155738,
+          0.002090756610257712,
+          0.00042573124001761054
         ],
         [
-          0.07838508270965598,
-          0.09495270062241933,
-          0.05751104064587625,
-          0.023222227308900008,
-          0.0070326301932195495,
-          0.0017038120168818885,
-          0.0003439888193929216
+          0.07779285448058476,
+          0.09504362652268715,
+          0.05805990153529161,
+          0.02364494628848576,
+          0.0072220689779185,
+          0.0017647163900630044,
+          0.00035934115589299394
         ],
         [
-          0.04373461788026703,
-          0.05297844863930141,
-          0.032088036391573024,
-          0.012956741290244673,
-          0.0039238255999926,
-          0.0009506345457865693,
-          0.00019192707401940865
+          0.04377436846168091,
+          0.053481450900826,
+          0.032670552322888145,
+          0.013305111349875354,
+          0.004063888780093307,
+          0.0009930133815601915,
+          0.00020220278927330084
         ],
         [
-          0.018301155669674548,
-          0.022169322213814964,
-          0.013427535842294969,
-          0.005421868323478761,
-          0.0016419611421486658,
-          0.0003978018249762775,
-          8.031366064453886e-05
+          0.018474016800899506,
+          0.022570679080001564,
+          0.013787893548619473,
+          0.005615131851201983,
+          0.0017150755622242929,
+          0.00041907962442724357,
+          8.533527398558981e-05
         ],
         [
-          0.006126630391743413,
-          0.007421566467770856,
-          0.004495101329253449,
-          0.0018150647888154155,
-          0.0005496750706415162,
-          0.00013317108464516963,
-          2.6886395758730186e-05
+          0.006237244465261436,
+          0.007620369987001269,
+          0.004655103632879308,
+          0.001895795074675773,
+          0.0005790481665832282,
+          0.00014149072701045686,
+          2.881111190351805e-05
         ],
         [
-          0.0017091634646162171,
-          0.0020704154561093386,
-          0.0012540111726115613,
-          0.0005063537743578284,
-          0.00015334441415250366,
-          3.715111535462936e-05,
-          7.500574114600284e-06
+          0.001754861929356737,
+          0.002144007221823829,
+          0.0013097232580906594,
+          0.0005333859560803796,
+          0.0001629164270312328,
+          3.980871546250197e-05,
+          8.106067303199945e-06
         ]
       ],
       "home_elo": 1407.2,
       "away_elo": 1470.6,
       "home_form": "LLLLL",
       "away_form": "DLWDW",
-      "home_attack_strength": 0.779,
-      "away_attack_strength": 0.808,
-      "home_defense_strength": 1.211,
-      "away_defense_strength": 1.121,
+      "home_attack_strength": 0.781,
+      "away_attack_strength": 0.815,
+      "home_defense_strength": 1.222,
+      "away_defense_strength": 1.125,
       "predictions": {
         "winner": {
           "pick": "no_pick",
@@ -3413,7 +3087,7 @@
         },
         "over15": {
           "pick": "over",
-          "confidence": 71.6
+          "confidence": 72.2
         },
         "over25": {
           "pick": "no_pick",
@@ -3441,16 +3115,16 @@
         },
         "fh_over05": {
           "pick": "over",
-          "confidence": 58.3
+          "confidence": 58.8
         }
       },
       "expected_corners": 4.0,
       "expected_cards": 1.0,
       "red_card_probability": 0.05,
       "reasoning": {
-        "winner": "Model favours Avispa Fukuoka win (47%). xG: Avispa Fukuoka 1.67 — Shimizu S-Pulse 1.21. Elo gap of 63 pts favours away. Home form: 16%, Away form: 26%.",
-        "over25": "Combined xG 2.88 goals expected. Poisson model gives Over 2.5 a 55% probability. Avispa Fukuoka scores 1.2/game at home, Shimizu S-Pulse concedes 1.7/game away.",
-        "btts": "Avispa Fukuoka scored in 90% of home games. Shimizu S-Pulse scored in 55% of away games. BTTS probability: 58%.",
+        "winner": "Model favours Avispa Fukuoka win (47%). xG: Avispa Fukuoka 1.69 — Shimizu S-Pulse 1.22. Elo gap of 63 pts favours away. Home form: 16%, Away form: 26%.",
+        "over25": "Combined xG 2.91 goals expected. Poisson model gives Over 2.5 a 56% probability. Avispa Fukuoka scores 1.2/game at home, Shimizu S-Pulse concedes 1.7/game away.",
+        "btts": "Avispa Fukuoka scored in 90% of home games. Shimizu S-Pulse scored in 55% of away games. BTTS probability: 59%.",
         "corners": "Expected 4.0 total corners. Avispa Fukuoka avg 0.0 at home, Shimizu S-Pulse avg 0.0 away.",
         "cards": "Expected 1.0 total cards. Avispa Fukuoka avg 0.0 yellows at home, Shimizu S-Pulse avg 0.0 away."
       },
@@ -3490,93 +3164,93 @@
       "is_featured": false,
       "home_xg_adjustment": 1.0,
       "away_xg_adjustment": 1.0,
-      "xg_home": 2.136,
-      "xg_away": 0.879,
-      "home_win_probability": 0.64794,
-      "draw_probability": 0.21993,
-      "away_win_probability": 0.13213,
+      "xg_home": 2.154,
+      "xg_away": 0.887,
+      "home_win_probability": 0.64964,
+      "draw_probability": 0.21839,
+      "away_win_probability": 0.13197,
       "most_likely_score": "2-0",
       "score_matrix": [
         [
-          0.061414593934523996,
-          0.03135614243475001,
-          0.019085333590727605,
-          0.005594253574959026,
-          0.0012298320427110514,
-          0.00021629149741070368,
-          3.169945856254059e-05
+          0.06008170454168385,
+          0.030736655841654064,
+          0.018930963756220665,
+          0.005596865132954921,
+          0.0012410184071925516,
+          0.00022014133275033743,
+          3.254196050076226e-05
         ],
         [
-          0.09337111894724959,
-          0.10475526324622834,
-          0.040759707697425394,
-          0.011947401360141172,
-          0.002626498213381189,
-          0.0004619242398876313,
-          6.769913971027138e-05
+          0.09170388392239574,
+          0.10388778463045356,
+          0.04077081740700576,
+          0.012053732146223134,
+          0.002672728949774387,
+          0.0004741090943322751,
+          7.008424646138796e-05
         ],
         [
-          0.11257321554774118,
-          0.09899168550481305,
-          0.04352435768758869,
-          0.012757769856843557,
-          0.0028046483687672852,
-          0.0004932556433103843,
-          7.229103784956759e-05
+          0.11161931888637264,
+          0.09899944061231986,
+          0.04390319408564684,
+          0.012979807017092115,
+          0.0028780717504110886,
+          0.0005105343701709409,
+          7.546874138000253e-05
         ],
         [
-          0.08013922206237012,
-          0.07047072990141393,
-          0.030984352262447962,
-          0.009082069359070667,
-          0.0019965880634917653,
-          0.00035114146238457775,
-          5.1462930210861744e-05
+          0.08012993823263509,
+          0.07107030521666367,
+          0.03151748519339667,
+          0.009318020795395614,
+          0.0020661272071038263,
+          0.0003665054396997333,
+          5.4177947380510467e-05
         ],
         [
-          0.04278745313558783,
-          0.03762530974833673,
-          0.01654297965775422,
-          0.004849044039546065,
-          0.0010660063324702729,
-          0.00018747934505838836,
-          2.7476779259268874e-05
+          0.04314311625370761,
+          0.038265278967857905,
+          0.01696946931090259,
+          0.005016956998807336,
+          0.0011124327343450303,
+          0.00019733182305314547,
+          2.9170189491955022e-05
         ],
         [
-          0.018275856428007668,
-          0.016070943901262243,
-          0.0070660228398848795,
-          0.0020711780249925995,
-          0.00045532456960775973,
-          8.00782786170136e-05,
-          1.1736189841801808e-05
+          0.01858310160856063,
+          0.016482063162938817,
+          0.007309285926251424,
+          0.00216096169609918,
+          0.0004791598829684929,
+          8.499704325563112e-05,
+          1.2564521118091076e-05
         ],
         [
-          0.0065051571527819235,
-          0.005720334698572039,
-          0.002515099043356212,
-          0.0007372206384439263,
-          0.00016206944350263564,
-          2.85032763843351e-05,
-          4.177410760286125e-06
+          0.006670273564294881,
+          0.005916120597981532,
+          0.002623616752183483,
+          0.0007756619954283645,
+          0.00017199106843192506,
+          3.050909060358836e-05,
+          4.5099464463682255e-06
         ]
       ],
       "home_elo": 1438.3,
       "away_elo": 1456.5,
       "home_form": "DLLDL",
       "away_form": "LDLDL",
-      "home_attack_strength": 0.909,
-      "away_attack_strength": 0.628,
-      "home_defense_strength": 1.131,
-      "away_defense_strength": 1.226,
+      "home_attack_strength": 0.911,
+      "away_attack_strength": 0.633,
+      "home_defense_strength": 1.14,
+      "away_defense_strength": 1.23,
       "predictions": {
         "winner": {
           "pick": "home",
-          "confidence": 53.4
+          "confidence": 53.6
         },
         "over15": {
           "pick": "over",
-          "confidence": 73.9
+          "confidence": 74.4
         },
         "over25": {
           "pick": "no_pick",
@@ -3604,15 +3278,15 @@
         },
         "fh_over05": {
           "pick": "over",
-          "confidence": 60.5
+          "confidence": 61.0
         }
       },
       "expected_corners": 4.0,
       "expected_cards": 1.0,
       "red_card_probability": 0.05,
       "reasoning": {
-        "winner": "Model favours V-Varen Nagasaki win (65%). xG: V-Varen Nagasaki 2.14 — Urawa Red Diamonds 0.88. Teams are closely matched on Elo. Home form: 36%, Away form: 16%.",
-        "over25": "Combined xG 3.02 goals expected. Poisson model gives Over 2.5 a 58% probability. V-Varen Nagasaki scores 1.4/game at home, Urawa Red Diamonds concedes 1.9/game away.",
+        "winner": "Model favours V-Varen Nagasaki win (65%). xG: V-Varen Nagasaki 2.15 — Urawa Red Diamonds 0.89. Teams are closely matched on Elo. Home form: 36%, Away form: 16%.",
+        "over25": "Combined xG 3.04 goals expected. Poisson model gives Over 2.5 a 58% probability. V-Varen Nagasaki scores 1.4/game at home, Urawa Red Diamonds concedes 1.9/game away.",
         "btts": "V-Varen Nagasaki scored in 90% of home games. Urawa Red Diamonds scored in 56% of away games. BTTS probability: 53%.",
         "corners": "Expected 4.0 total corners. V-Varen Nagasaki avg 0.0 at home, Urawa Red Diamonds avg 0.0 away.",
         "cards": "Expected 1.0 total cards. V-Varen Nagasaki avg 0.0 yellows at home, Urawa Red Diamonds avg 0.0 away."
@@ -3653,85 +3327,85 @@
       "is_featured": false,
       "home_xg_adjustment": 1.0,
       "away_xg_adjustment": 1.0,
-      "xg_home": 2.333,
-      "xg_away": 0.628,
-      "home_win_probability": 0.74452,
-      "draw_probability": 0.18192,
-      "away_win_probability": 0.07356,
+      "xg_home": 2.25,
+      "xg_away": 0.57,
+      "home_win_probability": 0.74513,
+      "draw_probability": 0.18582,
+      "away_win_probability": 0.06905,
       "most_likely_score": "2-0",
       "score_matrix": [
         [
-          0.06224930991319075,
-          0.022882820214915077,
-          0.01031515654515308,
-          0.0021597602569225867,
-          0.0003391536774282489,
-          4.260666119562838e-05,
-          4.460435143552071e-06
+          0.07013855781306101,
+          0.024249033093471355,
+          0.009769904380423928,
+          0.0018566875155429606,
+          0.00026463579346388985,
+          3.0175073660376404e-05,
+          2.8672584891449614e-06
         ],
         [
-          0.11202561289072648,
-          0.08658485012122133,
-          0.024064921368591632,
-          0.005038649731619754,
-          0.0007912343882957888,
-          9.939994094736301e-05,
-          1.0406048665322547e-05
+          0.1252211334963636,
+          0.08713032716556832,
+          0.021980150629809597,
+          0.004177141318383141,
+          0.0005953727258611191,
+          6.788732402024738e-05,
+          6.450705250737767e-06
         ],
         [
-          0.14229548407767054,
-          0.08938035886471937,
-          0.028071335512044028,
-          0.005877502152513636,
-          0.0009229619179851856,
-          0.0001159483984789803,
-          1.2138484849577658e-05
+          0.15213582643317008,
+          0.08673637282610366,
+          0.024725268687233345,
+          0.004698827736944492,
+          0.0006697292872962539,
+          7.636582456270578e-05,
+          7.256338831924549e-06
         ],
         [
-          0.11065689665640155,
-          0.06950714703360986,
-          0.021829834536898556,
-          0.004570673148934736,
-          0.0007177466118357844,
-          9.016793492167605e-05,
-          9.439562135589874e-06
+          0.11409079185025925,
+          0.0650459637940475,
+          0.01854215111176356,
+          0.0035237786512531456,
+          0.0005022481982342575,
+          5.726880774190523e-05,
+          5.441725743881421e-06
         ],
         [
-          0.0645397262094861,
-          0.040539472682674035,
-          0.012732071716998685,
-          0.0026658075776448435,
-          0.00041861981688773493,
-          5.258970754249033e-05,
-          5.5055470935544115e-06
+          0.06416983966004122,
+          0.036584802327212444,
+          0.010428947371631542,
+          0.0019819330498219946,
+          0.00028248718259872135,
+          3.221057677593317e-05,
+          3.060673546004456e-06
         ],
         [
-          0.030113812225399755,
-          0.01891545161069082,
-          0.005940701013845753,
-          0.0012438483014581693,
-          0.00019532525624094764,
-          2.4538012026621718e-05,
-          2.5688521025833624e-06
+          0.02887362427916075,
+          0.01646156266432253,
+          0.004692570678544793,
+          0.0008917832821490751,
+          0.00012710689035916656,
+          1.4493352275313414e-05,
+          1.3771693754679786e-06
         ],
         [
-          0.011709089114653275,
-          0.007354854539694552,
-          0.002309910052369917,
-          0.00048364287118053445,
-          7.594790106775933e-05,
-          9.541062664719909e-06,
-          9.988412614907225e-07
+          0.010826557868811378,
+          0.006172486663718995,
+          0.0017595431565347423,
+          0.000334386262606938,
+          4.76604561551834e-05,
+          5.434479426782602e-06,
+          5.163883755812408e-07
         ]
       ],
-      "home_elo": 1494.5,
+      "home_elo": 1511.3,
       "away_elo": 1471.3,
-      "home_form": "LDDLL",
+      "home_form": "DDLLW",
       "away_form": "DLLWL",
-      "home_attack_strength": 1.154,
-      "away_attack_strength": 0.808,
-      "home_defense_strength": 0.628,
-      "away_defense_strength": 1.055,
+      "home_attack_strength": 1.107,
+      "away_attack_strength": 0.815,
+      "home_defense_strength": 0.57,
+      "away_defense_strength": 1.058,
       "predictions": {
         "winner": {
           "pick": "home",
@@ -3739,7 +3413,7 @@
         },
         "over15": {
           "pick": "over",
-          "confidence": 69.4
+          "confidence": 66.3
         },
         "over25": {
           "pick": "no_pick",
@@ -3767,22 +3441,22 @@
         },
         "fh_over05": {
           "pick": "over",
-          "confidence": 56.6
+          "confidence": 54.2
         }
       },
       "expected_corners": 4.0,
       "expected_cards": 1.0,
       "red_card_probability": 0.05,
       "reasoning": {
-        "winner": "Model favours Kashima Antlers win (74%). xG: Kashima Antlers 2.33 — Tokyo Verdy 1969 0.63. Teams are closely matched on Elo. Home form: 55%, Away form: 25%.",
-        "over25": "Combined xG 2.96 goals expected. Poisson model gives Over 2.5 a 56% probability. Kashima Antlers scores 1.8/game at home, Tokyo Verdy 1969 concedes 1.6/game away.",
-        "btts": "Kashima Antlers scored in 100% of home games. Tokyo Verdy 1969 scored in 75% of away games. BTTS probability: 43%.",
+        "winner": "Model favours Kashima Antlers win (75%). xG: Kashima Antlers 2.25 — Tokyo Verdy 1969 0.57. Elo gap of 40 pts favours home. Home form: 66%, Away form: 25%.",
+        "over25": "Combined xG 2.82 goals expected. Poisson model gives Over 2.5 a 53% probability. Kashima Antlers scores 1.7/game at home, Tokyo Verdy 1969 concedes 1.6/game away.",
+        "btts": "Kashima Antlers scored in 100% of home games. Tokyo Verdy 1969 scored in 75% of away games. BTTS probability: 40%.",
         "corners": "Expected 4.0 total corners. Kashima Antlers avg 0.0 at home, Tokyo Verdy 1969 avg 0.0 away.",
         "cards": "Expected 1.0 total cards. Kashima Antlers avg 0.0 yellows at home, Tokyo Verdy 1969 avg 0.0 away."
       },
       "no_prediction_reason": null,
       "data_freshness_score": 100.0,
-      "home_matches_used": 19,
+      "home_matches_used": 20,
       "away_matches_used": 14,
       "ml_used": false
     },
@@ -3816,85 +3490,85 @@
       "is_featured": false,
       "home_xg_adjustment": 1.0,
       "away_xg_adjustment": 1.0,
-      "xg_home": 2.035,
-      "xg_away": 0.872,
-      "home_win_probability": 0.62941,
-      "draw_probability": 0.23047,
-      "away_win_probability": 0.14013,
+      "xg_home": 2.052,
+      "xg_away": 0.88,
+      "home_win_probability": 0.63115,
+      "draw_probability": 0.22889,
+      "away_win_probability": 0.13996,
       "most_likely_score": "2-0",
       "score_matrix": [
         [
-          0.0675672037694455,
-          0.03521463505232899,
-          0.02088122807004762,
-          0.006070775423420502,
-          0.0013237121681005496,
-          0.00023090478981878677,
-          3.356534200190771e-05
+          0.06613982242609373,
+          0.03454766682798336,
+          0.020724267851269733,
+          0.006076617224907181,
+          0.0013363057200513958,
+          0.00023509303434452955,
+          3.446612426084176e-05
         ],
         [
-          0.09905707188634456,
-          0.11011281707880999,
-          0.04249509647751719,
-          0.01235455052960428,
-          0.002693868200816411,
-          0.0004699111224471099,
-          6.830836011594196e-05
+          0.09737089851838181,
+          0.10928256213047648,
+          0.0425349932013063,
+          0.012471797517929291,
+          0.002742666478023269,
+          0.00048251068212797554,
+          7.07391147244057e-05
         ],
         [
-          0.11368491253557783,
-          0.09915445165191211,
-          0.04324058955190983,
-          0.012571286873806412,
-          0.0027411268318939448,
-          0.00047815479092659516,
-          6.950669624435844e-05
+          0.11282508308088787,
+          0.09924522036259563,
+          0.04364992914633471,
+          0.012798710826367965,
+          0.002814557812931928,
+          0.0004951583508561355,
+          7.259334287374291e-05
         ],
         [
-          0.07711952748550624,
-          0.06726261461552231,
-          0.029332773892880526,
-          0.008527883621226287,
-          0.0018594763486082426,
-          0.00032436205226133184,
-          4.715070321900466e-05
+          0.07718831816276292,
+          0.06789777092377093,
+          0.029862726680323467,
+          0.008756128835558883,
+          0.0019255557188141018,
+          0.0003387583619099215,
+          4.966411628715381e-05
         ],
         [
-          0.039236219127097204,
-          0.03422130259566386,
-          0.0149236799237775,
-          0.004338744302027817,
-          0.0009460486060337884,
-          0.00016502617396654075,
-          2.398893488870617e-05
+          0.03960579707611036,
+          0.03483876059401424,
+          0.01532274729119325,
+          0.004492823138109559,
+          0.0009880143896552201,
+          0.000173818982703427,
+          2.548296113261181e-05
         ],
         [
-          0.015969816637467524,
-          0.013928659277229277,
-          0.006074194640593907,
-          0.0017659436225441283,
-          0.0003850580689120822,
-          6.716849373512633e-05,
-          9.763909469967514e-06
+          0.016257580933180783,
+          0.014300784526074757,
+          0.006289756111372667,
+          0.0018442359749992648,
+          0.0004055649699991963,
+          7.135006457750706e-05,
+          1.0460370289591549e-05
         ],
         [
-          0.00541665857695165,
-          0.004724336756781035,
-          0.0020602514884769693,
-          0.0005989745459584444,
-          0.0001306043856949269,
-          2.278227771493003e-05,
-          3.3117327002363036e-06
+          0.005561242657040862,
+          0.004891879872068815,
+          0.002151541495177754,
+          0.0006308591552438688,
+          0.00013873190732563383,
+          2.440676902313411e-05,
+          3.5781865519852568e-06
         ]
       ],
       "home_elo": 1528.8,
       "away_elo": 1553.3,
       "home_form": "DLWWL",
       "away_form": "DWDDW",
-      "home_attack_strength": 1.363,
-      "away_attack_strength": 0.969,
-      "home_defense_strength": 0.727,
-      "away_defense_strength": 0.779,
+      "home_attack_strength": 1.367,
+      "away_attack_strength": 0.977,
+      "home_defense_strength": 0.733,
+      "away_defense_strength": 0.781,
       "predictions": {
         "winner": {
           "pick": "no_pick",
@@ -3902,7 +3576,7 @@
         },
         "over15": {
           "pick": "over",
-          "confidence": 71.2
+          "confidence": 71.8
         },
         "over25": {
           "pick": "no_pick",
@@ -3930,15 +3604,15 @@
         },
         "fh_over05": {
           "pick": "over",
-          "confidence": 58.2
+          "confidence": 58.6
         }
       },
       "expected_corners": 4.0,
       "expected_cards": 1.0,
       "red_card_probability": 0.05,
       "reasoning": {
-        "winner": "Model favours Vissel Kobe win (63%). xG: Vissel Kobe 2.04 — Yokohama F. Marinos 0.87. Teams are closely matched on Elo. Home form: 61%, Away form: 54%.",
-        "over25": "Combined xG 2.91 goals expected. Poisson model gives Over 2.5 a 55% probability. Vissel Kobe scores 2.1/game at home, Yokohama F. Marinos concedes 1.2/game away.",
+        "winner": "Model favours Vissel Kobe win (63%). xG: Vissel Kobe 2.05 — Yokohama F. Marinos 0.88. Teams are closely matched on Elo. Home form: 61%, Away form: 54%.",
+        "over25": "Combined xG 2.93 goals expected. Poisson model gives Over 2.5 a 56% probability. Vissel Kobe scores 2.1/game at home, Yokohama F. Marinos concedes 1.2/game away.",
         "btts": "Vissel Kobe scored in 80% of home games. Yokohama F. Marinos scored in 60% of away games. BTTS probability: 52%.",
         "corners": "Expected 4.0 total corners. Vissel Kobe avg 0.0 at home, Yokohama F. Marinos avg 0.0 away.",
         "cards": "Expected 1.0 total cards. Vissel Kobe avg 0.0 yellows at home, Yokohama F. Marinos avg 0.0 away."
@@ -4012,85 +3686,85 @@
       "is_featured": false,
       "home_xg_adjustment": 1.0,
       "away_xg_adjustment": 1.0,
-      "xg_home": 0.808,
-      "xg_away": 1.422,
-      "home_win_probability": 0.19729,
-      "draw_probability": 0.30383,
-      "away_win_probability": 0.49888,
-      "most_likely_score": "1-1",
+      "xg_home": 0.828,
+      "xg_away": 1.176,
+      "home_win_probability": 0.24164,
+      "draw_probability": 0.33581,
+      "away_win_probability": 0.42255,
+      "most_likely_score": "0-0",
       "score_matrix": [
         [
-          0.12376365413737175,
-          0.13701639360481188,
-          0.10881359716952256,
-          0.05156199220542595,
-          0.018324725328562098,
-          0.00520997027468476,
-          0.0012343882275819037
+          0.15178822913792198,
+          0.14142521593327123,
+          0.0932293201628754,
+          0.036559899743636715,
+          0.010752729937290336,
+          0.002530011338434785,
+          0.0004960722695491281
         ],
         [
-          0.07090071545412413,
-          0.13971233245449516,
-          0.08788081585302479,
-          0.0416428650452639,
-          0.014799545774116518,
-          0.004207713467977737,
-          0.000996925451791338
+          0.09452851117735744,
+          0.1483542863318969,
+          0.0772263293913658,
+          0.030284323163408542,
+          0.008907003317656419,
+          0.002095730062651021,
+          0.000410920517528118
         ],
         [
-          0.03512120762394013,
-          0.049927200667656026,
-          0.03548746662129641,
-          0.016815954300884985,
-          0.005976257520727505,
-          0.0016991318275489111,
-          0.0004025720329398632
+          0.04622009159569312,
+          0.05437565924308232,
+          0.031985141266956264,
+          0.012542980641315794,
+          0.00368904959779612,
+          0.000867996998427773,
+          0.00017019261314389378
         ],
         [
-          0.009454946991985604,
-          0.013440854335804222,
-          0.009553547229267333,
-          0.0045270071074134345,
-          0.0016088626186765138,
-          0.00045742166766839313,
-          0.00010837603514828326
+          0.012762108214569533,
+          0.01501399117875046,
+          0.008831610237337268,
+          0.003463318023641456,
+          0.0010186057307678576,
+          0.00023966788557573958,
+          4.6992908738959204e-05
         ],
         [
-          0.0019090179837734594,
-          0.0027137997353215413,
-          0.001928926041040698,
-          0.0009140334671413749,
-          0.00032484028467613045,
-          9.235653996651607e-05,
-          2.188185722072341e-05
+          0.0026428669944840557,
+          0.0031092027331734045,
+          0.0018289118703569503,
+          0.000717208218437951,
+          0.00021094002816598792,
+          4.9632108878593175e-05,
+          9.731621562275379e-06
         ],
         [
-          0.00030835495242518716,
-          0.00043834767162458696,
-          0.0003115706099536632,
-          0.00014763964963718953,
-          5.2469966956046776e-05,
-          1.4917929914540542e-05,
-          3.534476416473407e-06
+          0.00043784276598183,
+          0.0005151004297727333,
+          0.0003029951313196591,
+          0.00011881961173270367,
+          3.494635393352879e-05,
+          8.222532529359068e-06,
+          1.6122340288815379e-06
         ],
         [
-          4.1505972133900536e-05,
-          5.9003580452707374e-05,
-          4.1938814190495925e-05,
-          1.9872965021331317e-05,
-          7.0626950182444025e-06,
-          2.0080208813206154e-06,
-          4.757565218144713e-07
+          6.044770323375163e-05,
+          7.111374295441082e-05,
+          4.183090644014985e-05,
+          1.6403999760649523e-05,
+          4.824624261950831e-06,
+          1.1351865207821944e-06,
+          2.2258183003811753e-07
         ]
       ],
-      "home_elo": 1495.3,
-      "away_elo": 1563.0,
-      "home_form": "LLWDW",
-      "away_form": "DDWDW",
-      "home_attack_strength": 0.866,
-      "away_attack_strength": 1.312,
-      "home_defense_strength": 0.875,
-      "away_defense_strength": 0.487,
+      "home_elo": 1510.7,
+      "away_elo": 1546.1,
+      "home_form": "LWDWW",
+      "away_form": "DWDWL",
+      "home_attack_strength": 0.851,
+      "away_attack_strength": 1.176,
+      "home_defense_strength": 0.815,
+      "away_defense_strength": 0.506,
       "predictions": {
         "winner": {
           "pick": "no_pick",
@@ -4114,11 +3788,11 @@
         },
         "corners_85": {
           "pick": "under",
-          "confidence": 58.2
+          "confidence": 58.7
         },
         "corners_95": {
           "pick": "under",
-          "confidence": 59.0
+          "confidence": 59.5
         },
         "cards_35": {
           "pick": "no_pick",
@@ -4133,16 +3807,16 @@
       "expected_cards": 1.0,
       "red_card_probability": 0.05,
       "reasoning": {
-        "winner": "Model favours Machida Zelvia win (50%). xG: Gamba Osaka 0.81 — Machida Zelvia 1.42. Elo gap of 68 pts favours away. Home form: 43%, Away form: 76%.",
-        "over25": "Combined xG 2.23 goals expected. Poisson model gives Over 2.5 a 38% probability. Gamba Osaka scores 1.3/game at home, Machida Zelvia concedes 0.8/game away.",
-        "btts": "Gamba Osaka scored in 67% of home games. Machida Zelvia scored in 75% of away games. BTTS probability: 44%.",
+        "winner": "Model favours Machida Zelvia win (42%). xG: Gamba Osaka 0.83 — Machida Zelvia 1.18. Elo gap of 35 pts favours away. Home form: 63%, Away form: 55%.",
+        "over25": "Combined xG 2.00 goals expected. Poisson model gives Over 2.5 a 32% probability. Gamba Osaka scores 1.3/game at home, Machida Zelvia concedes 0.8/game away.",
+        "btts": "Gamba Osaka scored in 69% of home games. Machida Zelvia scored in 67% of away games. BTTS probability: 41%.",
         "corners": "Expected 4.0 total corners. Gamba Osaka avg 0.0 at home, Machida Zelvia avg 0.0 away.",
         "cards": "Expected 1.0 total cards. Gamba Osaka avg 0.0 yellows at home, Machida Zelvia avg 0.0 away."
       },
       "no_prediction_reason": null,
       "data_freshness_score": 100.0,
-      "home_matches_used": 21,
-      "away_matches_used": 19,
+      "home_matches_used": 22,
+      "away_matches_used": 20,
       "ml_used": false
     },
     {
@@ -4175,85 +3849,85 @@
       "is_featured": false,
       "home_xg_adjustment": 1.0,
       "away_xg_adjustment": 1.0,
-      "xg_home": 1.514,
-      "xg_away": 1.968,
-      "home_win_probability": 0.28697,
-      "draw_probability": 0.24297,
-      "away_win_probability": 0.47006,
+      "xg_home": 1.493,
+      "xg_away": 1.765,
+      "home_win_probability": 0.31469,
+      "draw_probability": 0.25694,
+      "away_win_probability": 0.42838,
       "most_likely_score": "1-1",
       "score_matrix": [
         [
-          0.04285055118717095,
-          0.04882332973589327,
-          0.0598296394170892,
-          0.03925598234801827,
-          0.019317751600067573,
-          0.007604966266258819,
-          0.0024949207818579814
+          0.05181896572994683,
+          0.05488931458695259,
+          0.06009379853714357,
+          0.03534724912073565,
+          0.015593472839353176,
+          0.005503260394857789,
+          0.001618512399686978
         ],
         [
-          0.03479958048747559,
-          0.10402226124742202,
-          0.09060007769481841,
-          0.05944536997662402,
-          0.02925288891771954,
-          0.011516207373175633,
-          0.0037780608220444353
+          0.044412094309937596,
+          0.1149203830117015,
+          0.08972962326967797,
+          0.05277907911350723,
+          0.023283541353710274,
+          0.00821724527332568,
+          0.0024166970871620013
         ],
         [
-          0.03540946106739814,
-          0.06969955989159371,
-          0.06859789026208442,
-          0.045009089064817445,
-          0.022148838222700955,
-          0.008719501679474722,
-          0.002860560479286508
+          0.04302764675464636,
+          0.07592675047702804,
+          0.06699031753785553,
+          0.039403790413151674,
+          0.017383019919776376,
+          0.00613482872308626,
+          0.0018042570487031315
         ],
         [
-          0.017873526427669928,
-          0.03518203576575648,
-          0.0346259493232061,
-          0.022719101580059037,
-          0.011180001993312465,
-          0.004401316456287296,
-          0.0014439164501023687
+          0.02141571247760189,
+          0.03779024836860425,
+          0.03334240859963006,
+          0.01961204736172603,
+          0.008651873496989638,
+          0.0030534258306553004,
+          0.0008980144884763031
         ],
         [
-          0.006766474354535184,
-          0.013319047235177595,
-          0.013108526683027531,
-          0.00860088907589961,
-          0.004232471811174814,
-          0.0016662293838980325,
-          0.0005466310002811711
+          0.007994268374794182,
+          0.014106716632692666,
+          0.012446383135105293,
+          0.007320978470960898,
+          0.003229656671569644,
+          0.0011398129097183658,
+          0.00033521970529074724
         ],
         [
-          0.0020492956608586196,
-          0.004033809082203403,
-          0.003970050789267063,
-          0.0026048668389548864,
-          0.0012818471870115868,
-          0.0005046345360237357,
-          0.0001655527647446411
+          0.0023873434765273186,
+          0.00421271545429513,
+          0.0037168869233412827,
+          0.0021862776398090863,
+          0.0009644784769304458,
+          0.0003403844838456302,
+          0.00010010729426504645
         ],
         [
-          0.000517208382284442,
-          0.001018066797143649,
-          0.0010019752569248963,
-          0.0006574253728121236,
-          0.00032351706129722023,
-          0.00012736142324741042,
-          4.178278384702046e-05
+          0.0005941140793746361,
+          0.0010483759829300007,
+          0.0009249841400336348,
+          0.0005440768536255759,
+          0.0002400200256193114,
+          8.470805153999931e-05,
+          2.491269210138027e-05
         ]
       ],
       "home_elo": 1497.3,
-      "away_elo": 1532.0,
+      "away_elo": 1516.7,
       "home_form": "WWLLW",
-      "away_form": "WLWWD",
-      "home_attack_strength": 0.974,
-      "away_attack_strength": 1.312,
-      "home_defense_strength": 1.211,
-      "away_defense_strength": 0.811,
+      "away_form": "LWWDL",
+      "home_attack_strength": 0.977,
+      "away_attack_strength": 1.176,
+      "home_defense_strength": 1.222,
+      "away_defense_strength": 0.796,
       "predictions": {
         "winner": {
           "pick": "no_pick",
@@ -4261,7 +3935,7 @@
         },
         "over15": {
           "pick": "over",
-          "confidence": 81.8
+          "confidence": 78.8
         },
         "over25": {
           "pick": "no_pick",
@@ -4272,16 +3946,16 @@
           "confidence": null
         },
         "btts": {
-          "pick": "yes",
-          "confidence": 55.0
+          "pick": "no_pick",
+          "confidence": null
         },
         "corners_85": {
           "pick": "under",
-          "confidence": 58.2
+          "confidence": 58.7
         },
         "corners_95": {
           "pick": "under",
-          "confidence": 59.0
+          "confidence": 59.5
         },
         "cards_35": {
           "pick": "no_pick",
@@ -4289,23 +3963,23 @@
         },
         "fh_over05": {
           "pick": "over",
-          "confidence": 67.1
+          "confidence": 64.4
         }
       },
       "expected_corners": 4.0,
       "expected_cards": 1.0,
       "red_card_probability": 0.05,
       "reasoning": {
-        "winner": "Model favours Kashiwa Reysol win (47%). xG: Kawasaki Frontale 1.51 — Kashiwa Reysol 1.97. Elo gap of 35 pts favours away. Home form: 56%, Away form: 64%.",
-        "over25": "Combined xG 3.48 goals expected. Poisson model gives Over 2.5 a 67% probability. Kawasaki Frontale scores 1.5/game at home, Kashiwa Reysol concedes 1.2/game away.",
-        "btts": "Kawasaki Frontale scored in 80% of home games. Kashiwa Reysol scored in 38% of away games. BTTS probability: 68%.",
+        "winner": "Model favours Kashiwa Reysol win (43%). xG: Kawasaki Frontale 1.49 — Kashiwa Reysol 1.76. Teams are closely matched on Elo. Home form: 56%, Away form: 48%.",
+        "over25": "Combined xG 3.26 goals expected. Poisson model gives Over 2.5 a 63% probability. Kawasaki Frontale scores 1.5/game at home, Kashiwa Reysol concedes 1.2/game away.",
+        "btts": "Kawasaki Frontale scored in 80% of home games. Kashiwa Reysol scored in 33% of away games. BTTS probability: 66%.",
         "corners": "Expected 4.0 total corners. Kawasaki Frontale avg 0.0 at home, Kashiwa Reysol avg 0.0 away.",
         "cards": "Expected 1.0 total cards. Kawasaki Frontale avg 0.0 yellows at home, Kashiwa Reysol avg 0.0 away."
       },
       "no_prediction_reason": null,
       "data_freshness_score": 100.0,
       "home_matches_used": 21,
-      "away_matches_used": 19,
+      "away_matches_used": 20,
       "ml_used": false
     },
     {
@@ -93374,5 +93048,5 @@
     }
   ],
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T00:07:04.113992"
+  "generated_at": "2026-12-16T15:12:07.851012"
 }
