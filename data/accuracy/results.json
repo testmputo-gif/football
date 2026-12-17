@@ -1,134 +1,134 @@
 {
-  "last_updated": "2026-12-16T15:12:08.533548",
-  "total_evaluated": 34592,
+  "last_updated": "2026-12-17T10:52:13.466603",
+  "total_evaluated": 35288,
   "by_market": {
     "winner": {
-      "total": 22743,
-      "correct": 12399
+      "total": 23170,
+      "correct": 12619
     },
     "over25": {
-      "total": 24212,
-      "correct": 15141
+      "total": 24739,
+      "correct": 15506
     },
     "btts": {
-      "total": 12944,
-      "correct": 7477
+      "total": 13234,
+      "correct": 7628
     }
   },
   "calibration": {
     "winner_70": {
       "market": "winner",
       "bucket": 70,
-      "total": 3068,
-      "correct": 1648
+      "total": 3112,
+      "correct": 1672
     },
     "over25_75": {
       "market": "over25",
       "bucket": 75,
-      "total": 3421,
-      "correct": 2370
+      "total": 3497,
+      "correct": 2437
     },
     "btts_65": {
       "market": "btts",
       "bucket": 65,
-      "total": 2637,
-      "correct": 1373
+      "total": 2685,
+      "correct": 1395
     },
     "over25_65": {
       "market": "over25",
       "bucket": 65,
-      "total": 3872,
-      "correct": 2376
+      "total": 3937,
+      "correct": 2405
     },
     "btts_60": {
       "market": "btts",
       "bucket": 60,
-      "total": 3136,
-      "correct": 1915
+      "total": 3209,
+      "correct": 1952
     },
     "btts_55": {
       "market": "btts",
       "bucket": 55,
-      "total": 3610,
-      "correct": 1842
+      "total": 3667,
+      "correct": 1855
     },
     "winner_65": {
       "market": "winner",
       "bucket": 65,
-      "total": 3303,
-      "correct": 1579
+      "total": 3344,
+      "correct": 1594
     },
     "winner_60": {
       "market": "winner",
       "bucket": 60,
-      "total": 3558,
-      "correct": 1647
+      "total": 3597,
+      "correct": 1676
     },
     "over25_60": {
       "market": "over25",
       "bucket": 60,
-      "total": 3309,
-      "correct": 1824
+      "total": 3353,
+      "correct": 1838
     },
     "over25_70": {
       "market": "over25",
       "bucket": 70,
-      "total": 4261,
-      "correct": 2747
+      "total": 4335,
+      "correct": 2804
     },
     "winner_55": {
       "market": "winner",
       "bucket": 55,
-      "total": 3539,
-      "correct": 2083
+      "total": 3625,
+      "correct": 2110
     },
     "over25_55": {
       "market": "over25",
       "bucket": 55,
-      "total": 4673,
-      "correct": 2839
+      "total": 4802,
+      "correct": 2934
     },
     "over25_85": {
       "market": "over25",
       "bucket": 85,
-      "total": 1868,
-      "correct": 1063
+      "total": 1895,
+      "correct": 1088
     },
     "btts_75": {
       "market": "btts",
       "bucket": 75,
-      "total": 1330,
-      "correct": 1116
+      "total": 1393,
+      "correct": 1159
     },
     "btts_70": {
       "market": "btts",
       "bucket": 70,
-      "total": 1512,
-      "correct": 889
+      "total": 1552,
+      "correct": 916
     },
     "winner_75": {
       "market": "winner",
       "bucket": 75,
-      "total": 2823,
-      "correct": 1840
+      "total": 2884,
+      "correct": 1887
     },
     "over25_80": {
       "market": "over25",
       "bucket": 80,
-      "total": 2808,
-      "correct": 1922
+      "total": 2920,
+      "correct": 2000
     },
     "winner_80": {
       "market": "winner",
       "bucket": 80,
-      "total": 4707,
-      "correct": 2664
+      "total": 4825,
+      "correct": 2725
     },
     "winner_50": {
       "market": "winner",
       "bucket": 50,
-      "total": 1745,
-      "correct": 938
+      "total": 1783,
+      "correct": 955
     },
     "btts_85": {
       "market": "btts",
@@ -139,40 +139,40 @@
     "btts_80": {
       "market": "btts",
       "bucket": 80,
-      "total": 488,
-      "correct": 240
+      "total": 497,
+      "correct": 249
     }
   },
   "recent_results": [
     {
-      "fixture_id": "98_team_98_gamba_osaka_team_98_kashiwa_reysol_20261216",
-      "fixture_date": "2026-12-16",
-      "home_team": "Gamba Osaka",
-      "away_team": "Kashiwa Reysol",
-      "league": "J1 League",
-      "actual_score": "1-0",
+      "fixture_id": "135_team_135_juventus_team_135_monza_20261214",
+      "fixture_date": "2026-12-14",
+      "home_team": "Juventus",
+      "away_team": "Monza",
+      "league": "Serie A",
+      "actual_score": "1-2",
       "results": {
         "winner": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "home"
+          "pick": "home",
+          "confidence": 82.0,
+          "correct": false,
+          "actual": "away"
         },
         "over25": {
           "pick": "over",
-          "confidence": 56.9,
-          "correct": false,
-          "actual": "under"
+          "confidence": 74.1,
+          "correct": true,
+          "actual": "over"
         },
         "btts": {
-          "pick": "yes",
-          "confidence": 58.1,
-          "correct": false,
-          "actual": "no"
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "yes"
         },
         "corners": {
-          "pick": "under",
-          "confidence": 57.2,
+          "pick": "no_pick",
+          "confidence": null,
           "correct": null,
           "actual": "under"
         },
@@ -185,12 +185,12 @@
       }
     },
     {
-      "fixture_id": "135_team_135_atalanta_team_135_genoa_20261214",
-      "fixture_date": "2026-12-14",
-      "home_team": "Atalanta",
-      "away_team": "Genoa",
-      "league": "Serie A",
-      "actual_score": "3-0",
+      "fixture_id": "39_team_39_crystal_palace_team_39_manchester_united_20261213",
+      "fixture_date": "2026-12-13",
+      "home_team": "Crystal Palace",
+      "away_team": "Manchester United",
+      "league": "Premier League",
+      "actual_score": "2-1",
       "results": {
         "winner": {
           "pick": "no_pick",
@@ -200,13 +200,53 @@
         },
         "over25": {
           "pick": "over",
-          "confidence": 84.5,
+          "confidence": 56.5,
+          "correct": true,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "39_team_39_coventry_city_team_39_aston_villa_20261213",
+      "fixture_date": "2026-12-13",
+      "home_team": "Coventry City",
+      "away_team": "Aston Villa",
+      "league": "Premier League",
+      "actual_score": "0-6",
+      "results": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "away"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 77.4,
           "correct": true,
           "actual": "over"
         },
         "btts": {
           "pick": "yes",
-          "confidence": 76.5,
+          "confidence": 66.7,
           "correct": false,
           "actual": "no"
         },
@@ -225,190 +265,30 @@
       }
     },
     {
-      "fixture_id": "203_team_203_gaziantep_fk_team_203_besiktas_20261214",
-      "fixture_date": "2026-12-14",
-      "home_team": "Gaziantep FK",
-      "away_team": "Besiktas",
-      "league": "Turkey Super Lig",
-      "actual_score": "1-3",
+      "fixture_id": "78_team_78_tsg_hoffenheim_team_78_fc_bayern_m_nchen_20261213",
+      "fixture_date": "2026-12-13",
+      "home_team": "TSG Hoffenheim",
+      "away_team": "FC Bayern München",
+      "league": "Bundesliga",
+      "actual_score": "3-1",
       "results": {
         "winner": {
           "pick": "away",
-          "confidence": 75.2,
-          "correct": true,
-          "actual": "away"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 67.8,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "94_team_94_fc_porto_team_94_estrela_20261213",
-      "fixture_date": "2026-12-13",
-      "home_team": "FC Porto",
-      "away_team": "Estrela",
-      "league": "Primeira Liga",
-      "actual_score": "3-2",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 77.2,
-          "correct": true,
-          "actual": "home"
-        },
-        "over25": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "140_team_140_real_madrid_team_140_osasuna_20261213",
-      "fixture_date": "2026-12-13",
-      "home_team": "Real Madrid",
-      "away_team": "Osasuna",
-      "league": "La Liga",
-      "actual_score": "5-0",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 78.1,
-          "correct": true,
-          "actual": "home"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 69.4,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "no"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "78_team_78_werder_bremen_team_78_bayer_leverkusen_20261213",
-      "fixture_date": "2026-12-13",
-      "home_team": "Werder Bremen",
-      "away_team": "Bayer Leverkusen",
-      "league": "Bundesliga",
-      "actual_score": "0-3",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 54.5,
+          "confidence": 54.4,
           "correct": false,
-          "actual": "away"
+          "actual": "home"
         },
         "over25": {
           "pick": "over",
-          "confidence": 84.4,
+          "confidence": 69.7,
           "correct": true,
           "actual": "over"
         },
         "btts": {
           "pick": "yes",
-          "confidence": 73.1,
-          "correct": false,
-          "actual": "no"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "78_team_78_sv_werder_bremen_team_78_bayer_04_leverkusen_20261213",
-      "fixture_date": "2026-12-13",
-      "home_team": "SV Werder Bremen",
-      "away_team": "Bayer 04 Leverkusen",
-      "league": "Bundesliga",
-      "actual_score": "0-3",
-      "results": {
-        "winner": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "away"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 70.6,
+          "confidence": 59.9,
           "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "yes",
-          "confidence": 69.0,
-          "correct": false,
-          "actual": "no"
+          "actual": "yes"
         },
         "corners": {
           "pick": "under",
@@ -425,56 +305,16 @@
       }
     },
     {
-      "fixture_id": "140_team_140_real_sociedad_team_140_getafe_20261213",
+      "fixture_id": "61_team_61_stade_rennais_team_61_as_monaco_20261213",
       "fixture_date": "2026-12-13",
-      "home_team": "Real Sociedad",
-      "away_team": "Getafe",
-      "league": "La Liga",
-      "actual_score": "2-0",
+      "home_team": "Stade Rennais",
+      "away_team": "AS Monaco",
+      "league": "Ligue 1",
+      "actual_score": "4-2",
       "results": {
         "winner": {
           "pick": "home",
-          "confidence": 82.0,
-          "correct": true,
-          "actual": "home"
-        },
-        "over25": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "no"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "197_team_197_aek_athens_team_197_volos_nfc_20261213",
-      "fixture_date": "2026-12-13",
-      "home_team": "AEK Athens",
-      "away_team": "Volos NFC",
-      "league": "Greek Super League",
-      "actual_score": "4-0",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 64.4,
+          "confidence": 61.7,
           "correct": true,
           "actual": "home"
         },
@@ -488,7 +328,7 @@
           "pick": "no_pick",
           "confidence": null,
           "correct": null,
-          "actual": "no"
+          "actual": "yes"
         },
         "corners": {
           "pick": "no_pick",
@@ -505,34 +345,74 @@
       }
     },
     {
-      "fixture_id": "203_team_203_caykur_rizespor_team_203_istanbul_basaksehir_20261213",
+      "fixture_id": "103_team_103_viking_fk_team_103_hamarkameratene_20261213",
       "fixture_date": "2026-12-13",
-      "home_team": "Caykur Rizespor",
-      "away_team": "Istanbul Basaksehir",
-      "league": "Turkey Super Lig",
-      "actual_score": "2-0",
+      "home_team": "Viking FK",
+      "away_team": "Hamarkameratene",
+      "league": "Eliteserien",
+      "actual_score": "3-0",
       "results": {
         "winner": {
-          "pick": "away",
-          "confidence": 54.6,
-          "correct": false,
+          "pick": "home",
+          "confidence": 79.7,
+          "correct": true,
           "actual": "home"
         },
         "over25": {
           "pick": "over",
-          "confidence": 71.6,
+          "confidence": 86.9,
+          "correct": true,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "yes",
+          "confidence": 57.5,
+          "correct": false,
+          "actual": "no"
+        },
+        "corners": {
+          "pick": "under",
+          "confidence": 55.2,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "103_team_103_sk_brann_team_103_aalesund_20261213",
+      "fixture_date": "2026-12-13",
+      "home_team": "SK Brann",
+      "away_team": "Aalesund",
+      "league": "Eliteserien",
+      "actual_score": "0-2",
+      "results": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "away"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 83.8,
           "correct": false,
           "actual": "under"
         },
         "btts": {
           "pick": "yes",
-          "confidence": 58.2,
+          "confidence": 76.8,
           "correct": false,
           "actual": "no"
         },
         "corners": {
-          "pick": "no_pick",
-          "confidence": null,
+          "pick": "under",
+          "confidence": 54.7,
           "correct": null,
           "actual": "under"
         },
@@ -545,30 +425,70 @@
       }
     },
     {
-      "fixture_id": "203_team_203_eyupspor_team_203_galatasaray_20261212",
-      "fixture_date": "2026-12-12",
-      "home_team": "Eyupspor",
-      "away_team": "Galatasaray",
-      "league": "Turkey Super Lig",
-      "actual_score": "0-4",
+      "fixture_id": "103_team_103_sandefjord_team_103_v_lerenga_20261213",
+      "fixture_date": "2026-12-13",
+      "home_team": "Sandefjord",
+      "away_team": "Vålerenga",
+      "league": "Eliteserien",
+      "actual_score": "3-0",
       "results": {
         "winner": {
-          "pick": "away",
-          "confidence": 82.0,
+          "pick": "home",
+          "confidence": 54.4,
           "correct": true,
-          "actual": "away"
+          "actual": "home"
         },
         "over25": {
+          "pick": "over",
+          "confidence": 82.6,
+          "correct": true,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "yes",
+          "confidence": 71.3,
+          "correct": false,
+          "actual": "no"
+        },
+        "corners": {
+          "pick": "under",
+          "confidence": 54.7,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
           "pick": "no_pick",
           "confidence": null,
           "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "103_team_103_rosenborg_team_103_kfum_oslo_20261213",
+      "fixture_date": "2026-12-13",
+      "home_team": "Rosenborg",
+      "away_team": "KFUM Oslo",
+      "league": "Eliteserien",
+      "actual_score": "5-1",
+      "results": {
+        "winner": {
+          "pick": "home",
+          "confidence": 82.0,
+          "correct": true,
+          "actual": "home"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 80.3,
+          "correct": true,
           "actual": "over"
         },
         "btts": {
           "pick": "no_pick",
           "confidence": null,
           "correct": null,
-          "actual": "no"
+          "actual": "yes"
         },
         "corners": {
           "pick": "no_pick",
@@ -585,29 +505,69 @@
       }
     },
     {
-      "fixture_id": "40_team_40_wolverhampton_wanderers_team_40_millwall_20261212",
-      "fixture_date": "2026-12-12",
-      "home_team": "Wolverhampton Wanderers",
-      "away_team": "Millwall",
-      "league": "Championship",
-      "actual_score": "1-1",
+      "fixture_id": "103_team_103_lillestrom_team_103_tromso_20261213",
+      "fixture_date": "2026-12-13",
+      "home_team": "Lillestrom",
+      "away_team": "Tromso",
+      "league": "Eliteserien",
+      "actual_score": "0-3",
       "results": {
         "winner": {
-          "pick": "home",
-          "confidence": 72.5,
-          "correct": false,
-          "actual": "draw"
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "away"
         },
         "over25": {
+          "pick": "over",
+          "confidence": 83.3,
+          "correct": true,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "yes",
+          "confidence": 77.7,
+          "correct": false,
+          "actual": "no"
+        },
+        "corners": {
+          "pick": "under",
+          "confidence": 54.2,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
           "pick": "no_pick",
           "confidence": null,
           "correct": null,
           "actual": "under"
-        },
-        "btts": {
+        }
+      }
+    },
+    {
+      "fixture_id": "103_team_103_fredrikstad_team_103_molde_20261213",
+      "fixture_date": "2026-12-13",
+      "home_team": "Fredrikstad",
+      "away_team": "Molde",
+      "league": "Eliteserien",
+      "actual_score": "2-2",
+      "results": {
+        "winner": {
           "pick": "no_pick",
           "confidence": null,
           "correct": null,
+          "actual": "draw"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 85.1,
+          "correct": true,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "yes",
+          "confidence": 79.2,
+          "correct": true,
           "actual": "yes"
         },
         "corners": {
@@ -625,23 +585,463 @@
       }
     },
     {
-      "fixture_id": "40_team_40_sheffield_united_team_40_burnley_20261212",
-      "fixture_date": "2026-12-12",
-      "home_team": "Sheffield United",
-      "away_team": "Burnley",
-      "league": "Championship",
-      "actual_score": "3-0",
+      "fixture_id": "103_team_103_bodo_glimt_team_103_sarpsborg_fk_20261213",
+      "fixture_date": "2026-12-13",
+      "home_team": "Bodo/Glimt",
+      "away_team": "Sarpsborg FK",
+      "league": "Eliteserien",
+      "actual_score": "1-0",
       "results": {
         "winner": {
           "pick": "home",
-          "confidence": 64.4,
+          "confidence": 82.0,
           "correct": true,
           "actual": "home"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 69.5,
+          "correct": false,
+          "actual": "under"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "no"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "140_team_140_deportivo_team_140_athletic_club_20261213",
+      "fixture_date": "2026-12-13",
+      "home_team": "Deportivo",
+      "away_team": "Athletic Club",
+      "league": "La Liga",
+      "actual_score": "1-1",
+      "results": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "draw"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 74.6,
+          "correct": false,
+          "actual": "under"
+        },
+        "btts": {
+          "pick": "yes",
+          "confidence": 70.4,
+          "correct": true,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "179_team_179_heart_of_midlothian_team_179_motherwell_20261213",
+      "fixture_date": "2026-12-13",
+      "home_team": "Heart of Midlothian",
+      "away_team": "Motherwell",
+      "league": "Scottish Prem",
+      "actual_score": "3-0",
+      "results": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "home"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 74.3,
+          "correct": true,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "yes",
+          "confidence": 62.7,
+          "correct": false,
+          "actual": "no"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "78_team_78_mainz_team_78_sc_freiburg_20261213",
+      "fixture_date": "2026-12-13",
+      "home_team": "Mainz",
+      "away_team": "SC Freiburg",
+      "league": "Bundesliga",
+      "actual_score": "1-4",
+      "results": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "away"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 69.7,
+          "correct": true,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "yes",
+          "confidence": 66.3,
+          "correct": true,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "135_team_135_internazionale_team_135_torino_20261213",
+      "fixture_date": "2026-12-13",
+      "home_team": "Internazionale",
+      "away_team": "Torino",
+      "league": "Serie A",
+      "actual_score": "3-3",
+      "results": {
+        "winner": {
+          "pick": "home",
+          "confidence": 69.2,
+          "correct": false,
+          "actual": "draw"
         },
         "over25": {
           "pick": "no_pick",
           "confidence": null,
           "correct": null,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "40_team_40_lincoln_city_team_40_norwich_city_20261213",
+      "fixture_date": "2026-12-13",
+      "home_team": "Lincoln City",
+      "away_team": "Norwich City",
+      "league": "Championship",
+      "actual_score": "2-2",
+      "results": {
+        "winner": {
+          "pick": "away",
+          "confidence": 82.0,
+          "correct": false,
+          "actual": "draw"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 73.4,
+          "correct": true,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "under",
+          "confidence": 54.2,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "39_team_39_brighton_hove_albion_team_39_everton_20261213",
+      "fixture_date": "2026-12-13",
+      "home_team": "Brighton & Hove Albion",
+      "away_team": "Everton",
+      "league": "Premier League",
+      "actual_score": "2-1",
+      "results": {
+        "winner": {
+          "pick": "home",
+          "confidence": 82.0,
+          "correct": true,
+          "actual": "home"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 66.2,
+          "correct": true,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "88_team_88_fc_groningen_team_88_feyenoord_rotterdam_20261213",
+      "fixture_date": "2026-12-13",
+      "home_team": "FC Groningen",
+      "away_team": "Feyenoord Rotterdam",
+      "league": "Eredivisie",
+      "actual_score": "6-5",
+      "results": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "home"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 81.5,
+          "correct": true,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "yes",
+          "confidence": 75.0,
+          "correct": true,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "79_team_79_spvgg_greuther_f_rth_team_79_vfl_wolfsburg_20261213",
+      "fixture_date": "2026-12-13",
+      "home_team": "SpVgg Greuther Fürth",
+      "away_team": "VfL Wolfsburg",
+      "league": "2. Bundesliga",
+      "actual_score": "0-2",
+      "results": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "away"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 64.3,
+          "correct": false,
+          "actual": "under"
+        },
+        "btts": {
+          "pick": "yes",
+          "confidence": 61.7,
+          "correct": false,
+          "actual": "no"
+        },
+        "corners": {
+          "pick": "under",
+          "confidence": 55.2,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "79_team_79_1_fc_magdeburg_team_79_1_fc_n_rnberg_20261213",
+      "fixture_date": "2026-12-13",
+      "home_team": "1. FC Magdeburg",
+      "away_team": "1. FC Nürnberg",
+      "league": "2. Bundesliga",
+      "actual_score": "1-1",
+      "results": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "draw"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 66.5,
+          "correct": false,
+          "actual": "under"
+        },
+        "btts": {
+          "pick": "yes",
+          "confidence": 64.1,
+          "correct": true,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "under",
+          "confidence": 58.7,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "79_team_79_dsc_arminia_bielefeld_team_79_1_fc_kaiserslautern_20261213",
+      "fixture_date": "2026-12-13",
+      "home_team": "DSC Arminia Bielefeld",
+      "away_team": "1. FC Kaiserslautern",
+      "league": "2. Bundesliga",
+      "actual_score": "2-2",
+      "results": {
+        "winner": {
+          "pick": "home",
+          "confidence": 58.8,
+          "correct": false,
+          "actual": "draw"
+        },
+        "over25": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "under",
+          "confidence": 58.7,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "79_team_79_dynamo_dresden_team_79_energie_cottbus_20261213",
+      "fixture_date": "2026-12-13",
+      "home_team": "Dynamo Dresden",
+      "away_team": "Energie Cottbus",
+      "league": "2. Bundesliga",
+      "actual_score": "3-0",
+      "results": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "home"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 59.7,
+          "correct": true,
           "actual": "over"
         },
         "btts": {
@@ -665,16 +1065,176 @@
       }
     },
     {
-      "fixture_id": "40_team_40_charlton_athletic_team_40_swansea_city_20261212",
-      "fixture_date": "2026-12-12",
-      "home_team": "Charlton Athletic",
-      "away_team": "Swansea City",
-      "league": "Championship",
+      "fixture_id": "79_team_79_vfl_bochum_team_79_1_fc_heidenheim_1846_20261213",
+      "fixture_date": "2026-12-13",
+      "home_team": "VfL Bochum",
+      "away_team": "1. FC Heidenheim 1846",
+      "league": "2. Bundesliga",
+      "actual_score": "4-2",
+      "results": {
+        "winner": {
+          "pick": "home",
+          "confidence": 59.9,
+          "correct": true,
+          "actual": "home"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 60.2,
+          "correct": true,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "under",
+          "confidence": 55.2,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "88_team_88_psv_eindhoven_team_88_telstar_20261213",
+      "fixture_date": "2026-12-13",
+      "home_team": "PSV Eindhoven",
+      "away_team": "Telstar",
+      "league": "Eredivisie",
+      "actual_score": "4-1",
+      "results": {
+        "winner": {
+          "pick": "home",
+          "confidence": 82.0,
+          "correct": true,
+          "actual": "home"
+        },
+        "over25": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "203_team_203_kocaelispor_team_203_genclerbirligi_20261213",
+      "fixture_date": "2026-12-13",
+      "home_team": "Kocaelispor",
+      "away_team": "Genclerbirligi",
+      "league": "Turkey Super Lig",
+      "actual_score": "2-1",
+      "results": {
+        "winner": {
+          "pick": "home",
+          "confidence": 79.9,
+          "correct": true,
+          "actual": "home"
+        },
+        "over25": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "98_team_98_urawa_red_diamonds_team_98_kawasaki_frontale_20261213",
+      "fixture_date": "2026-12-13",
+      "home_team": "Urawa Red Diamonds",
+      "away_team": "Kawasaki Frontale",
+      "league": "J1 League",
+      "actual_score": "0-3",
+      "results": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "away"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 66.9,
+          "correct": true,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "yes",
+          "confidence": 58.6,
+          "correct": false,
+          "actual": "no"
+        },
+        "corners": {
+          "pick": "under",
+          "confidence": 57.7,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "98_team_98_nagoya_grampus_team_98_mito_hollyhock_20261213",
+      "fixture_date": "2026-12-13",
+      "home_team": "Nagoya Grampus",
+      "away_team": "Mito Hollyhock",
+      "league": "J1 League",
       "actual_score": "1-1",
       "results": {
         "winner": {
           "pick": "home",
-          "confidence": 54.3,
+          "confidence": 70.4,
           "correct": false,
           "actual": "draw"
         },
@@ -692,7 +1252,7 @@
         },
         "corners": {
           "pick": "under",
-          "confidence": 54.7,
+          "confidence": 57.7,
           "correct": null,
           "actual": "under"
         },
@@ -705,303 +1265,63 @@
       }
     },
     {
-      "fixture_id": "40_team_40_cardiff_city_team_40_southampton_20261212",
-      "fixture_date": "2026-12-12",
-      "home_team": "Cardiff City",
-      "away_team": "Southampton",
-      "league": "Championship",
-      "actual_score": "4-1",
-      "results": {
-        "winner": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "home"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 66.8,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "yes",
-          "confidence": 64.5,
-          "correct": true,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "under",
-          "confidence": 54.2,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "40_team_40_blackburn_rovers_team_40_derby_county_20261212",
-      "fixture_date": "2026-12-12",
-      "home_team": "Blackburn Rovers",
-      "away_team": "Derby County",
-      "league": "Championship",
-      "actual_score": "0-1",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 80.9,
-          "correct": false,
-          "actual": "away"
-        },
-        "over25": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "no"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "78_team_78_sv_werder_bremen_team_78_bayer_04_leverkusen_20261212",
-      "fixture_date": "2026-12-12",
-      "home_team": "SV Werder Bremen",
-      "away_team": "Bayer 04 Leverkusen",
-      "league": "Bundesliga",
-      "actual_score": "0-3",
-      "results": {
-        "winner": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "away"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 70.6,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "yes",
-          "confidence": 69.0,
-          "correct": false,
-          "actual": "no"
-        },
-        "corners": {
-          "pick": "under",
-          "confidence": 58.7,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "78_team_78_1_fc_k_ln_team_78_rb_leipzig_20261212",
-      "fixture_date": "2026-12-12",
-      "home_team": "1. FC Köln",
-      "away_team": "RB Leipzig",
-      "league": "Bundesliga",
-      "actual_score": "4-1",
-      "results": {
-        "winner": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "home"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 70.1,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "yes",
-          "confidence": 66.4,
-          "correct": true,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "under",
-          "confidence": 58.7,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "78_team_78_vfb_stuttgart_team_78_1_fc_union_berlin_20261212",
-      "fixture_date": "2026-12-12",
-      "home_team": "VfB Stuttgart",
-      "away_team": "1. FC Union Berlin",
-      "league": "Bundesliga",
-      "actual_score": "2-1",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 77.7,
-          "correct": true,
-          "actual": "home"
-        },
-        "over25": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "under",
-          "confidence": 58.7,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "78_team_78_borussia_dortmund_team_78_fc_augsburg_20261212",
-      "fixture_date": "2026-12-12",
-      "home_team": "Borussia Dortmund",
-      "away_team": "FC Augsburg",
-      "league": "Bundesliga",
-      "actual_score": "4-2",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 70.8,
-          "correct": true,
-          "actual": "home"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 75.1,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "under",
-          "confidence": 58.7,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "40_team_40_queens_park_rangers_team_40_watford_20261212",
-      "fixture_date": "2026-12-12",
-      "home_team": "Queens Park Rangers",
-      "away_team": "Watford",
-      "league": "Championship",
-      "actual_score": "3-2",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 82.0,
-          "correct": true,
-          "actual": "home"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 73.7,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "under",
-          "confidence": 54.7,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "98_team_98_cerezo_osaka_team_98_machida_zelvia_20261212",
-      "fixture_date": "2026-12-12",
-      "home_team": "Cerezo Osaka",
-      "away_team": "Machida Zelvia",
+      "fixture_id": "98_team_98_avispa_fukuoka_team_98_fc_tokyo_20261213",
+      "fixture_date": "2026-12-13",
+      "home_team": "Avispa Fukuoka",
+      "away_team": "FC Tokyo",
       "league": "J1 League",
-      "actual_score": "1-2",
+      "actual_score": "1-3",
       "results": {
         "winner": {
           "pick": "away",
-          "confidence": 54.2,
+          "confidence": 77.7,
           "correct": true,
           "actual": "away"
         },
         "over25": {
+          "pick": "over",
+          "confidence": 56.9,
+          "correct": true,
+          "actual": "over"
+        },
+        "btts": {
           "pick": "no_pick",
           "confidence": null,
           "correct": null,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "under",
+          "confidence": 57.7,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "98_team_98_sanfrecce_hiroshima_team_98_kashima_antlers_20261213",
+      "fixture_date": "2026-12-13",
+      "home_team": "Sanfrecce Hiroshima",
+      "away_team": "Kashima Antlers",
+      "league": "J1 League",
+      "actual_score": "3-1",
+      "results": {
+        "winner": {
+          "pick": "home",
+          "confidence": 72.9,
+          "correct": true,
+          "actual": "home"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 58.3,
+          "correct": true,
           "actual": "over"
         },
         "btts": {
@@ -1025,11 +1345,51 @@
       }
     },
     {
-      "fixture_id": "140_team_140_elche_team_140_sevilla_20261211",
-      "fixture_date": "2026-12-11",
-      "home_team": "Elche",
-      "away_team": "Sevilla",
-      "league": "La Liga",
+      "fixture_id": "98_team_98_kyoto_sanga_team_98_jef_united_ichihara_chiba_20261213",
+      "fixture_date": "2026-12-13",
+      "home_team": "Kyoto Sanga",
+      "away_team": "JEF United Ichihara-Chiba",
+      "league": "J1 League",
+      "actual_score": "1-3",
+      "results": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "away"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 81.5,
+          "correct": true,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "yes",
+          "confidence": 75.1,
+          "correct": true,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "under",
+          "confidence": 54.2,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "98_team_98_fagiano_okayama_team_98_kashiwa_reysol_20261213",
+      "fixture_date": "2026-12-13",
+      "home_team": "Fagiano Okayama",
+      "away_team": "Kashiwa Reysol",
+      "league": "J1 League",
       "actual_score": "0-0",
       "results": {
         "winner": {
@@ -1040,8 +1400,168 @@
         },
         "over25": {
           "pick": "over",
-          "confidence": 55.0,
+          "confidence": 55.1,
           "correct": false,
+          "actual": "under"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "no"
+        },
+        "corners": {
+          "pick": "under",
+          "confidence": 57.2,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "140_team_140_real_betis_team_140_racing_santander_20261212",
+      "fixture_date": "2026-12-12",
+      "home_team": "Real Betis",
+      "away_team": "Racing Santander",
+      "league": "La Liga",
+      "actual_score": "1-1",
+      "results": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "draw"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 84.9,
+          "correct": false,
+          "actual": "under"
+        },
+        "btts": {
+          "pick": "yes",
+          "confidence": 75.6,
+          "correct": true,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "61_team_61_nice_team_61_lens_20261212",
+      "fixture_date": "2026-12-12",
+      "home_team": "Nice",
+      "away_team": "Lens",
+      "league": "Ligue 1",
+      "actual_score": "1-2",
+      "results": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "away"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 82.1,
+          "correct": true,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "yes",
+          "confidence": 73.6,
+          "correct": true,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "61_team_61_le_havre_ac_team_61_le_mans_20261212",
+      "fixture_date": "2026-12-12",
+      "home_team": "Le Havre AC",
+      "away_team": "Le Mans",
+      "league": "Ligue 1",
+      "actual_score": "2-0",
+      "results": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "home"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 65.0,
+          "correct": false,
+          "actual": "under"
+        },
+        "btts": {
+          "pick": "yes",
+          "confidence": 59.5,
+          "correct": false,
+          "actual": "no"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "61_team_61_brest_team_61_troyes_20261212",
+      "fixture_date": "2026-12-12",
+      "home_team": "Brest",
+      "away_team": "Troyes",
+      "league": "Ligue 1",
+      "actual_score": "0-1",
+      "results": {
+        "winner": {
+          "pick": "home",
+          "confidence": 73.1,
+          "correct": false,
+          "actual": "away"
+        },
+        "over25": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
           "actual": "under"
         },
         "btts": {
@@ -1065,18 +1585,338 @@
       }
     },
     {
-      "fixture_id": "78_team_78_hamburg_sv_team_78_schalke_04_20261211",
-      "fixture_date": "2026-12-11",
-      "home_team": "Hamburg SV",
-      "away_team": "Schalke 04",
-      "league": "Bundesliga",
-      "actual_score": "1-3",
+      "fixture_id": "61_team_61_angers_team_61_strasbourg_20261212",
+      "fixture_date": "2026-12-12",
+      "home_team": "Angers",
+      "away_team": "Strasbourg",
+      "league": "Ligue 1",
+      "actual_score": "1-0",
+      "results": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "home"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 55.4,
+          "correct": false,
+          "actual": "under"
+        },
+        "btts": {
+          "pick": "yes",
+          "confidence": 55.3,
+          "correct": false,
+          "actual": "no"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "79_team_79_dynamo_dresden_team_79_energie_cottbus_20261212",
+      "fixture_date": "2026-12-12",
+      "home_team": "Dynamo Dresden",
+      "away_team": "Energie Cottbus",
+      "league": "2. Bundesliga",
+      "actual_score": "3-0",
+      "results": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "home"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 59.7,
+          "correct": true,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "no"
+        },
+        "corners": {
+          "pick": "under",
+          "confidence": 55.2,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "88_team_88_heerenveen_team_88_go_ahead_eagles_20261212",
+      "fixture_date": "2026-12-12",
+      "home_team": "Heerenveen",
+      "away_team": "Go Ahead Eagles",
+      "league": "Eredivisie",
+      "actual_score": "3-0",
       "results": {
         "winner": {
           "pick": "home",
-          "confidence": 75.2,
+          "confidence": 77.5,
+          "correct": true,
+          "actual": "home"
+        },
+        "over25": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "no"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "140_team_140_m_laga_team_140_barcelona_20261212",
+      "fixture_date": "2026-12-12",
+      "home_team": "Málaga",
+      "away_team": "Barcelona",
+      "league": "La Liga",
+      "actual_score": "0-6",
+      "results": {
+        "winner": {
+          "pick": "away",
+          "confidence": 71.1,
+          "correct": true,
+          "actual": "away"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 87.1,
+          "correct": true,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "yes",
+          "confidence": 67.4,
+          "correct": false,
+          "actual": "no"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "39_team_39_manchester_city_team_39_chelsea_20261212",
+      "fixture_date": "2026-12-12",
+      "home_team": "Manchester City",
+      "away_team": "Chelsea",
+      "league": "Premier League",
+      "actual_score": "3-3",
+      "results": {
+        "winner": {
+          "pick": "home",
+          "confidence": 57.3,
+          "correct": false,
+          "actual": "draw"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 78.3,
+          "correct": true,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "yes",
+          "confidence": 64.8,
+          "correct": true,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "179_team_179_dundee_united_team_179_st_mirren_20261212",
+      "fixture_date": "2026-12-12",
+      "home_team": "Dundee United",
+      "away_team": "St Mirren",
+      "league": "Scottish Prem",
+      "actual_score": "0-2",
+      "results": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "away"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 61.1,
+          "correct": false,
+          "actual": "under"
+        },
+        "btts": {
+          "pick": "yes",
+          "confidence": 59.4,
+          "correct": false,
+          "actual": "no"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "39_team_39_liverpool_team_39_leeds_united_20261212",
+      "fixture_date": "2026-12-12",
+      "home_team": "Liverpool",
+      "away_team": "Leeds United",
+      "league": "Premier League",
+      "actual_score": "0-0",
+      "results": {
+        "winner": {
+          "pick": "home",
+          "confidence": 57.9,
+          "correct": false,
+          "actual": "draw"
+        },
+        "over25": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "no"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "78_team_78_sc_paderborn_07_team_78_sv_elversberg_20261212",
+      "fixture_date": "2026-12-12",
+      "home_team": "SC Paderborn 07",
+      "away_team": "SV Elversberg",
+      "league": "Bundesliga",
+      "actual_score": "1-4",
+      "results": {
+        "winner": {
+          "pick": "home",
+          "confidence": 82.0,
           "correct": false,
           "actual": "away"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 72.7,
+          "correct": true,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "78_team_78_fc_cologne_team_78_rb_leipzig_20261212",
+      "fixture_date": "2026-12-12",
+      "home_team": "FC Cologne",
+      "away_team": "RB Leipzig",
+      "league": "Bundesliga",
+      "actual_score": "4-1",
+      "results": {
+        "winner": {
+          "pick": "home",
+          "confidence": 61.4,
+          "correct": true,
+          "actual": "home"
         },
         "over25": {
           "pick": "no_pick",
@@ -1105,24 +1945,24 @@
       }
     },
     {
-      "fixture_id": "40_team_40_southampton_team_40_burnley_20261209",
-      "fixture_date": "2026-12-09",
-      "home_team": "Southampton",
-      "away_team": "Burnley",
-      "league": "Championship",
-      "actual_score": "1-1",
+      "fixture_id": "78_team_78_sc_paderborn_07_team_78_sv_07_elversberg_20261212",
+      "fixture_date": "2026-12-12",
+      "home_team": "SC Paderborn 07",
+      "away_team": "SV 07 Elversberg",
+      "league": "Bundesliga",
+      "actual_score": "1-4",
       "results": {
         "winner": {
           "pick": "home",
           "confidence": 82.0,
           "correct": false,
-          "actual": "draw"
+          "actual": "away"
         },
         "over25": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
+          "pick": "over",
+          "confidence": 80.3,
+          "correct": true,
+          "actual": "over"
         },
         "btts": {
           "pick": "no_pick",
@@ -1131,8 +1971,8 @@
           "actual": "yes"
         },
         "corners": {
-          "pick": "no_pick",
-          "confidence": null,
+          "pick": "under",
+          "confidence": 54.2,
           "correct": null,
           "actual": "under"
         },
@@ -1145,57 +1985,17 @@
       }
     },
     {
-      "fixture_id": "40_team_40_lincoln_city_team_40_stoke_city_20261209",
-      "fixture_date": "2026-12-09",
-      "home_team": "Lincoln City",
-      "away_team": "Stoke City",
-      "league": "Championship",
-      "actual_score": "2-0",
+      "fixture_id": "78_team_78_hamburger_sv_team_78_fc_schalke_04_20261212",
+      "fixture_date": "2026-12-12",
+      "home_team": "Hamburger SV",
+      "away_team": "FC Schalke 04",
+      "league": "Bundesliga",
+      "actual_score": "1-3",
       "results": {
         "winner": {
-          "pick": "away",
-          "confidence": 63.7,
+          "pick": "home",
+          "confidence": 58.3,
           "correct": false,
-          "actual": "home"
-        },
-        "over25": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "no"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "179_team_179_hibernian_team_179_rangers_20261207",
-      "fixture_date": "2026-12-07",
-      "home_team": "Hibernian",
-      "away_team": "Rangers",
-      "league": "Scottish Prem",
-      "actual_score": "1-2",
-      "results": {
-        "winner": {
-          "pick": "away",
-          "confidence": 53.3,
-          "correct": true,
           "actual": "away"
         },
         "over25": {
@@ -1225,8 +2025,448 @@
       }
     },
     {
-      "fixture_id": "128_team_128_rosario_central_team_128_boca_juniors_20261206",
-      "fixture_date": "2026-12-06",
+      "fixture_id": "78_team_78_borussia_m_nchengladbach_team_78_eintracht_frankfurt_20261212",
+      "fixture_date": "2026-12-12",
+      "home_team": "Borussia Mönchengladbach",
+      "away_team": "Eintracht Frankfurt",
+      "league": "Bundesliga",
+      "actual_score": "2-2",
+      "results": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "draw"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 78.8,
+          "correct": true,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "yes",
+          "confidence": 75.0,
+          "correct": true,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "under",
+          "confidence": 58.7,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "78_team_78_tsg_hoffenheim_team_78_fc_bayern_m_nchen_20261212",
+      "fixture_date": "2026-12-12",
+      "home_team": "TSG Hoffenheim",
+      "away_team": "FC Bayern München",
+      "league": "Bundesliga",
+      "actual_score": "3-1",
+      "results": {
+        "winner": {
+          "pick": "away",
+          "confidence": 54.4,
+          "correct": false,
+          "actual": "home"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 69.7,
+          "correct": true,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "yes",
+          "confidence": 59.9,
+          "correct": true,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "under",
+          "confidence": 58.7,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "78_team_78_hamburger_sv_team_78_fc_schalke_04_20261211",
+      "fixture_date": "2026-12-11",
+      "home_team": "Hamburger SV",
+      "away_team": "FC Schalke 04",
+      "league": "Bundesliga",
+      "actual_score": "1-3",
+      "results": {
+        "winner": {
+          "pick": "home",
+          "confidence": 58.3,
+          "correct": false,
+          "actual": "away"
+        },
+        "over25": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "under",
+          "confidence": 54.2,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "79_team_79_1_fc_magdeburg_team_79_1_fc_n_rnberg_20261211",
+      "fixture_date": "2026-12-11",
+      "home_team": "1. FC Magdeburg",
+      "away_team": "1. FC Nürnberg",
+      "league": "2. Bundesliga",
+      "actual_score": "1-1",
+      "results": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "draw"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 66.5,
+          "correct": false,
+          "actual": "under"
+        },
+        "btts": {
+          "pick": "yes",
+          "confidence": 64.1,
+          "correct": true,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "under",
+          "confidence": 58.7,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "79_team_79_dsc_arminia_bielefeld_team_79_1_fc_kaiserslautern_20261211",
+      "fixture_date": "2026-12-11",
+      "home_team": "DSC Arminia Bielefeld",
+      "away_team": "1. FC Kaiserslautern",
+      "league": "2. Bundesliga",
+      "actual_score": "2-2",
+      "results": {
+        "winner": {
+          "pick": "home",
+          "confidence": 58.8,
+          "correct": false,
+          "actual": "draw"
+        },
+        "over25": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "under",
+          "confidence": 58.7,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "203_team_203_orum_fk_team_203_amed_sfk_20261211",
+      "fixture_date": "2026-12-11",
+      "home_team": "Çorum FK",
+      "away_team": "Amed SFK",
+      "league": "Turkey Super Lig",
+      "actual_score": "0-4",
+      "results": {
+        "winner": {
+          "pick": "away",
+          "confidence": 70.1,
+          "correct": true,
+          "actual": "away"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 72.7,
+          "correct": true,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "no"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "40_team_40_west_ham_united_team_40_middlesbrough_20261208",
+      "fixture_date": "2026-12-08",
+      "home_team": "West Ham United",
+      "away_team": "Middlesbrough",
+      "league": "Championship",
+      "actual_score": "0-2",
+      "results": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "away"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 58.5,
+          "correct": false,
+          "actual": "under"
+        },
+        "btts": {
+          "pick": "yes",
+          "confidence": 56.1,
+          "correct": false,
+          "actual": "no"
+        },
+        "corners": {
+          "pick": "under",
+          "confidence": 55.7,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "40_team_40_birmingham_city_team_40_watford_20261208",
+      "fixture_date": "2026-12-08",
+      "home_team": "Birmingham City",
+      "away_team": "Watford",
+      "league": "Championship",
+      "actual_score": "3-3",
+      "results": {
+        "winner": {
+          "pick": "home",
+          "confidence": 82.0,
+          "correct": false,
+          "actual": "draw"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 76.9,
+          "correct": true,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "under",
+          "confidence": 54.7,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "40_team_40_wrexham_team_40_charlton_athletic_20261208",
+      "fixture_date": "2026-12-08",
+      "home_team": "Wrexham",
+      "away_team": "Charlton Athletic",
+      "league": "Championship",
+      "actual_score": "2-0",
+      "results": {
+        "winner": {
+          "pick": "home",
+          "confidence": 75.1,
+          "correct": true,
+          "actual": "home"
+        },
+        "over25": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "no"
+        },
+        "corners": {
+          "pick": "under",
+          "confidence": 55.7,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "40_team_40_west_bromwich_albion_team_40_cardiff_city_20261208",
+      "fixture_date": "2026-12-08",
+      "home_team": "West Bromwich Albion",
+      "away_team": "Cardiff City",
+      "league": "Championship",
+      "actual_score": "1-1",
+      "results": {
+        "winner": {
+          "pick": "home",
+          "confidence": 82.0,
+          "correct": false,
+          "actual": "draw"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 63.7,
+          "correct": false,
+          "actual": "under"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "135_team_135_fiorentina_team_135_cagliari_20261207",
+      "fixture_date": "2026-12-07",
+      "home_team": "Fiorentina",
+      "away_team": "Cagliari",
+      "league": "Serie A",
+      "actual_score": "3-1",
+      "results": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "home"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 57.9,
+          "correct": true,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "128_team_128_rosario_central_team_128_boca_juniors_20261207",
+      "fixture_date": "2026-12-07",
       "home_team": "Rosario Central",
       "away_team": "Boca Juniors",
       "league": "Argentine Primera",
@@ -1265,114 +2505,34 @@
       }
     },
     {
-      "fixture_id": "79_team_79_karlsruher_sc_team_79_holstein_kiel_20261206",
+      "fixture_id": "61_team_61_marseille_team_61_nice_20261206",
       "fixture_date": "2026-12-06",
-      "home_team": "Karlsruher SC",
-      "away_team": "Holstein Kiel",
-      "league": "2. Bundesliga",
-      "actual_score": "0-1",
+      "home_team": "Marseille",
+      "away_team": "Nice",
+      "league": "Ligue 1",
+      "actual_score": "1-0",
       "results": {
         "winner": {
           "pick": "no_pick",
           "confidence": null,
           "correct": null,
-          "actual": "away"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 62.3,
-          "correct": false,
-          "actual": "under"
-        },
-        "btts": {
-          "pick": "yes",
-          "confidence": 56.6,
-          "correct": false,
-          "actual": "no"
-        },
-        "corners": {
-          "pick": "under",
-          "confidence": 58.7,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "79_team_79_1_fc_kaiserslautern_team_79_spvgg_greuther_f_rth_20261206",
-      "fixture_date": "2026-12-06",
-      "home_team": "1. FC Kaiserslautern",
-      "away_team": "SpVgg Greuther Fürth",
-      "league": "2. Bundesliga",
-      "actual_score": "3-2",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 69.8,
-          "correct": true,
           "actual": "home"
         },
         "over25": {
           "pick": "over",
-          "confidence": 70.2,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "under",
-          "confidence": 58.7,
-          "correct": null,
+          "confidence": 57.8,
+          "correct": false,
           "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "79_team_79_hannover_96_team_79_hertha_bsc_20261206",
-      "fixture_date": "2026-12-06",
-      "home_team": "Hannover 96",
-      "away_team": "Hertha BSC",
-      "league": "2. Bundesliga",
-      "actual_score": "3-3",
-      "results": {
-        "winner": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "draw"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 59.5,
-          "correct": true,
-          "actual": "over"
         },
         "btts": {
           "pick": "yes",
-          "confidence": 59.3,
-          "correct": true,
-          "actual": "yes"
+          "confidence": 57.3,
+          "correct": false,
+          "actual": "no"
         },
         "corners": {
-          "pick": "under",
-          "confidence": 58.7,
+          "pick": "no_pick",
+          "confidence": null,
           "correct": null,
           "actual": "under"
         },
@@ -1385,17 +2545,377 @@
       }
     },
     {
-      "fixture_id": "98_team_98_kashiwa_reysol_team_98_avispa_fukuoka_20261206",
+      "fixture_id": "135_team_135_ac_milan_team_135_parma_20261206",
       "fixture_date": "2026-12-06",
-      "home_team": "Kashiwa Reysol",
-      "away_team": "Avispa Fukuoka",
-      "league": "J1 League",
+      "home_team": "AC Milan",
+      "away_team": "Parma",
+      "league": "Serie A",
       "actual_score": "1-0",
       "results": {
         "winner": {
           "pick": "home",
-          "confidence": 58.0,
+          "confidence": 65.9,
           "correct": true,
+          "actual": "home"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 72.4,
+          "correct": false,
+          "actual": "under"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "no"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "253_team_253_charlotte_fc_team_253_fc_cincinnati_20261206",
+      "fixture_date": "2026-12-06",
+      "home_team": "Charlotte FC",
+      "away_team": "FC Cincinnati",
+      "league": "MLS",
+      "actual_score": "3-1",
+      "results": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "home"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 58.9,
+          "correct": true,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "under",
+          "confidence": 55.7,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "135_team_135_juventus_team_135_udinese_20261206",
+      "fixture_date": "2026-12-06",
+      "home_team": "Juventus",
+      "away_team": "Udinese",
+      "league": "Serie A",
+      "actual_score": "4-0",
+      "results": {
+        "winner": {
+          "pick": "home",
+          "confidence": 55.9,
+          "correct": true,
+          "actual": "home"
+        },
+        "over25": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "no"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "78_team_78_sv_elversberg_team_78_vfb_stuttgart_20261206",
+      "fixture_date": "2026-12-06",
+      "home_team": "SV Elversberg",
+      "away_team": "VfB Stuttgart",
+      "league": "Bundesliga",
+      "actual_score": "5-2",
+      "results": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "home"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 84.3,
+          "correct": true,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "yes",
+          "confidence": 78.3,
+          "correct": true,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "78_team_78_sv_07_elversberg_team_78_vfb_stuttgart_20261206",
+      "fixture_date": "2026-12-06",
+      "home_team": "SV 07 Elversberg",
+      "away_team": "VfB Stuttgart",
+      "league": "Bundesliga",
+      "actual_score": "5-2",
+      "results": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "home"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 84.9,
+          "correct": true,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "yes",
+          "confidence": 80.2,
+          "correct": true,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "103_team_103_tromso_team_103_ik_start_20261206",
+      "fixture_date": "2026-12-06",
+      "home_team": "Tromso",
+      "away_team": "IK Start",
+      "league": "Eliteserien",
+      "actual_score": "5-0",
+      "results": {
+        "winner": {
+          "pick": "home",
+          "confidence": 76.7,
+          "correct": true,
+          "actual": "home"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 79.8,
+          "correct": true,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "no"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "103_team_103_kfum_oslo_team_103_fredrikstad_20261206",
+      "fixture_date": "2026-12-06",
+      "home_team": "KFUM Oslo",
+      "away_team": "Fredrikstad",
+      "league": "Eliteserien",
+      "actual_score": "2-1",
+      "results": {
+        "winner": {
+          "pick": "home",
+          "confidence": 61.3,
+          "correct": true,
+          "actual": "home"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 61.3,
+          "correct": true,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "under",
+          "confidence": 54.7,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "203_team_203_trabzonspor_team_203_orum_fk_20261206",
+      "fixture_date": "2026-12-06",
+      "home_team": "Trabzonspor",
+      "away_team": "Çorum FK",
+      "league": "Turkey Super Lig",
+      "actual_score": "3-0",
+      "results": {
+        "winner": {
+          "pick": "home",
+          "confidence": 82.0,
+          "correct": true,
+          "actual": "home"
+        },
+        "over25": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "no"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "94_team_94_rio_ave_team_94_casa_pia_20261206",
+      "fixture_date": "2026-12-06",
+      "home_team": "Rio Ave",
+      "away_team": "Casa Pia",
+      "league": "Primeira Liga",
+      "actual_score": "2-2",
+      "results": {
+        "winner": {
+          "pick": "away",
+          "confidence": 75.5,
+          "correct": false,
+          "actual": "draw"
+        },
+        "over25": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "94_team_94_estrela_team_94_gil_vicente_20261206",
+      "fixture_date": "2026-12-06",
+      "home_team": "Estrela",
+      "away_team": "Gil Vicente",
+      "league": "Primeira Liga",
+      "actual_score": "1-0",
+      "results": {
+        "winner": {
+          "pick": "away",
+          "confidence": 79.6,
+          "correct": false,
           "actual": "home"
         },
         "over25": {
@@ -1411,8 +2931,8 @@
           "actual": "no"
         },
         "corners": {
-          "pick": "under",
-          "confidence": 57.2,
+          "pick": "no_pick",
+          "confidence": null,
           "correct": null,
           "actual": "under"
         },
@@ -1425,22 +2945,142 @@
       }
     },
     {
-      "fixture_id": "188_team_188_sydney_fc_team_188_melbourne_victory_20261206",
+      "fixture_id": "135_team_135_lazio_team_135_atalanta_20261206",
       "fixture_date": "2026-12-06",
-      "home_team": "Sydney FC",
-      "away_team": "Melbourne Victory",
-      "league": "A-League",
+      "home_team": "Lazio",
+      "away_team": "Atalanta",
+      "league": "Serie A",
       "actual_score": "2-2",
       "results": {
         "winner": {
           "pick": "home",
-          "confidence": 66.7,
+          "confidence": 67.8,
           "correct": false,
           "actual": "draw"
         },
         "over25": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "39_team_39_newcastle_united_team_39_sunderland_20261206",
+      "fixture_date": "2026-12-06",
+      "home_team": "Newcastle United",
+      "away_team": "Sunderland",
+      "league": "Premier League",
+      "actual_score": "0-1",
+      "results": {
+        "winner": {
+          "pick": "home",
+          "confidence": 55.1,
+          "correct": false,
+          "actual": "away"
+        },
+        "over25": {
           "pick": "over",
-          "confidence": 56.9,
+          "confidence": 59.5,
+          "correct": false,
+          "actual": "under"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "no"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "103_team_103_sarpsborg_fk_team_103_sk_brann_20261206",
+      "fixture_date": "2026-12-06",
+      "home_team": "Sarpsborg FK",
+      "away_team": "SK Brann",
+      "league": "Eliteserien",
+      "actual_score": "3-2",
+      "results": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "home"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 64.3,
+          "correct": true,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "under",
+          "confidence": 54.7,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "88_team_88_go_ahead_eagles_team_88_fc_twente_20261206",
+      "fixture_date": "2026-12-06",
+      "home_team": "Go Ahead Eagles",
+      "away_team": "FC Twente",
+      "league": "Eredivisie",
+      "actual_score": "3-2",
+      "results": {
+        "winner": {
+          "pick": "away",
+          "confidence": 82.0,
+          "correct": false,
+          "actual": "home"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 57.0,
           "correct": true,
           "actual": "over"
         },
@@ -1465,24 +3105,24 @@
       }
     },
     {
-      "fixture_id": "98_team_98_sanfrecce_hiroshima_team_98_vissel_kobe_20261206",
+      "fixture_id": "88_team_88_ajax_amsterdam_team_88_fc_utrecht_20261206",
       "fixture_date": "2026-12-06",
-      "home_team": "Sanfrecce Hiroshima",
-      "away_team": "Vissel Kobe",
-      "league": "J1 League",
-      "actual_score": "0-1",
+      "home_team": "Ajax Amsterdam",
+      "away_team": "FC Utrecht",
+      "league": "Eredivisie",
+      "actual_score": "4-0",
       "results": {
         "winner": {
           "pick": "home",
-          "confidence": 71.2,
-          "correct": false,
-          "actual": "away"
+          "confidence": 72.1,
+          "correct": true,
+          "actual": "home"
         },
         "over25": {
           "pick": "over",
-          "confidence": 66.5,
-          "correct": false,
-          "actual": "under"
+          "confidence": 58.0,
+          "correct": true,
+          "actual": "over"
         },
         "btts": {
           "pick": "no_pick",
@@ -1491,8 +3131,8 @@
           "actual": "no"
         },
         "corners": {
-          "pick": "under",
-          "confidence": 57.2,
+          "pick": "no_pick",
+          "confidence": null,
           "correct": null,
           "actual": "under"
         },
@@ -1505,8 +3145,248 @@
       }
     },
     {
-      "fixture_id": "262_team_262_cruz_azul_team_262_toluca_20261205",
-      "fixture_date": "2026-12-05",
+      "fixture_id": "203_team_203_genclerbirligi_team_203_eyupspor_20261206",
+      "fixture_date": "2026-12-06",
+      "home_team": "Genclerbirligi",
+      "away_team": "Eyupspor",
+      "league": "Turkey Super Lig",
+      "actual_score": "0-0",
+      "results": {
+        "winner": {
+          "pick": "home",
+          "confidence": 82.0,
+          "correct": false,
+          "actual": "draw"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 73.2,
+          "correct": false,
+          "actual": "under"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "no"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "203_team_203_besiktas_team_203_samsunspor_20261206",
+      "fixture_date": "2026-12-06",
+      "home_team": "Besiktas",
+      "away_team": "Samsunspor",
+      "league": "Turkey Super Lig",
+      "actual_score": "6-2",
+      "results": {
+        "winner": {
+          "pick": "home",
+          "confidence": 82.0,
+          "correct": true,
+          "actual": "home"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 70.1,
+          "correct": true,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "79_team_79_dsc_arminia_bielefeld_team_79_dynamo_dresden_20261206",
+      "fixture_date": "2026-12-06",
+      "home_team": "DSC Arminia Bielefeld",
+      "away_team": "Dynamo Dresden",
+      "league": "2. Bundesliga",
+      "actual_score": "0-0",
+      "results": {
+        "winner": {
+          "pick": "home",
+          "confidence": 64.1,
+          "correct": false,
+          "actual": "draw"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 76.8,
+          "correct": false,
+          "actual": "under"
+        },
+        "btts": {
+          "pick": "yes",
+          "confidence": 61.0,
+          "correct": false,
+          "actual": "no"
+        },
+        "corners": {
+          "pick": "under",
+          "confidence": 58.7,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "79_team_79_sv_darmstadt_98_team_79_eintracht_braunschweig_20261206",
+      "fixture_date": "2026-12-06",
+      "home_team": "SV Darmstadt 98",
+      "away_team": "Eintracht Braunschweig",
+      "league": "2. Bundesliga",
+      "actual_score": "1-0",
+      "results": {
+        "winner": {
+          "pick": "home",
+          "confidence": 59.2,
+          "correct": true,
+          "actual": "home"
+        },
+        "over25": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "no"
+        },
+        "corners": {
+          "pick": "under",
+          "confidence": 58.7,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "79_team_79_fc_st_pauli_team_79_1_fc_heidenheim_1846_20261206",
+      "fixture_date": "2026-12-06",
+      "home_team": "FC St. Pauli",
+      "away_team": "1. FC Heidenheim 1846",
+      "league": "2. Bundesliga",
+      "actual_score": "2-1",
+      "results": {
+        "winner": {
+          "pick": "home",
+          "confidence": 56.2,
+          "correct": true,
+          "actual": "home"
+        },
+        "over25": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "under",
+          "confidence": 55.2,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "79_team_79_vfl_wolfsburg_team_79_1_fc_magdeburg_20261206",
+      "fixture_date": "2026-12-06",
+      "home_team": "VfL Wolfsburg",
+      "away_team": "1. FC Magdeburg",
+      "league": "2. Bundesliga",
+      "actual_score": "0-3",
+      "results": {
+        "winner": {
+          "pick": "home",
+          "confidence": 67.4,
+          "correct": false,
+          "actual": "away"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 75.8,
+          "correct": true,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "no"
+        },
+        "corners": {
+          "pick": "under",
+          "confidence": 55.2,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "262_team_262_cruz_azul_team_262_toluca_20261206",
+      "fixture_date": "2026-12-06",
       "home_team": "Cruz Azul",
       "away_team": "Toluca",
       "league": "Liga MX",
@@ -1545,252 +3425,12 @@
       }
     },
     {
-      "fixture_id": "140_team_140_barcelona_team_140_celta_vigo_20261205",
+      "fixture_id": "88_team_88_sparta_rotterdam_team_88_nec_nijmegen_20261205",
       "fixture_date": "2026-12-05",
-      "home_team": "Barcelona",
-      "away_team": "Celta Vigo",
-      "league": "La Liga",
-      "actual_score": "4-1",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 82.0,
-          "correct": true,
-          "actual": "home"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 60.9,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "39_team_39_brentford_team_39_manchester_city_20261205",
-      "fixture_date": "2026-12-05",
-      "home_team": "Brentford",
-      "away_team": "Manchester City",
-      "league": "Premier League",
-      "actual_score": "1-1",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 61.3,
-          "correct": false,
-          "actual": "draw"
-        },
-        "over25": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "under",
-          "confidence": 53.7,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "61_team_61_paris_fc_team_61_le_mans_20261205",
-      "fixture_date": "2026-12-05",
-      "home_team": "Paris FC",
-      "away_team": "Le Mans",
-      "league": "Ligue 1",
-      "actual_score": "0-0",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 72.8,
-          "correct": false,
-          "actual": "draw"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 60.6,
-          "correct": false,
-          "actual": "under"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "no"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "61_team_61_as_monaco_team_61_angers_20261205",
-      "fixture_date": "2026-12-05",
-      "home_team": "AS Monaco",
-      "away_team": "Angers",
-      "league": "Ligue 1",
-      "actual_score": "2-1",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 67.4,
-          "correct": true,
-          "actual": "home"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 59.1,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "135_team_135_napoli_team_135_lecce_20261205",
-      "fixture_date": "2026-12-05",
-      "home_team": "Napoli",
-      "away_team": "Lecce",
-      "league": "Serie A",
-      "actual_score": "0-1",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 76.3,
-          "correct": false,
-          "actual": "away"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 65.2,
-          "correct": false,
-          "actual": "under"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "no"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "79_team_79_hannover_96_team_79_hertha_bsc_20261205",
-      "fixture_date": "2026-12-05",
-      "home_team": "Hannover 96",
-      "away_team": "Hertha BSC",
-      "league": "2. Bundesliga",
-      "actual_score": "3-3",
-      "results": {
-        "winner": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "draw"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 59.5,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "yes",
-          "confidence": 59.3,
-          "correct": true,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "under",
-          "confidence": 58.7,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "88_team_88_az_alkmaar_team_88_psv_eindhoven_20261205",
-      "fixture_date": "2026-12-05",
-      "home_team": "AZ Alkmaar",
-      "away_team": "PSV Eindhoven",
+      "home_team": "Sparta Rotterdam",
+      "away_team": "NEC Nijmegen",
       "league": "Eredivisie",
-      "actual_score": "1-2",
+      "actual_score": "0-3",
       "results": {
         "winner": {
           "pick": "no_pick",
@@ -1800,47 +3440,7 @@
         },
         "over25": {
           "pick": "over",
-          "confidence": 59.9,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "yes",
-          "confidence": 59.4,
-          "correct": true,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "179_team_179_st_mirren_team_179_heart_of_midlothian_20261205",
-      "fixture_date": "2026-12-05",
-      "home_team": "St Mirren",
-      "away_team": "Heart of Midlothian",
-      "league": "Scottish Prem",
-      "actual_score": "0-5",
-      "results": {
-        "winner": {
-          "pick": "away",
-          "confidence": 69.7,
-          "correct": true,
-          "actual": "away"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 66.6,
+          "confidence": 57.2,
           "correct": true,
           "actual": "over"
         },
@@ -1865,108 +3465,28 @@
       }
     },
     {
-      "fixture_id": "103_team_103_v_lerenga_team_103_rosenborg_20261205",
+      "fixture_id": "78_team_78_sv_07_elversberg_team_78_vfb_stuttgart_20261205",
       "fixture_date": "2026-12-05",
-      "home_team": "Vålerenga",
-      "away_team": "Rosenborg",
-      "league": "Eliteserien",
-      "actual_score": "3-3",
+      "home_team": "SV 07 Elversberg",
+      "away_team": "VfB Stuttgart",
+      "league": "Bundesliga",
+      "actual_score": "5-2",
       "results": {
         "winner": {
           "pick": "no_pick",
           "confidence": null,
           "correct": null,
-          "actual": "draw"
+          "actual": "home"
         },
         "over25": {
           "pick": "over",
-          "confidence": 60.9,
+          "confidence": 84.9,
           "correct": true,
           "actual": "over"
         },
         "btts": {
           "pick": "yes",
-          "confidence": 55.7,
-          "correct": true,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "under",
-          "confidence": 54.7,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "135_team_135_frosinone_team_135_internazionale_20261205",
-      "fixture_date": "2026-12-05",
-      "home_team": "Frosinone",
-      "away_team": "Internazionale",
-      "league": "Serie A",
-      "actual_score": "4-4",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 80.3,
-          "correct": false,
-          "actual": "draw"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 82.3,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "203_team_203_istanbul_basaksehir_team_203_fenerbahce_20261205",
-      "fixture_date": "2026-12-05",
-      "home_team": "Istanbul Basaksehir",
-      "away_team": "Fenerbahce",
-      "league": "Turkey Super Lig",
-      "actual_score": "2-2",
-      "results": {
-        "winner": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "draw"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 79.2,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "yes",
-          "confidence": 75.1,
+          "confidence": 80.2,
           "correct": true,
           "actual": "yes"
         },
@@ -1985,183 +3505,23 @@
       }
     },
     {
-      "fixture_id": "88_team_88_willem_ii_team_88_feyenoord_rotterdam_20261205",
+      "fixture_id": "78_team_78_fc_bayern_m_nchen_team_78_sc_paderborn_07_20261205",
       "fixture_date": "2026-12-05",
-      "home_team": "Willem II",
-      "away_team": "Feyenoord Rotterdam",
-      "league": "Eredivisie",
-      "actual_score": "1-0",
-      "results": {
-        "winner": {
-          "pick": "away",
-          "confidence": 82.0,
-          "correct": false,
-          "actual": "home"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 67.7,
-          "correct": false,
-          "actual": "under"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "no"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "179_team_179_dundee_team_179_falkirk_20261205",
-      "fixture_date": "2026-12-05",
-      "home_team": "Dundee",
-      "away_team": "Falkirk",
-      "league": "Scottish Prem",
-      "actual_score": "1-0",
-      "results": {
-        "winner": {
-          "pick": "away",
-          "confidence": 68.1,
-          "correct": false,
-          "actual": "home"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 72.7,
-          "correct": false,
-          "actual": "under"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "no"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "179_team_179_celtic_team_179_st_johnstone_20261205",
-      "fixture_date": "2026-12-05",
-      "home_team": "Celtic",
-      "away_team": "St Johnstone",
-      "league": "Scottish Prem",
-      "actual_score": "5-1",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 62.0,
-          "correct": true,
-          "actual": "home"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 63.1,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "103_team_103_aalesund_team_103_bodo_glimt_20261205",
-      "fixture_date": "2026-12-05",
-      "home_team": "Aalesund",
-      "away_team": "Bodo/Glimt",
-      "league": "Eliteserien",
-      "actual_score": "1-4",
-      "results": {
-        "winner": {
-          "pick": "away",
-          "confidence": 82.0,
-          "correct": true,
-          "actual": "away"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 83.9,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "under",
-          "confidence": 54.7,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "40_team_40_stoke_city_team_40_queens_park_rangers_20261205",
-      "fixture_date": "2026-12-05",
-      "home_team": "Stoke City",
-      "away_team": "Queens Park Rangers",
-      "league": "Championship",
+      "home_team": "FC Bayern München",
+      "away_team": "SC Paderborn 07",
+      "league": "Bundesliga",
       "actual_score": "1-0",
       "results": {
         "winner": {
           "pick": "home",
-          "confidence": 55.7,
+          "confidence": 82.0,
           "correct": true,
           "actual": "home"
         },
         "over25": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
+          "pick": "over",
+          "confidence": 80.7,
+          "correct": false,
           "actual": "under"
         },
         "btts": {
@@ -2172,7 +3532,7 @@
         },
         "corners": {
           "pick": "under",
-          "confidence": 54.7,
+          "confidence": 56.2,
           "correct": null,
           "actual": "under"
         },
@@ -2185,503 +3545,23 @@
       }
     },
     {
-      "fixture_id": "40_team_40_portsmouth_team_40_west_bromwich_albion_20261205",
+      "fixture_id": "98_team_98_cerezo_osaka_team_98_mito_hollyhock_20261205",
       "fixture_date": "2026-12-05",
-      "home_team": "Portsmouth",
-      "away_team": "West Bromwich Albion",
-      "league": "Championship",
-      "actual_score": "0-2",
-      "results": {
-        "winner": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "away"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 61.1,
-          "correct": false,
-          "actual": "under"
-        },
-        "btts": {
-          "pick": "yes",
-          "confidence": 60.9,
-          "correct": false,
-          "actual": "no"
-        },
-        "corners": {
-          "pick": "under",
-          "confidence": 54.7,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "40_team_40_cardiff_city_team_40_lincoln_city_20261205",
-      "fixture_date": "2026-12-05",
-      "home_team": "Cardiff City",
-      "away_team": "Lincoln City",
-      "league": "Championship",
-      "actual_score": "3-2",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 82.0,
-          "correct": true,
-          "actual": "home"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 82.8,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "39_team_39_manchester_united_team_39_coventry_city_20261205",
-      "fixture_date": "2026-12-05",
-      "home_team": "Manchester United",
-      "away_team": "Coventry City",
-      "league": "Premier League",
-      "actual_score": "3-1",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 63.4,
-          "correct": true,
-          "actual": "home"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 73.4,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "39_team_39_leeds_united_team_39_ipswich_town_20261205",
-      "fixture_date": "2026-12-05",
-      "home_team": "Leeds United",
-      "away_team": "Ipswich Town",
-      "league": "Premier League",
-      "actual_score": "2-1",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 82.0,
-          "correct": true,
-          "actual": "home"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 63.9,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "39_team_39_aston_villa_team_39_crystal_palace_20261205",
-      "fixture_date": "2026-12-05",
-      "home_team": "Aston Villa",
-      "away_team": "Crystal Palace",
-      "league": "Premier League",
-      "actual_score": "3-3",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 66.0,
-          "correct": false,
-          "actual": "draw"
-        },
-        "over25": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "39_team_39_afc_bournemouth_team_39_hull_city_20261205",
-      "fixture_date": "2026-12-05",
-      "home_team": "AFC Bournemouth",
-      "away_team": "Hull City",
-      "league": "Premier League",
-      "actual_score": "0-2",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 58.2,
-          "correct": false,
-          "actual": "away"
-        },
-        "over25": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "no"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "78_team_78_rb_leipzig_team_78_mainz_20261205",
-      "fixture_date": "2026-12-05",
-      "home_team": "RB Leipzig",
-      "away_team": "Mainz",
-      "league": "Bundesliga",
-      "actual_score": "1-3",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 79.2,
-          "correct": false,
-          "actual": "away"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 84.2,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "78_team_78_bayer_leverkusen_team_78_borussia_m_nchengladbach_20261205",
-      "fixture_date": "2026-12-05",
-      "home_team": "Bayer Leverkusen",
-      "away_team": "Borussia Mönchengladbach",
-      "league": "Bundesliga",
-      "actual_score": "3-1",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 71.5,
-          "correct": true,
-          "actual": "home"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 73.0,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "78_team_78_sc_freiburg_team_78_tsg_hoffenheim_20261205",
-      "fixture_date": "2026-12-05",
-      "home_team": "SC Freiburg",
-      "away_team": "TSG Hoffenheim",
-      "league": "Bundesliga",
+      "home_team": "Cerezo Osaka",
+      "away_team": "Mito Hollyhock",
+      "league": "J1 League",
       "actual_score": "1-1",
       "results": {
         "winner": {
           "pick": "home",
-          "confidence": 53.2,
+          "confidence": 60.7,
           "correct": false,
           "actual": "draw"
         },
         "over25": {
-          "pick": "over",
-          "confidence": 70.4,
-          "correct": false,
-          "actual": "under"
-        },
-        "btts": {
-          "pick": "yes",
-          "confidence": 61.2,
-          "correct": true,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "under",
-          "confidence": 58.7,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
           "pick": "no_pick",
           "confidence": null,
           "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "78_team_78_bayer_04_leverkusen_team_78_borussia_m_nchengladbach_20261205",
-      "fixture_date": "2026-12-05",
-      "home_team": "Bayer 04 Leverkusen",
-      "away_team": "Borussia Mönchengladbach",
-      "league": "Bundesliga",
-      "actual_score": "3-1",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 78.0,
-          "correct": true,
-          "actual": "home"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 74.2,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "under",
-          "confidence": 58.7,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "78_team_78_rb_leipzig_team_78_1_fsv_mainz_05_20261205",
-      "fixture_date": "2026-12-05",
-      "home_team": "RB Leipzig",
-      "away_team": "1. FSV Mainz 05",
-      "league": "Bundesliga",
-      "actual_score": "1-3",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 73.2,
-          "correct": false,
-          "actual": "away"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 75.7,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "under",
-          "confidence": 58.7,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "203_team_203_amed_sfk_team_203_alanyaspor_20261205",
-      "fixture_date": "2026-12-05",
-      "home_team": "Amed SFK",
-      "away_team": "Alanyaspor",
-      "league": "Turkey Super Lig",
-      "actual_score": "1-1",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 82.0,
-          "correct": false,
-          "actual": "draw"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 76.1,
-          "correct": false,
-          "actual": "under"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "40_team_40_middlesbrough_team_40_derby_county_20261205",
-      "fixture_date": "2026-12-05",
-      "home_team": "Middlesbrough",
-      "away_team": "Derby County",
-      "league": "Championship",
-      "actual_score": "1-1",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 82.0,
-          "correct": false,
-          "actual": "draw"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 69.2,
-          "correct": false,
           "actual": "under"
         },
         "btts": {
@@ -2692,7 +3572,7 @@
         },
         "corners": {
           "pick": "under",
-          "confidence": 54.2,
+          "confidence": 57.7,
           "correct": null,
           "actual": "under"
         },
@@ -2705,234 +3585,34 @@
       }
     },
     {
-      "fixture_id": "40_team_40_bolton_wanderers_team_40_blackburn_rovers_20261205",
+      "fixture_id": "98_team_98_tokyo_verdy_1969_team_98_kyoto_sanga_20261205",
       "fixture_date": "2026-12-05",
-      "home_team": "Bolton Wanderers",
-      "away_team": "Blackburn Rovers",
-      "league": "Championship",
-      "actual_score": "3-1",
-      "results": {
-        "winner": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "home"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 81.7,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "yes",
-          "confidence": 73.8,
-          "correct": true,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "under",
-          "confidence": 54.7,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "39_team_39_chelsea_team_39_liverpool_20261205",
-      "fixture_date": "2026-12-05",
-      "home_team": "Chelsea",
-      "away_team": "Liverpool",
-      "league": "Premier League",
-      "actual_score": "3-0",
-      "results": {
-        "winner": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "home"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 61.5,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "yes",
-          "confidence": 55.3,
-          "correct": false,
-          "actual": "no"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "79_team_79_karlsruher_sc_team_79_holstein_kiel_20261205",
-      "fixture_date": "2026-12-05",
-      "home_team": "Karlsruher SC",
-      "away_team": "Holstein Kiel",
-      "league": "2. Bundesliga",
-      "actual_score": "0-1",
-      "results": {
-        "winner": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "away"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 62.3,
-          "correct": false,
-          "actual": "under"
-        },
-        "btts": {
-          "pick": "yes",
-          "confidence": 56.6,
-          "correct": false,
-          "actual": "no"
-        },
-        "corners": {
-          "pick": "under",
-          "confidence": 58.7,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "79_team_79_1_fc_kaiserslautern_team_79_spvgg_greuther_f_rth_20261205",
-      "fixture_date": "2026-12-05",
-      "home_team": "1. FC Kaiserslautern",
-      "away_team": "SpVgg Greuther Fürth",
-      "league": "2. Bundesliga",
-      "actual_score": "3-2",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 69.8,
-          "correct": true,
-          "actual": "home"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 70.2,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "under",
-          "confidence": 58.7,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "253_team_253_san_jose_earthquakes_team_253_houston_dynamo_fc_20261203",
-      "fixture_date": "2026-12-03",
-      "home_team": "San Jose Earthquakes",
-      "away_team": "Houston Dynamo FC",
-      "league": "MLS",
-      "actual_score": "3-1",
-      "results": {
-        "winner": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "home"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 60.8,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "yes",
-          "confidence": 60.9,
-          "correct": true,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "under",
-          "confidence": 55.7,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "98_team_98_gamba_osaka_team_98_kashiwa_reysol_20261216",
-      "fixture_date": "2026-12-16",
-      "home_team": "Gamba Osaka",
-      "away_team": "Kashiwa Reysol",
+      "home_team": "Tokyo Verdy 1969",
+      "away_team": "Kyoto Sanga",
       "league": "J1 League",
       "actual_score": "1-0",
       "results": {
         "winner": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
+          "pick": "away",
+          "confidence": 54.3,
+          "correct": false,
           "actual": "home"
         },
         "over25": {
-          "pick": "over",
-          "confidence": 56.9,
-          "correct": false,
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
           "actual": "under"
         },
         "btts": {
-          "pick": "yes",
-          "confidence": 58.1,
-          "correct": false,
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
           "actual": "no"
         },
         "corners": {
-          "pick": "under",
-          "confidence": 57.2,
+          "pick": "no_pick",
+          "confidence": null,
           "correct": null,
           "actual": "under"
         },
@@ -2945,144 +3625,24 @@
       }
     },
     {
-      "fixture_id": "135_team_135_atalanta_team_135_genoa_20261214",
-      "fixture_date": "2026-12-14",
-      "home_team": "Atalanta",
-      "away_team": "Genoa",
+      "fixture_id": "135_team_135_bologna_team_135_as_roma_20261204",
+      "fixture_date": "2026-12-04",
+      "home_team": "Bologna",
+      "away_team": "AS Roma",
       "league": "Serie A",
-      "actual_score": "3-0",
-      "results": {
-        "winner": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "home"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 84.5,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "yes",
-          "confidence": 76.5,
-          "correct": false,
-          "actual": "no"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "203_team_203_gaziantep_fk_team_203_besiktas_20261214",
-      "fixture_date": "2026-12-14",
-      "home_team": "Gaziantep FK",
-      "away_team": "Besiktas",
-      "league": "Turkey Super Lig",
-      "actual_score": "1-3",
+      "actual_score": "1-0",
       "results": {
         "winner": {
           "pick": "away",
-          "confidence": 75.2,
-          "correct": true,
-          "actual": "away"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 67.8,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "94_team_94_fc_porto_team_94_estrela_20261213",
-      "fixture_date": "2026-12-13",
-      "home_team": "FC Porto",
-      "away_team": "Estrela",
-      "league": "Primeira Liga",
-      "actual_score": "3-2",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 77.2,
-          "correct": true,
-          "actual": "home"
-        },
-        "over25": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "140_team_140_real_madrid_team_140_osasuna_20261213",
-      "fixture_date": "2026-12-13",
-      "home_team": "Real Madrid",
-      "away_team": "Osasuna",
-      "league": "La Liga",
-      "actual_score": "5-0",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 78.1,
-          "correct": true,
+          "confidence": 64.3,
+          "correct": false,
           "actual": "home"
         },
         "over25": {
           "pick": "over",
-          "confidence": 69.4,
-          "correct": true,
-          "actual": "over"
+          "confidence": 64.9,
+          "correct": false,
+          "actual": "under"
         },
         "btts": {
           "pick": "no_pick",
@@ -3105,92 +3665,12 @@
       }
     },
     {
-      "fixture_id": "78_team_78_werder_bremen_team_78_bayer_leverkusen_20261213",
-      "fixture_date": "2026-12-13",
-      "home_team": "Werder Bremen",
-      "away_team": "Bayer Leverkusen",
+      "fixture_id": "78_team_78_bayern_munich_team_78_sc_paderborn_07_20261204",
+      "fixture_date": "2026-12-04",
+      "home_team": "Bayern Munich",
+      "away_team": "SC Paderborn 07",
       "league": "Bundesliga",
-      "actual_score": "0-3",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 54.5,
-          "correct": false,
-          "actual": "away"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 84.4,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "yes",
-          "confidence": 73.1,
-          "correct": false,
-          "actual": "no"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "78_team_78_sv_werder_bremen_team_78_bayer_04_leverkusen_20261213",
-      "fixture_date": "2026-12-13",
-      "home_team": "SV Werder Bremen",
-      "away_team": "Bayer 04 Leverkusen",
-      "league": "Bundesliga",
-      "actual_score": "0-3",
-      "results": {
-        "winner": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "away"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 70.6,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "yes",
-          "confidence": 69.0,
-          "correct": false,
-          "actual": "no"
-        },
-        "corners": {
-          "pick": "under",
-          "confidence": 58.7,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "140_team_140_real_sociedad_team_140_getafe_20261213",
-      "fixture_date": "2026-12-13",
-      "home_team": "Real Sociedad",
-      "away_team": "Getafe",
-      "league": "La Liga",
-      "actual_score": "2-0",
+      "actual_score": "1-0",
       "results": {
         "winner": {
           "pick": "home",
@@ -3199,176 +3679,16 @@
           "actual": "home"
         },
         "over25": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "no"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "197_team_197_aek_athens_team_197_volos_nfc_20261213",
-      "fixture_date": "2026-12-13",
-      "home_team": "AEK Athens",
-      "away_team": "Volos NFC",
-      "league": "Greek Super League",
-      "actual_score": "4-0",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 64.4,
-          "correct": true,
-          "actual": "home"
-        },
-        "over25": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "no"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "203_team_203_caykur_rizespor_team_203_istanbul_basaksehir_20261213",
-      "fixture_date": "2026-12-13",
-      "home_team": "Caykur Rizespor",
-      "away_team": "Istanbul Basaksehir",
-      "league": "Turkey Super Lig",
-      "actual_score": "2-0",
-      "results": {
-        "winner": {
-          "pick": "away",
-          "confidence": 54.6,
-          "correct": false,
-          "actual": "home"
-        },
-        "over25": {
           "pick": "over",
-          "confidence": 71.6,
+          "confidence": 77.9,
           "correct": false,
           "actual": "under"
-        },
-        "btts": {
-          "pick": "yes",
-          "confidence": 58.2,
-          "correct": false,
-          "actual": "no"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "203_team_203_eyupspor_team_203_galatasaray_20261212",
-      "fixture_date": "2026-12-12",
-      "home_team": "Eyupspor",
-      "away_team": "Galatasaray",
-      "league": "Turkey Super Lig",
-      "actual_score": "0-4",
-      "results": {
-        "winner": {
-          "pick": "away",
-          "confidence": 82.0,
-          "correct": true,
-          "actual": "away"
-        },
-        "over25": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "over"
         },
         "btts": {
           "pick": "no_pick",
           "confidence": null,
           "correct": null,
           "actual": "no"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "40_team_40_wolverhampton_wanderers_team_40_millwall_20261212",
-      "fixture_date": "2026-12-12",
-      "home_team": "Wolverhampton Wanderers",
-      "away_team": "Millwall",
-      "league": "Championship",
-      "actual_score": "1-1",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 72.5,
-          "correct": false,
-          "actual": "draw"
-        },
-        "over25": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "yes"
         },
         "corners": {
           "pick": "under",
@@ -3385,30 +3705,110 @@
       }
     },
     {
-      "fixture_id": "40_team_40_sheffield_united_team_40_burnley_20261212",
-      "fixture_date": "2026-12-12",
-      "home_team": "Sheffield United",
-      "away_team": "Burnley",
-      "league": "Championship",
-      "actual_score": "3-0",
+      "fixture_id": "78_team_78_fc_bayern_m_nchen_team_78_sc_paderborn_07_20261204",
+      "fixture_date": "2026-12-04",
+      "home_team": "FC Bayern München",
+      "away_team": "SC Paderborn 07",
+      "league": "Bundesliga",
+      "actual_score": "1-0",
       "results": {
         "winner": {
           "pick": "home",
-          "confidence": 64.4,
+          "confidence": 82.0,
           "correct": true,
           "actual": "home"
         },
         "over25": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "over"
+          "pick": "over",
+          "confidence": 80.7,
+          "correct": false,
+          "actual": "under"
         },
         "btts": {
           "pick": "no_pick",
           "confidence": null,
           "correct": null,
           "actual": "no"
+        },
+        "corners": {
+          "pick": "under",
+          "confidence": 56.2,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "88_team_88_telstar_team_88_fc_groningen_20261204",
+      "fixture_date": "2026-12-04",
+      "home_team": "Telstar",
+      "away_team": "FC Groningen",
+      "league": "Eredivisie",
+      "actual_score": "1-1",
+      "results": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "draw"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 88.0,
+          "correct": false,
+          "actual": "under"
+        },
+        "btts": {
+          "pick": "yes",
+          "confidence": 84.4,
+          "correct": true,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "103_team_103_molde_team_103_viking_fk_20261204",
+      "fixture_date": "2026-12-04",
+      "home_team": "Molde",
+      "away_team": "Viking FK",
+      "league": "Eliteserien",
+      "actual_score": "3-5",
+      "results": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "away"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 76.8,
+          "correct": true,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "yes",
+          "confidence": 73.4,
+          "correct": true,
+          "actual": "yes"
         },
         "corners": {
           "pick": "under",
@@ -3425,554 +3825,34 @@
       }
     },
     {
-      "fixture_id": "40_team_40_charlton_athletic_team_40_swansea_city_20261212",
-      "fixture_date": "2026-12-12",
-      "home_team": "Charlton Athletic",
-      "away_team": "Swansea City",
-      "league": "Championship",
-      "actual_score": "1-1",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 54.3,
-          "correct": false,
-          "actual": "draw"
-        },
-        "over25": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "under",
-          "confidence": 54.7,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "40_team_40_cardiff_city_team_40_southampton_20261212",
-      "fixture_date": "2026-12-12",
-      "home_team": "Cardiff City",
-      "away_team": "Southampton",
-      "league": "Championship",
-      "actual_score": "4-1",
-      "results": {
-        "winner": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "home"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 66.8,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "yes",
-          "confidence": 64.5,
-          "correct": true,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "under",
-          "confidence": 54.2,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "40_team_40_blackburn_rovers_team_40_derby_county_20261212",
-      "fixture_date": "2026-12-12",
-      "home_team": "Blackburn Rovers",
-      "away_team": "Derby County",
-      "league": "Championship",
-      "actual_score": "0-1",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 80.9,
-          "correct": false,
-          "actual": "away"
-        },
-        "over25": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "no"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "78_team_78_sv_werder_bremen_team_78_bayer_04_leverkusen_20261212",
-      "fixture_date": "2026-12-12",
-      "home_team": "SV Werder Bremen",
-      "away_team": "Bayer 04 Leverkusen",
-      "league": "Bundesliga",
-      "actual_score": "0-3",
-      "results": {
-        "winner": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "away"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 70.6,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "yes",
-          "confidence": 69.0,
-          "correct": false,
-          "actual": "no"
-        },
-        "corners": {
-          "pick": "under",
-          "confidence": 58.7,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "78_team_78_1_fc_k_ln_team_78_rb_leipzig_20261212",
-      "fixture_date": "2026-12-12",
-      "home_team": "1. FC Köln",
-      "away_team": "RB Leipzig",
-      "league": "Bundesliga",
-      "actual_score": "4-1",
-      "results": {
-        "winner": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "home"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 70.1,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "yes",
-          "confidence": 66.4,
-          "correct": true,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "under",
-          "confidence": 58.7,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "78_team_78_vfb_stuttgart_team_78_1_fc_union_berlin_20261212",
-      "fixture_date": "2026-12-12",
-      "home_team": "VfB Stuttgart",
-      "away_team": "1. FC Union Berlin",
-      "league": "Bundesliga",
-      "actual_score": "2-1",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 77.7,
-          "correct": true,
-          "actual": "home"
-        },
-        "over25": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "under",
-          "confidence": 58.7,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "78_team_78_borussia_dortmund_team_78_fc_augsburg_20261212",
-      "fixture_date": "2026-12-12",
-      "home_team": "Borussia Dortmund",
-      "away_team": "FC Augsburg",
-      "league": "Bundesliga",
-      "actual_score": "4-2",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 70.8,
-          "correct": true,
-          "actual": "home"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 75.1,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "under",
-          "confidence": 58.7,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "40_team_40_queens_park_rangers_team_40_watford_20261212",
-      "fixture_date": "2026-12-12",
-      "home_team": "Queens Park Rangers",
-      "away_team": "Watford",
-      "league": "Championship",
-      "actual_score": "3-2",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 82.0,
-          "correct": true,
-          "actual": "home"
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 73.7,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "under",
-          "confidence": 54.7,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "98_team_98_cerezo_osaka_team_98_machida_zelvia_20261212",
-      "fixture_date": "2026-12-12",
-      "home_team": "Cerezo Osaka",
-      "away_team": "Machida Zelvia",
-      "league": "J1 League",
-      "actual_score": "1-2",
-      "results": {
-        "winner": {
-          "pick": "away",
-          "confidence": 54.2,
-          "correct": true,
-          "actual": "away"
-        },
-        "over25": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "under",
-          "confidence": 57.2,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "140_team_140_elche_team_140_sevilla_20261211",
-      "fixture_date": "2026-12-11",
-      "home_team": "Elche",
-      "away_team": "Sevilla",
-      "league": "La Liga",
+      "fixture_id": "79_team_79_dsc_arminia_bielefeld_team_79_dynamo_dresden_20261204",
+      "fixture_date": "2026-12-04",
+      "home_team": "DSC Arminia Bielefeld",
+      "away_team": "Dynamo Dresden",
+      "league": "2. Bundesliga",
       "actual_score": "0-0",
       "results": {
         "winner": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
+          "pick": "home",
+          "confidence": 64.1,
+          "correct": false,
           "actual": "draw"
         },
         "over25": {
           "pick": "over",
-          "confidence": 55.0,
+          "confidence": 76.8,
           "correct": false,
           "actual": "under"
         },
         "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
+          "pick": "yes",
+          "confidence": 61.0,
+          "correct": false,
           "actual": "no"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "78_team_78_hamburg_sv_team_78_schalke_04_20261211",
-      "fixture_date": "2026-12-11",
-      "home_team": "Hamburg SV",
-      "away_team": "Schalke 04",
-      "league": "Bundesliga",
-      "actual_score": "1-3",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 75.2,
-          "correct": false,
-          "actual": "away"
-        },
-        "over25": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "40_team_40_southampton_team_40_burnley_20261209",
-      "fixture_date": "2026-12-09",
-      "home_team": "Southampton",
-      "away_team": "Burnley",
-      "league": "Championship",
-      "actual_score": "1-1",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 82.0,
-          "correct": false,
-          "actual": "draw"
-        },
-        "over25": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "40_team_40_lincoln_city_team_40_stoke_city_20261209",
-      "fixture_date": "2026-12-09",
-      "home_team": "Lincoln City",
-      "away_team": "Stoke City",
-      "league": "Championship",
-      "actual_score": "2-0",
-      "results": {
-        "winner": {
-          "pick": "away",
-          "confidence": 63.7,
-          "correct": false,
-          "actual": "home"
-        },
-        "over25": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "no"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "179_team_179_hibernian_team_179_rangers_20261207",
-      "fixture_date": "2026-12-07",
-      "home_team": "Hibernian",
-      "away_team": "Rangers",
-      "league": "Scottish Prem",
-      "actual_score": "1-2",
-      "results": {
-        "winner": {
-          "pick": "away",
-          "confidence": 53.3,
-          "correct": true,
-          "actual": "away"
-        },
-        "over25": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "yes"
         },
         "corners": {
           "pick": "under",
-          "confidence": 54.2,
+          "confidence": 58.7,
           "correct": null,
           "actual": "under"
         },
@@ -3985,63 +3865,23 @@
       }
     },
     {
-      "fixture_id": "253_team_253_vancouver_whitecaps_team_253_san_jose_earthquakes_20261206",
-      "fixture_date": "2026-12-06",
-      "home_team": "Vancouver Whitecaps",
-      "away_team": "San Jose Earthquakes",
-      "league": "MLS",
-      "actual_score": "4-2",
+      "fixture_id": "98_team_98_fc_tokyo_team_98_kawasaki_frontale_20261204",
+      "fixture_date": "2026-12-04",
+      "home_team": "FC Tokyo",
+      "away_team": "Kawasaki Frontale",
+      "league": "J1 League",
+      "actual_score": "1-0",
       "results": {
         "winner": {
           "pick": "home",
-          "confidence": 82.0,
+          "confidence": 76.5,
           "correct": true,
           "actual": "home"
         },
         "over25": {
           "pick": "over",
-          "confidence": 86.2,
-          "correct": true,
-          "actual": "over"
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "yes"
-        },
-        "corners": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        },
-        "cards": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
-        }
-      }
-    },
-    {
-      "fixture_id": "253_team_253_fc_dallas_team_253_st_louis_city_sc_20261206",
-      "fixture_date": "2026-12-06",
-      "home_team": "FC Dallas",
-      "away_team": "St. Louis CITY SC",
-      "league": "MLS",
-      "actual_score": "0-2",
-      "results": {
-        "winner": {
-          "pick": "home",
-          "confidence": 60.5,
+          "confidence": 66.5,
           "correct": false,
-          "actual": "away"
-        },
-        "over25": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
           "actual": "under"
         },
         "btts": {
@@ -4049,6 +3889,46 @@
           "confidence": null,
           "correct": null,
           "actual": "no"
+        },
+        "corners": {
+          "pick": "under",
+          "confidence": 57.7,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "262_team_262_toluca_team_262_cruz_azul_20261203",
+      "fixture_date": "2026-12-03",
+      "home_team": "Toluca",
+      "away_team": "Cruz Azul",
+      "league": "Liga MX",
+      "actual_score": "2-1",
+      "results": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "home"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 61.8,
+          "correct": true,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "yes",
+          "confidence": 61.6,
+          "correct": true,
+          "actual": "yes"
         },
         "corners": {
           "pick": "under",
@@ -4065,29 +3945,109 @@
       }
     },
     {
-      "fixture_id": "128_team_128_rosario_central_team_128_boca_juniors_20261206",
-      "fixture_date": "2026-12-06",
-      "home_team": "Rosario Central",
-      "away_team": "Boca Juniors",
-      "league": "Argentine Primera",
-      "actual_score": "2-0",
+      "fixture_id": "135_team_135_juventus_team_135_monza_20261214",
+      "fixture_date": "2026-12-14",
+      "home_team": "Juventus",
+      "away_team": "Monza",
+      "league": "Serie A",
+      "actual_score": "1-2",
       "results": {
         "winner": {
           "pick": "home",
-          "confidence": 60.7,
-          "correct": true,
-          "actual": "home"
+          "confidence": 82.0,
+          "correct": false,
+          "actual": "away"
         },
         "over25": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "under"
+          "pick": "over",
+          "confidence": 74.1,
+          "correct": true,
+          "actual": "over"
         },
         "btts": {
           "pick": "no_pick",
           "confidence": null,
           "correct": null,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "39_team_39_crystal_palace_team_39_manchester_united_20261213",
+      "fixture_date": "2026-12-13",
+      "home_team": "Crystal Palace",
+      "away_team": "Manchester United",
+      "league": "Premier League",
+      "actual_score": "2-1",
+      "results": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "home"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 56.6,
+          "correct": true,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "39_team_39_coventry_city_team_39_aston_villa_20261213",
+      "fixture_date": "2026-12-13",
+      "home_team": "Coventry City",
+      "away_team": "Aston Villa",
+      "league": "Premier League",
+      "actual_score": "0-6",
+      "results": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "away"
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 77.4,
+          "correct": true,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "yes",
+          "confidence": 66.7,
+          "correct": false,
           "actual": "no"
         },
         "corners": {
@@ -4105,34 +4065,74 @@
       }
     },
     {
-      "fixture_id": "79_team_79_karlsruher_sc_team_79_holstein_kiel_20261206",
-      "fixture_date": "2026-12-06",
-      "home_team": "Karlsruher SC",
-      "away_team": "Holstein Kiel",
-      "league": "2. Bundesliga",
-      "actual_score": "0-1",
+      "fixture_id": "78_team_78_tsg_hoffenheim_team_78_fc_bayern_m_nchen_20261213",
+      "fixture_date": "2026-12-13",
+      "home_team": "TSG Hoffenheim",
+      "away_team": "FC Bayern München",
+      "league": "Bundesliga",
+      "actual_score": "3-1",
       "results": {
         "winner": {
-          "pick": "no_pick",
-          "confidence": null,
-          "correct": null,
-          "actual": "away"
+          "pick": "away",
+          "confidence": 54.4,
+          "correct": false,
+          "actual": "home"
         },
         "over25": {
           "pick": "over",
-          "confidence": 62.3,
-          "correct": false,
-          "actual": "under"
+          "confidence": 69.7,
+          "correct": true,
+          "actual": "over"
         },
         "btts": {
           "pick": "yes",
-          "confidence": 56.6,
-          "correct": false,
-          "actual": "no"
+          "confidence": 59.9,
+          "correct": true,
+          "actual": "yes"
         },
         "corners": {
           "pick": "under",
           "confidence": 58.7,
+          "correct": null,
+          "actual": "under"
+        },
+        "cards": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "under"
+        }
+      }
+    },
+    {
+      "fixture_id": "61_team_61_stade_rennais_team_61_as_monaco_20261213",
+      "fixture_date": "2026-12-13",
+      "home_team": "Stade Rennais",
+      "away_team": "AS Monaco",
+      "league": "Ligue 1",
+      "actual_score": "4-2",
+      "results": {
+        "winner": {
+          "pick": "home",
+          "confidence": 61.7,
+          "correct": true,
+          "actual": "home"
+        },
+        "over25": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "over"
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null,
+          "correct": null,
+          "actual": "yes"
+        },
+        "corners": {
+          "pick": "no_pick",
+          "confidence": null,
           "correct": null,
           "actual": "under"
         },
