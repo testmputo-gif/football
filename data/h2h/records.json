@@ -1251,11 +1251,11 @@
       "avg_cards": 0.0
     },
     "team_78_fc_bayern_m_nchen_team_78_sv_werder_bremen": {
-      "matches_played": 2,
-      "home_wins": 2,
+      "matches_played": 3,
+      "home_wins": 3,
       "away_wins": 0,
       "draws": 0,
-      "avg_goals": 3.5,
+      "avg_goals": 3.0,
       "btts_rate": 0.0,
       "avg_corners": null,
       "avg_cards": 0.0
@@ -4711,12 +4711,12 @@
       "avg_cards": 0.0
     },
     "team_98_fc_tokyo_team_98_mito_hollyhock": {
-      "matches_played": 2,
+      "matches_played": 3,
       "home_wins": 2,
       "away_wins": 0,
-      "draws": 0,
-      "avg_goals": 6.5,
-      "btts_rate": 0.5,
+      "draws": 1,
+      "avg_goals": 4.333,
+      "btts_rate": 0.333,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -6570,6 +6570,16 @@
       "avg_corners": null,
       "avg_cards": 0.0
     },
+    "team_98_fagiano_okayama_team_98_kyoto_sanga": {
+      "matches_played": 2,
+      "home_wins": 0,
+      "away_wins": 2,
+      "draws": 0,
+      "avg_goals": 4.5,
+      "btts_rate": 1.0,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
     "team_179_aberdeen_team_179_hibernian": {
       "matches_played": 2,
       "home_wins": 0,
@@ -6850,6 +6860,26 @@
       "avg_corners": null,
       "avg_cards": 0.0
     },
+    "team_98_cerezo_osaka_team_98_jef_united_ichihara_chiba": {
+      "matches_played": 2,
+      "home_wins": 0,
+      "away_wins": 1,
+      "draws": 1,
+      "avg_goals": 2.5,
+      "btts_rate": 0.5,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
+    "team_98_urawa_red_diamonds_team_98_v_varen_nagasaki": {
+      "matches_played": 2,
+      "home_wins": 1,
+      "away_wins": 0,
+      "draws": 1,
+      "avg_goals": 1.5,
+      "btts_rate": 0.5,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
     "team_103_tromso_team_103_viking_fk": {
       "matches_played": 2,
       "home_wins": 1,
@@ -6900,6 +6930,16 @@
       "avg_corners": null,
       "avg_cards": 0.0
     },
+    "team_98_gamba_osaka_team_98_machida_zelvia": {
+      "matches_played": 2,
+      "home_wins": 1,
+      "away_wins": 0,
+      "draws": 1,
+      "avg_goals": 0.5,
+      "btts_rate": 0.0,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
     "team_262_cruz_azul_team_262_le_n": {
       "matches_played": 3,
       "home_wins": 2,
@@ -6907,6 +6947,26 @@
       "draws": 1,
       "avg_goals": 3.667,
       "btts_rate": 0.667,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
+    "team_188_auckland_fc_team_188_wellington_phoenix": {
+      "matches_played": 2,
+      "home_wins": 1,
+      "away_wins": 0,
+      "draws": 1,
+      "avg_goals": 2.0,
+      "btts_rate": 0.5,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
+    "team_98_kashiwa_reysol_team_98_kawasaki_frontale": {
+      "matches_played": 2,
+      "home_wins": 1,
+      "away_wins": 1,
+      "draws": 0,
+      "avg_goals": 3.5,
+      "btts_rate": 0.5,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -6981,5 +7041,5 @@
       "avg_cards": 0.0
     }
   },
-  "last_updated": "2026-12-18T10:26:07.325205"
+  "last_updated": "2026-12-19T09:56:06.562674"
 }
