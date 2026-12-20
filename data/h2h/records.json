@@ -631,12 +631,12 @@
       "avg_cards": 0.0
     },
     "team_78_1_fc_k_ln_team_78_1_fsv_mainz_05": {
-      "matches_played": 2,
+      "matches_played": 3,
       "home_wins": 2,
       "away_wins": 0,
-      "draws": 0,
-      "avg_goals": 2.0,
-      "btts_rate": 0.5,
+      "draws": 1,
+      "avg_goals": 2.667,
+      "btts_rate": 0.667,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -851,11 +851,11 @@
       "avg_cards": 0.0
     },
     "team_78_bayer_04_leverkusen_team_78_eintracht_frankfurt": {
-      "matches_played": 2,
-      "home_wins": 2,
+      "matches_played": 3,
+      "home_wins": 3,
       "away_wins": 0,
       "draws": 0,
-      "avg_goals": 4.0,
+      "avg_goals": 4.333,
       "btts_rate": 1.0,
       "avg_corners": null,
       "avg_cards": 0.0
@@ -1481,12 +1481,12 @@
       "avg_cards": 0.0
     },
     "team_78_borussia_dortmund_team_78_rb_leipzig": {
-      "matches_played": 2,
+      "matches_played": 3,
       "home_wins": 0,
-      "away_wins": 0,
+      "away_wins": 1,
       "draws": 2,
-      "avg_goals": 3.0,
-      "btts_rate": 1.0,
+      "avg_goals": 2.667,
+      "btts_rate": 0.667,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -1521,11 +1521,11 @@
       "avg_cards": 0.0
     },
     "team_79_dynamo_dresden_team_79_karlsruher_sc": {
-      "matches_played": 2,
-      "home_wins": 0,
+      "matches_played": 3,
+      "home_wins": 1,
       "away_wins": 0,
       "draws": 2,
-      "avg_goals": 6.0,
+      "avg_goals": 6.333,
       "btts_rate": 1.0,
       "avg_corners": null,
       "avg_cards": 0.0
@@ -2101,12 +2101,12 @@
       "avg_cards": 0.0
     },
     "team_79_1_fc_magdeburg_team_79_vfl_bochum": {
-      "matches_played": 2,
-      "home_wins": 1,
+      "matches_played": 3,
+      "home_wins": 2,
       "away_wins": 1,
       "draws": 0,
-      "avg_goals": 3.5,
-      "btts_rate": 0.5,
+      "avg_goals": 4.0,
+      "btts_rate": 0.667,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -6430,6 +6430,16 @@
       "avg_corners": null,
       "avg_cards": 0.0
     },
+    "team_179_falkirk_team_179_st_mirren": {
+      "matches_played": 2,
+      "home_wins": 0,
+      "away_wins": 1,
+      "draws": 1,
+      "avg_goals": 3.0,
+      "btts_rate": 0.5,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
     "team_179_aberdeen_team_179_heart_of_midlothian": {
       "matches_played": 2,
       "home_wins": 1,
@@ -6580,6 +6590,16 @@
       "avg_corners": null,
       "avg_cards": 0.0
     },
+    "team_179_dundee_team_179_motherwell": {
+      "matches_played": 2,
+      "home_wins": 1,
+      "away_wins": 1,
+      "draws": 0,
+      "avg_goals": 2.5,
+      "btts_rate": 0.5,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
     "team_179_aberdeen_team_179_hibernian": {
       "matches_played": 2,
       "home_wins": 0,
@@ -6607,6 +6627,16 @@
       "draws": 0,
       "avg_goals": 2.5,
       "btts_rate": 0.0,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
+    "team_197_atromitos_team_197_kifisia": {
+      "matches_played": 2,
+      "home_wins": 0,
+      "away_wins": 2,
+      "draws": 0,
+      "avg_goals": 3.0,
+      "btts_rate": 1.0,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -6800,6 +6830,16 @@
       "avg_corners": null,
       "avg_cards": 0.0
     },
+    "team_197_levadiakos_team_197_volos_nfc": {
+      "matches_played": 2,
+      "home_wins": 0,
+      "away_wins": 0,
+      "draws": 2,
+      "avg_goals": 2.0,
+      "btts_rate": 0.5,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
     "team_179_celtic_team_179_heart_of_midlothian": {
       "matches_played": 2,
       "home_wins": 1,
@@ -6816,6 +6856,16 @@
       "away_wins": 2,
       "draws": 0,
       "avg_goals": 2.5,
+      "btts_rate": 0.5,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
+    "team_188_melbourne_city_fc_team_188_melbourne_victory": {
+      "matches_played": 2,
+      "home_wins": 0,
+      "away_wins": 0,
+      "draws": 2,
+      "avg_goals": 1.0,
       "btts_rate": 0.5,
       "avg_corners": null,
       "avg_cards": 0.0
@@ -6940,6 +6990,16 @@
       "avg_corners": null,
       "avg_cards": 0.0
     },
+    "team_197_asteras_tripoli_team_197_paok": {
+      "matches_played": 2,
+      "home_wins": 0,
+      "away_wins": 2,
+      "draws": 0,
+      "avg_goals": 3.0,
+      "btts_rate": 1.0,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
     "team_262_cruz_azul_team_262_le_n": {
       "matches_played": 3,
       "home_wins": 2,
@@ -7041,5 +7101,5 @@
       "avg_cards": 0.0
     }
   },
-  "last_updated": "2026-12-19T09:56:06.562674"
+  "last_updated": "2026-12-20T09:59:49.858031"
 }
