@@ -231,12 +231,12 @@
       "avg_cards": 0.0
     },
     "team_79_1_fc_kaiserslautern_team_79_hannover_96": {
-      "matches_played": 2,
+      "matches_played": 3,
       "home_wins": 1,
-      "away_wins": 1,
+      "away_wins": 2,
       "draws": 0,
-      "avg_goals": 2.5,
-      "btts_rate": 0.5,
+      "avg_goals": 3.0,
+      "btts_rate": 0.667,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -891,12 +891,12 @@
       "avg_cards": 0.0
     },
     "team_78_sc_freiburg_team_78_vfb_stuttgart": {
-      "matches_played": 2,
-      "home_wins": 1,
+      "matches_played": 3,
+      "home_wins": 2,
       "away_wins": 1,
       "draws": 0,
-      "avg_goals": 2.5,
-      "btts_rate": 0.5,
+      "avg_goals": 2.667,
+      "btts_rate": 0.667,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -921,11 +921,11 @@
       "avg_cards": 0.0
     },
     "team_78_1_fc_union_berlin_team_78_tsg_hoffenheim": {
-      "matches_played": 2,
+      "matches_played": 3,
       "home_wins": 0,
-      "away_wins": 2,
+      "away_wins": 3,
       "draws": 0,
-      "avg_goals": 5.0,
+      "avg_goals": 5.333,
       "btts_rate": 1.0,
       "avg_corners": null,
       "avg_cards": 0.0
@@ -2451,12 +2451,12 @@
       "avg_cards": 0.0
     },
     "team_79_spvgg_greuther_f_rth_team_79_sv_darmstadt_98": {
-      "matches_played": 2,
+      "matches_played": 3,
       "home_wins": 1,
-      "away_wins": 1,
+      "away_wins": 2,
       "draws": 0,
-      "avg_goals": 5.5,
-      "btts_rate": 1.0,
+      "avg_goals": 4.333,
+      "btts_rate": 0.667,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -6840,6 +6840,16 @@
       "avg_corners": null,
       "avg_cards": 0.0
     },
+    "team_197_kalamata_team_197_ofi_crete": {
+      "matches_played": 2,
+      "home_wins": 1,
+      "away_wins": 1,
+      "draws": 0,
+      "avg_goals": 4.0,
+      "btts_rate": 0.5,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
     "team_179_celtic_team_179_heart_of_midlothian": {
       "matches_played": 2,
       "home_wins": 1,
@@ -6847,6 +6857,16 @@
       "draws": 0,
       "avg_goals": 6.0,
       "btts_rate": 1.0,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
+    "team_197_olympiacos_team_197_panetolikos": {
+      "matches_played": 2,
+      "home_wins": 2,
+      "away_wins": 0,
+      "draws": 0,
+      "avg_goals": 3.0,
+      "btts_rate": 0.0,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -6980,6 +7000,16 @@
       "avg_corners": null,
       "avg_cards": 0.0
     },
+    "team_179_heart_of_midlothian_team_179_rangers": {
+      "matches_played": 2,
+      "home_wins": 0,
+      "away_wins": 1,
+      "draws": 1,
+      "avg_goals": 4.5,
+      "btts_rate": 1.0,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
     "team_98_gamba_osaka_team_98_machida_zelvia": {
       "matches_played": 2,
       "home_wins": 1,
@@ -7037,6 +7067,16 @@
       "draws": 0,
       "avg_goals": 1.333,
       "btts_rate": 0.0,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
+    "team_197_iraklis_team_197_panathinaikos": {
+      "matches_played": 2,
+      "home_wins": 0,
+      "away_wins": 2,
+      "draws": 0,
+      "avg_goals": 3.5,
+      "btts_rate": 1.0,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -7101,5 +7141,5 @@
       "avg_cards": 0.0
     }
   },
-  "last_updated": "2026-12-20T09:59:49.858031"
+  "last_updated": "2026-12-21T11:37:56.885788"
 }
