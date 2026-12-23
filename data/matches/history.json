@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T11:07:54.730725",
+  "last_updated": "2026-12-23T11:16:47.984983",
   "matches": {
     "554780": {
       "api_fixture_id": 554780,
@@ -111326,6 +111326,50 @@
       "away_red_cards": null,
       "api_fixture_id": "espn_401888220",
       "home_goals": 0,
+      "away_goals": 1
+    },
+    "espn_401885363": {
+      "league_id": 94,
+      "league_name": "Primeira Liga",
+      "home_team_id": "team_94_braga",
+      "home_team_name": "Braga",
+      "away_team_id": "team_94_acad_mico_de_viseu",
+      "away_team_name": "Académico de Viseu",
+      "match_date": "2026-12-22T18:45:00+00:00",
+      "season": 2025,
+      "referee_name": null,
+      "venue": "Estádio Municipal de Braga",
+      "data_source": "espn",
+      "home_corners": null,
+      "away_corners": null,
+      "home_yellow_cards": null,
+      "away_yellow_cards": null,
+      "home_red_cards": null,
+      "away_red_cards": null,
+      "api_fixture_id": "espn_401885363",
+      "home_goals": 3,
+      "away_goals": 2
+    },
+    "espn_401885358": {
+      "league_id": 94,
+      "league_name": "Primeira Liga",
+      "home_team_id": "team_94_sporting_cp",
+      "home_team_name": "Sporting CP",
+      "away_team_id": "team_94_estoril",
+      "away_team_name": "Estoril",
+      "match_date": "2026-12-22T20:45:00+00:00",
+      "season": 2025,
+      "referee_name": null,
+      "venue": "Estádio José Alvalade",
+      "data_source": "espn",
+      "home_corners": null,
+      "away_corners": null,
+      "home_yellow_cards": null,
+      "away_yellow_cards": null,
+      "home_red_cards": null,
+      "away_red_cards": null,
+      "api_fixture_id": "espn_401885358",
+      "home_goals": 3,
       "away_goals": 1
     }
   }
