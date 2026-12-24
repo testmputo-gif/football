@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T11:16:47.984983",
+  "last_updated": "2026-12-24T11:16:21.822255",
   "matches": {
     "554780": {
       "api_fixture_id": 554780,
@@ -111370,6 +111370,28 @@
       "away_red_cards": null,
       "api_fixture_id": "espn_401885358",
       "home_goals": 3,
+      "away_goals": 1
+    },
+    "espn_401896717": {
+      "league_id": 197,
+      "league_name": "Greek Super League",
+      "home_team_id": "team_197_olympiacos",
+      "home_team_name": "Olympiacos",
+      "away_team_id": "team_197_aek_athens",
+      "away_team_name": "AEK Athens",
+      "match_date": "2026-12-23T18:00:00+00:00",
+      "season": 2025,
+      "referee_name": null,
+      "venue": "Georgios Karaiskakis Stadium",
+      "data_source": "espn",
+      "home_corners": null,
+      "away_corners": null,
+      "home_yellow_cards": null,
+      "away_yellow_cards": null,
+      "home_red_cards": null,
+      "away_red_cards": null,
+      "api_fixture_id": "espn_401896717",
+      "home_goals": 1,
       "away_goals": 1
     }
   }
