@@ -1,8 +1,8 @@
 {
   "model_version": "v1.0.0",
   "ml_active": false,
-  "total_fixtures": 565,
-  "predictions_made": 565,
+  "total_fixtures": 573,
+  "predictions_made": 573,
   "fixtures": [
     {
       "league_id": 188,
@@ -25433,6 +25433,495 @@
       "ml_used": false
     },
     {
+      "league_id": 188,
+      "league_name": "A-League",
+      "home_team_id": "team_188_central_coast_mariners_fc",
+      "home_team_name": "Central Coast Mariners FC",
+      "away_team_id": "team_188_western_sydney_wanderers_fc",
+      "away_team_name": "Western Sydney Wanderers FC",
+      "match_date": "2027-01-08T08:40:00+00:00",
+      "season": 2025,
+      "referee_name": null,
+      "venue": "Central Coast Stadium",
+      "data_source": "espn",
+      "home_corners": null,
+      "away_corners": null,
+      "home_yellow_cards": null,
+      "away_yellow_cards": null,
+      "home_red_cards": null,
+      "away_red_cards": null,
+      "id": "188_team_188_central_coast_mariners_fc_team_188_western_sydney_wanderers_fc_20270108",
+      "api_fixture_id": "espn_401892104",
+      "fixture_date": "2027-01-08T08:40:00+00:00",
+      "league_country": "Australia",
+      "league_logo": null,
+      "round": "",
+      "home_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5325.png",
+      "away_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13696.png",
+      "status": "NS",
+      "is_featured": false,
+      "home_xg_adjustment": 1.0,
+      "away_xg_adjustment": 1.0,
+      "xg_home": 0.352,
+      "xg_away": 1.41,
+      "home_win_probability": 0.07989,
+      "draw_probability": 0.29052,
+      "away_win_probability": 0.62959,
+      "most_likely_score": "0-1",
+      "score_matrix": [
+        [
+          0.18285783848661258,
+          0.23105422332045678,
+          0.17069255384200166,
+          0.08021444414414566,
+          0.028271694800949425,
+          0.007971519199028108,
+          0.001873048844668121
+        ],
+        [
+          0.0494480823103921,
+          0.09645198398676073,
+          0.0601675022787486,
+          0.028274828879171918,
+          0.009965503609107298,
+          0.0028098847241840963,
+          0.0006602319087339459
+        ],
+        [
+          0.010670650026322568,
+          0.015043543047175855,
+          0.010604236239309301,
+          0.0049833041709409,
+          0.0017563726349330046,
+          0.0004952288243980991,
+          0.00011636273516073362
+        ],
+        [
+          0.0012537675591261619,
+          0.001767568629871664,
+          0.0012459641496402783,
+          0.0005855224462775314,
+          0.00020636821805455124,
+          5.818781731599017e-05,
+          1.3672252587783145e-05
+        ],
+        [
+          0.00011048528593193683,
+          0.00015576278398190816,
+          0.00010979762901976347,
+          5.159777378641722e-05,
+          1.8185708677063514e-05,
+          5.127663088039402e-06,
+          1.2048347602387436e-06
+        ],
+        [
+          7.78900255863679e-06,
+          1.0980980071164162e-05,
+          7.74052405398159e-06,
+          3.637544933267846e-06,
+          1.282057879666727e-06,
+          3.614904969080726e-07,
+          8.493855947492689e-08
+        ],
+        [
+          4.5759155730342175e-07,
+          6.451151779261033e-07,
+          4.547435219774715e-07,
+          2.137000005128414e-07,
+          7.531886878882935e-08,
+          2.123699384937719e-08,
+          4.990005769370747e-09
+        ]
+      ],
+      "home_elo": 1464.8,
+      "away_elo": 1530.1,
+      "home_form": "LDLLW",
+      "away_form": "LWWLW",
+      "home_attack_strength": 0.472,
+      "away_attack_strength": 1.057,
+      "home_defense_strength": 1.057,
+      "away_defense_strength": 0.472,
+      "predictions": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "over15": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "over25": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "over35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "corners_85": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "corners_95": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "cards_35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "fh_over05": {
+          "pick": "no_pick",
+          "confidence": null
+        }
+      },
+      "expected_corners": 4.0,
+      "expected_cards": 1.0,
+      "red_card_probability": 0.05,
+      "reasoning": {
+        "winner": "Model favours Western Sydney Wanderers FC win (63%). xG: Central Coast Mariners FC 0.35 — Western Sydney Wanderers FC 1.41. Elo gap of 65 pts favours away. Home form: 10%, Away form: 53%.",
+        "over25": "Combined xG 1.76 goals expected. Poisson model gives Over 2.5 a 26% probability. Central Coast Mariners FC scores 0.7/game at home, Western Sydney Wanderers FC concedes 0.7/game away.",
+        "btts": "Central Coast Mariners FC scored in 33% of home games. Western Sydney Wanderers FC scored in 67% of away games. BTTS probability: 24%.",
+        "corners": "Expected 4.0 total corners. Central Coast Mariners FC avg 0.0 at home, Western Sydney Wanderers FC avg 0.0 away.",
+        "cards": "Expected 1.0 total cards. Central Coast Mariners FC avg 0.0 yellows at home, Western Sydney Wanderers FC avg 0.0 away."
+      },
+      "no_prediction_reason": null,
+      "data_freshness_score": 100.0,
+      "home_matches_used": 7,
+      "away_matches_used": 7,
+      "ml_used": false
+    },
+    {
+      "league_id": 188,
+      "league_name": "A-League",
+      "home_team_id": "team_188_perth_glory_fc",
+      "home_team_name": "Perth Glory FC",
+      "away_team_id": "team_188_macarthur_fc",
+      "away_team_name": "Macarthur FC",
+      "match_date": "2027-01-08T10:45:00+00:00",
+      "season": 2025,
+      "referee_name": null,
+      "venue": "HBF Park",
+      "data_source": "espn",
+      "home_corners": null,
+      "away_corners": null,
+      "home_yellow_cards": null,
+      "away_yellow_cards": null,
+      "home_red_cards": null,
+      "away_red_cards": null,
+      "id": "188_team_188_perth_glory_fc_team_188_macarthur_fc_20270108",
+      "api_fixture_id": "espn_401892103",
+      "fixture_date": "2027-01-08T10:45:00+00:00",
+      "league_country": "Australia",
+      "league_logo": null,
+      "round": "",
+      "home_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5322.png",
+      "away_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19340.png",
+      "status": "NS",
+      "is_featured": false,
+      "home_xg_adjustment": 1.0,
+      "away_xg_adjustment": 1.0,
+      "xg_home": 1.057,
+      "xg_away": 0.705,
+      "home_win_probability": 0.4171,
+      "draw_probability": 0.3588,
+      "away_win_probability": 0.2241,
+      "most_likely_score": "0-0",
+      "score_matrix": [
+        [
+          0.18829294709855607,
+          0.10436822338952359,
+          0.042647541194751504,
+          0.010020790989565025,
+          0.0017659210105101949,
+          0.0002489605476141529,
+          2.9248832903362056e-05
+        ],
+        [
+          0.16488964826453548,
+          0.14459119162977965,
+          0.04509855833067096,
+          0.010596700637409244,
+          0.001867411097305008,
+          0.00026326867772612467,
+          3.092980649863718e-05
+        ],
+        [
+          0.09597824361904887,
+          0.06765533664368004,
+          0.02384521951942255,
+          0.005602854331349731,
+          0.000987366984588511,
+          0.00013919955859649215,
+          1.6353694063689884e-05
+        ],
+        [
+          0.0338314183113384,
+          0.023847862897675345,
+          0.008405213159445295,
+          0.0019749528796728926,
+          0.00034803747414887065,
+          4.9066520891167114e-05,
+          5.764521665976146e-06
+        ],
+        [
+          0.008943939963360617,
+          0.006304608693859555,
+          0.002222068291240767,
+          0.0005221140841245954,
+          9.200992536407872e-05,
+          1.2971611566001084e-05,
+          1.5239543084926763e-06
+        ],
+        [
+          0.0018915922786811351,
+          0.0013333887720920793,
+          0.0004699547670972828,
+          0.00011042415022536264,
+          1.9459574314419102e-05,
+          2.7434218454971573e-06,
+          3.2230764236083297e-07
+        ],
+        [
+          0.00033338414645596865,
+          0.0002350034321285281,
+          8.28272935280108e-05,
+          1.946173151894846e-05,
+          3.4296574617720258e-06,
+          4.835150579951717e-07,
+          5.680518971013155e-08
+        ]
+      ],
+      "home_elo": 1470.1,
+      "away_elo": 1520.6,
+      "home_form": "WDLLL",
+      "away_form": "LWWWL",
+      "home_attack_strength": 1.415,
+      "away_attack_strength": 1.057,
+      "home_defense_strength": 0.529,
+      "away_defense_strength": 0.472,
+      "predictions": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "over15": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "over25": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "over35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "corners_85": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "corners_95": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "cards_35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "fh_over05": {
+          "pick": "no_pick",
+          "confidence": null
+        }
+      },
+      "expected_corners": 4.0,
+      "expected_cards": 1.0,
+      "red_card_probability": 0.05,
+      "reasoning": {
+        "winner": "Model favours Perth Glory FC win (42%). xG: Perth Glory FC 1.06 — Macarthur FC 0.70. Elo gap of 50 pts favours away. Home form: 57%, Away form: 85%.",
+        "over25": "Combined xG 1.76 goals expected. Poisson model gives Over 2.5 a 26% probability. Perth Glory FC scores 2.0/game at home, Macarthur FC concedes 0.7/game away.",
+        "btts": "Perth Glory FC scored in 67% of home games. Macarthur FC scored in 100% of away games. BTTS probability: 35%.",
+        "corners": "Expected 4.0 total corners. Perth Glory FC avg 0.0 at home, Macarthur FC avg 0.0 away.",
+        "cards": "Expected 1.0 total cards. Perth Glory FC avg 0.0 yellows at home, Macarthur FC avg 0.0 away."
+      },
+      "no_prediction_reason": null,
+      "data_freshness_score": 100.0,
+      "home_matches_used": 7,
+      "away_matches_used": 8,
+      "ml_used": false
+    },
+    {
+      "league_id": 88,
+      "league_name": "Eredivisie",
+      "home_team_id": "team_88_fc_twente",
+      "home_team_name": "FC Twente",
+      "away_team_id": "team_88_fortuna_sittard",
+      "away_team_name": "Fortuna Sittard",
+      "match_date": "2027-01-08T19:00:00+00:00",
+      "season": 2025,
+      "referee_name": null,
+      "venue": "De Grolsch Veste",
+      "data_source": "espn",
+      "home_corners": null,
+      "away_corners": null,
+      "home_yellow_cards": null,
+      "away_yellow_cards": null,
+      "home_red_cards": null,
+      "away_red_cards": null,
+      "id": "88_team_88_fc_twente_team_88_fortuna_sittard_20270108",
+      "api_fixture_id": "espn_401875502",
+      "fixture_date": "2027-01-08T19:00:00+00:00",
+      "league_country": "Netherlands",
+      "league_logo": null,
+      "round": "",
+      "home_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
+      "away_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
+      "status": "NS",
+      "is_featured": false,
+      "home_xg_adjustment": 1.0,
+      "away_xg_adjustment": 1.0,
+      "xg_home": 1.629,
+      "xg_away": 1.425,
+      "home_win_probability": 0.40995,
+      "draw_probability": 0.26824,
+      "away_win_probability": 0.32181,
+      "most_likely_score": "1-1",
+      "score_matrix": [
+        [
+          0.06151344281942667,
+          0.053086090287415774,
+          0.04799938377514284,
+          0.02280583479780682,
+          0.008126762156906078,
+          0.0023167496823671458,
+          0.0005503759253602975
+        ],
+        [
+          0.06271117257723421,
+          0.12398156144509276,
+          0.0781952242337128,
+          0.037152713755775876,
+          0.013239211405926663,
+          0.0037741893053197394,
+          0.0008966108627143011
+        ],
+        [
+          0.06269915142613675,
+          0.08937030292424167,
+          0.06369345408270742,
+          0.030262521667291906,
+          0.01078392078337554,
+          0.003074243415420591,
+          0.0007303290370222966
+        ],
+        [
+          0.03404748019264674,
+          0.04853069857266876,
+          0.03458741572981214,
+          0.016433437831459185,
+          0.005855985622127476,
+          0.0016694044403011558,
+          0.00039659011097502403
+        ],
+        [
+          0.013866586083317813,
+          0.019765195710042555,
+          0.014086486720991536,
+          0.00669287944498151,
+          0.0023849791019025083,
+          0.0006799017210180643,
+          0.00016152005618364187
+        ],
+        [
+          0.004517978035804029,
+          0.006439848968937715,
+          0.004589625537582741,
+          0.002180658032699834,
+          0.0007770682079571372,
+          0.00022152395864476524,
+          5.2626079829226665e-05
+        ],
+        [
+          0.001226697365003945,
+          0.001748513538272085,
+          0.0012461507135914222,
+          0.0005920806700450289,
+          0.00021098542657251308,
+          6.014700695781858e-05,
+          1.4288753275337923e-05
+        ]
+      ],
+      "home_elo": 1555.4,
+      "away_elo": 1498.7,
+      "home_form": "DWWLW",
+      "away_form": "WLDLL",
+      "home_attack_strength": 1.121,
+      "away_attack_strength": 0.815,
+      "home_defense_strength": 1.069,
+      "away_defense_strength": 0.748,
+      "predictions": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "over15": {
+          "pick": "over",
+          "confidence": 70.2
+        },
+        "over25": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "over35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "corners_85": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "corners_95": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "cards_35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "fh_over05": {
+          "pick": "over",
+          "confidence": 56.2
+        }
+      },
+      "expected_corners": 4.0,
+      "expected_cards": 1.0,
+      "red_card_probability": 0.05,
+      "reasoning": {
+        "winner": "Model favours FC Twente win (41%). xG: FC Twente 1.63 — Fortuna Sittard 1.43. Elo gap of 57 pts favours home. Home form: 63%, Away form: 52%.",
+        "over25": "Combined xG 3.05 goals expected. Poisson model gives Over 2.5 a 59% probability. FC Twente scores 2.0/game at home, Fortuna Sittard concedes 1.3/game away.",
+        "btts": "FC Twente scored in 100% of home games. Fortuna Sittard scored in 78% of away games. BTTS probability: 62%.",
+        "corners": "Expected 4.0 total corners. FC Twente avg 0.0 at home, Fortuna Sittard avg 0.0 away.",
+        "cards": "Expected 1.0 total cards. FC Twente avg 0.0 yellows at home, Fortuna Sittard avg 0.0 away."
+      },
+      "no_prediction_reason": null,
+      "data_freshness_score": 100.0,
+      "home_matches_used": 10,
+      "away_matches_used": 18,
+      "ml_used": false
+    },
+    {
       "league_id": 78,
       "league_name": "Bundesliga",
       "home_team_id": "team_78_borussia_dortmund",
@@ -25593,6 +26082,821 @@
       "data_freshness_score": 100.0,
       "home_matches_used": 56,
       "away_matches_used": 49,
+      "ml_used": false
+    },
+    {
+      "league_id": 78,
+      "league_name": "Bundesliga",
+      "home_team_id": "team_78_borussia_dortmund",
+      "home_team_name": "Borussia Dortmund",
+      "away_team_id": "team_78_mainz",
+      "away_team_name": "Mainz",
+      "match_date": "2027-01-08T19:30:00+00:00",
+      "season": 2025,
+      "referee_name": null,
+      "venue": "Signal Iduna Park",
+      "data_source": "espn",
+      "home_corners": null,
+      "away_corners": null,
+      "home_yellow_cards": null,
+      "away_yellow_cards": null,
+      "home_red_cards": null,
+      "away_red_cards": null,
+      "id": "78_team_78_borussia_dortmund_team_78_mainz_20270108",
+      "api_fixture_id": "espn_401884691",
+      "fixture_date": "2027-01-08T19:30:00+00:00",
+      "league_country": "Germany",
+      "league_logo": null,
+      "round": "",
+      "home_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+      "away_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
+      "status": "NS",
+      "is_featured": false,
+      "home_xg_adjustment": 1.0,
+      "away_xg_adjustment": 1.0,
+      "xg_home": 3.44,
+      "xg_away": 1.412,
+      "home_win_probability": 0.73641,
+      "draw_probability": 0.14471,
+      "away_win_probability": 0.11888,
+      "most_likely_score": "3-1",
+      "score_matrix": [
+        [
+          0.013582495745173355,
+          0.00649988225739183,
+          0.008301395498152462,
+          0.0039076600070673,
+          0.001379569862762679,
+          0.000389637379465139,
+          9.170569004532371e-05
+        ],
+        [
+          0.023378935742935095,
+          0.04569593505869101,
+          0.028553282954580247,
+          0.01344069462741799,
+          0.004745135761311582,
+          0.0013401874839025943,
+          0.00031542871520721157
+        ],
+        [
+          0.04924783619702854,
+          0.06954630699786309,
+          0.0491055972255371,
+          0.023115147139308373,
+          0.008160628178767134,
+          0.002304838532784898,
+          0.0005424705616854236
+        ],
+        [
+          0.05646389622674622,
+          0.07973660904756075,
+          0.05630081562979245,
+          0.026502103851186617,
+          0.009356367674459787,
+          0.002642555973706409,
+          0.0006219562901916614
+        ],
+        [
+          0.04855296937843626,
+          0.06856503706155342,
+          0.04841273734063434,
+          0.022789001870920873,
+          0.008045485054151305,
+          0.002272318204130504,
+          0.0005348165240162303
+        ],
+        [
+          0.03340032825218612,
+          0.047166934871264256,
+          0.03330386049431223,
+          0.01567690200563703,
+          0.005534611892883691,
+          0.0015631623540842492,
+          0.00036790844484928156
+        ],
+        [
+          0.0191471627385376,
+          0.027039044977020255,
+          0.01909186137008736,
+          0.00898698335153015,
+          0.0031727866207648292,
+          0.0008961026896029882,
+          0.00021090819267473543
+        ]
+      ],
+      "home_elo": 1640.0,
+      "away_elo": 1474.2,
+      "home_form": "LWWWL",
+      "away_form": "LWWLD",
+      "home_attack_strength": 1.16,
+      "away_attack_strength": 1.412,
+      "home_defense_strength": 0.706,
+      "away_defense_strength": 1.153,
+      "predictions": {
+        "winner": {
+          "pick": "home",
+          "confidence": 61.0
+        },
+        "over15": {
+          "pick": "over",
+          "confidence": 85.0
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 75.0
+        },
+        "over35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "btts": {
+          "pick": "yes",
+          "confidence": 58.5
+        },
+        "corners_85": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "corners_95": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "cards_35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "fh_over05": {
+          "pick": "over",
+          "confidence": 75.0
+        }
+      },
+      "expected_corners": 4.0,
+      "expected_cards": 1.0,
+      "red_card_probability": 0.05,
+      "reasoning": {
+        "winner": "Model favours Borussia Dortmund win (74%). xG: Borussia Dortmund 3.44 — Mainz 1.41. Elo gap of 166 pts favours home. Home form: 60%, Away form: 57%.",
+        "over25": "Combined xG 4.85 goals expected. Poisson model gives Over 2.5 a 85% probability. Borussia Dortmund scores 2.2/game at home, Mainz concedes 2.2/game away.",
+        "btts": "Borussia Dortmund scored in 96% of home games. Mainz scored in 100% of away games. BTTS probability: 74%.",
+        "corners": "Expected 4.0 total corners. Borussia Dortmund avg 0.0 at home, Mainz avg 0.0 away.",
+        "cards": "Expected 1.0 total cards. Borussia Dortmund avg 0.0 yellows at home, Mainz avg 0.0 away."
+      },
+      "no_prediction_reason": null,
+      "data_freshness_score": 100.0,
+      "home_matches_used": 56,
+      "away_matches_used": 11,
+      "ml_used": false
+    },
+    {
+      "league_id": 140,
+      "league_name": "La Liga",
+      "home_team_id": "team_140_elche",
+      "home_team_name": "Elche",
+      "away_team_id": "team_140_getafe",
+      "away_team_name": "Getafe",
+      "match_date": "2027-01-08T20:00:00+00:00",
+      "season": 2025,
+      "referee_name": null,
+      "venue": "Estadio Martínez Valero",
+      "data_source": "espn",
+      "home_corners": null,
+      "away_corners": null,
+      "home_yellow_cards": null,
+      "away_yellow_cards": null,
+      "home_red_cards": null,
+      "away_red_cards": null,
+      "id": "140_team_140_elche_team_140_getafe_20270108",
+      "api_fixture_id": "espn_401882742",
+      "fixture_date": "2027-01-08T20:00:00+00:00",
+      "league_country": "Spain",
+      "league_logo": null,
+      "round": "",
+      "home_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+      "away_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+      "status": "NS",
+      "is_featured": false,
+      "home_xg_adjustment": 1.0,
+      "away_xg_adjustment": 1.0,
+      "xg_home": 0.656,
+      "xg_away": 0.1,
+      "home_win_probability": 0.44419,
+      "draw_probability": 0.50883,
+      "away_win_probability": 0.04698,
+      "most_likely_score": "0-0",
+      "score_matrix": [
+        [
+          0.4735109474048703,
+          0.04294621783886444,
+          0.002347532569289705,
+          7.825108564299021e-05,
+          1.9562771410747564e-06,
+          3.9125542821495104e-08,
+          6.520923803582513e-10
+        ],
+        [
+          0.30402891621688904,
+          0.03480776852331152,
+          0.001540166748819095,
+          5.133889162730319e-05,
+          1.2834722906825802e-06,
+          2.5669445813651597e-08,
+          4.27824096894193e-10
+        ],
+        [
+          0.10104710133524203,
+          0.010104710133524205,
+          0.0005052355066762106,
+          1.684118355587369e-05,
+          4.2102958889684245e-07,
+          8.420591777936847e-09,
+          1.4034319629894735e-10
+        ],
+        [
+          0.022098292703443687,
+          0.0022098292703443692,
+          0.00011049146351721851,
+          3.683048783907285e-06,
+          9.207621959768218e-08,
+          1.841524391953643e-09,
+          3.069207319922736e-11
+        ],
+        [
+          0.0036245562758915858,
+          0.00036245562758915867,
+          1.8122781379457943e-05,
+          6.040927126485984e-07,
+          1.5102317816214967e-08,
+          3.0204635632429926e-10,
+          5.0341059387383176e-12
+        ],
+        [
+          0.000475599029242935,
+          4.755990292429351e-05,
+          2.377995146214677e-06,
+          7.926650487382259e-08,
+          1.981662621845566e-09,
+          3.9633252436911306e-11,
+          6.605542072818547e-13
+        ],
+        [
+          5.200508682983136e-05,
+          5.200508682983137e-06,
+          2.60025434149157e-07,
+          8.66751447163857e-09,
+          2.1668786179096435e-10,
+          4.333757235819286e-12,
+          7.222928726365471e-14
+        ]
+      ],
+      "home_elo": 1454.9,
+      "away_elo": 1455.0,
+      "home_form": "DLLDL",
+      "away_form": "LDLLW",
+      "home_attack_strength": 0.255,
+      "away_attack_strength": 0.0,
+      "home_defense_strength": 0.894,
+      "away_defense_strength": 1.401,
+      "predictions": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "over15": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "over25": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "over35": {
+          "pick": "under",
+          "confidence": 55.1
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "corners_85": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "corners_95": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "cards_35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "fh_over05": {
+          "pick": "no_pick",
+          "confidence": null
+        }
+      },
+      "expected_corners": 4.0,
+      "expected_cards": 1.0,
+      "red_card_probability": 0.05,
+      "reasoning": {
+        "winner": "Model favours Draw (51%). xG: Elche 0.66 — Getafe 0.10. Teams are closely matched on Elo. Home form: 17%, Away form: 10%.",
+        "over25": "Combined xG 0.76 goals expected. Poisson model gives Over 2.5 a 4% probability. Elche scores 0.4/game at home, Getafe concedes 2.2/game away.",
+        "btts": "Elche scored in 20% of home games. Getafe scored in 0% of away games. BTTS probability: 5%.",
+        "corners": "Expected 4.0 total corners. Elche avg 0.0 at home, Getafe avg 0.0 away.",
+        "cards": "Expected 1.0 total cards. Elche avg 0.0 yellows at home, Getafe avg 0.0 away."
+      },
+      "no_prediction_reason": null,
+      "data_freshness_score": 100.0,
+      "home_matches_used": 11,
+      "away_matches_used": 11,
+      "ml_used": false
+    },
+    {
+      "league_id": 262,
+      "league_name": "Liga MX",
+      "home_team_id": "team_262_atlante",
+      "home_team_name": "Atlante",
+      "away_team_id": "team_262_quer_taro",
+      "away_team_name": "Querétaro",
+      "match_date": "2027-01-09T01:00:00+00:00",
+      "season": 2025,
+      "referee_name": null,
+      "venue": "Estadio Banorte",
+      "data_source": "espn",
+      "home_corners": null,
+      "away_corners": null,
+      "home_yellow_cards": null,
+      "away_yellow_cards": null,
+      "home_red_cards": null,
+      "away_red_cards": null,
+      "id": "262_team_262_atlante_team_262_quer_taro_20270109",
+      "api_fixture_id": "espn_401944096",
+      "fixture_date": "2027-01-09T01:00:00+00:00",
+      "league_country": "Mexico",
+      "league_logo": null,
+      "round": "",
+      "home_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/226.png",
+      "away_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/222.png",
+      "status": "NS",
+      "is_featured": false,
+      "home_xg_adjustment": 1.0,
+      "away_xg_adjustment": 1.0,
+      "xg_home": 1.8,
+      "xg_away": 1.308,
+      "home_win_probability": 0.47527,
+      "draw_probability": 0.25882,
+      "away_win_probability": 0.26591,
+      "most_likely_score": "1-1",
+      "score_matrix": [
+        [
+          0.058551872965466184,
+          0.04492349777816765,
+          0.03835653644591772,
+          0.01672486596198996,
+          0.0054694942641836395,
+          0.0014309408553192786,
+          0.0003119715206623838
+        ],
+        [
+          0.06696335877542904,
+          0.11926432689790525,
+          0.06903139328164837,
+          0.030100236016692285,
+          0.00984361062253224,
+          0.002575306586547559,
+          0.0005614643742894819
+        ],
+        [
+          0.07260472096434417,
+          0.09497501642635228,
+          0.06211892026701465,
+          0.027086142583135513,
+          0.008857918612562262,
+          0.0023174277224880246,
+          0.0005052420216546551
+        ],
+        [
+          0.04355628802286718,
+          0.05697644885205583,
+          0.037265752789661606,
+          0.01624924401760153,
+          0.005313952718878312,
+          0.0013902477416370203,
+          0.0003030996707122271
+        ],
+        [
+          0.01959738500264993,
+          0.025635550110498787,
+          0.016767069417144974,
+          0.007311061283453724,
+          0.0023909194755775123,
+          0.0006255174965236123,
+          0.00013637436087311747
+        ],
+        [
+          0.007053998701458808,
+          0.009227411573849709,
+          0.006035238164674387,
+          0.002631586652647525,
+          0.0008606017013869866,
+          0.00022515246843498186,
+          4.908739428149048e-05
+        ],
+        [
+          0.002115881688358515,
+          0.002767807594863651,
+          0.001810299442623389,
+          0.0007893573907965217,
+          0.0002581417232977841,
+          6.753559296116332e-05,
+          1.4724005927015648e-05
+        ]
+      ],
+      "home_elo": 1450.8,
+      "away_elo": 1442.1,
+      "home_form": "WLLLL",
+      "away_form": "LLLLD",
+      "home_attack_strength": 0.779,
+      "away_attack_strength": 0.818,
+      "home_defense_strength": 1.09,
+      "away_defense_strength": 1.428,
+      "predictions": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "over15": {
+          "pick": "over",
+          "confidence": 72.1
+        },
+        "over25": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "over35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "corners_85": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "corners_95": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "cards_35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "fh_over05": {
+          "pick": "over",
+          "confidence": 58.0
+        }
+      },
+      "expected_corners": 4.0,
+      "expected_cards": 1.0,
+      "red_card_probability": 0.05,
+      "reasoning": {
+        "winner": "Model favours Atlante win (48%). xG: Atlante 1.80 — Querétaro 1.31. Teams are closely matched on Elo. Home form: 18%, Away form: 24%.",
+        "over25": "Combined xG 3.11 goals expected. Poisson model gives Over 2.5 a 60% probability. Atlante scores 1.2/game at home, Querétaro concedes 2.2/game away.",
+        "btts": "Atlante scored in 60% of home games. Querétaro scored in 80% of away games. BTTS probability: 62%.",
+        "corners": "Expected 4.0 total corners. Atlante avg 0.0 at home, Querétaro avg 0.0 away.",
+        "cards": "Expected 1.0 total cards. Atlante avg 0.0 yellows at home, Querétaro avg 0.0 away."
+      },
+      "no_prediction_reason": null,
+      "data_freshness_score": 100.0,
+      "home_matches_used": 12,
+      "away_matches_used": 13,
+      "ml_used": false
+    },
+    {
+      "league_id": 262,
+      "league_name": "Liga MX",
+      "home_team_id": "team_262_atlas",
+      "home_team_name": "Atlas",
+      "away_team_id": "team_262_le_n",
+      "away_team_name": "León",
+      "match_date": "2027-01-09T03:00:00+00:00",
+      "season": 2025,
+      "referee_name": null,
+      "venue": "Estadio Jalisco",
+      "data_source": "espn",
+      "home_corners": null,
+      "away_corners": null,
+      "home_yellow_cards": null,
+      "away_yellow_cards": null,
+      "home_red_cards": null,
+      "away_red_cards": null,
+      "id": "262_team_262_atlas_team_262_le_n_20270109",
+      "api_fixture_id": "espn_401943976",
+      "fixture_date": "2027-01-09T03:00:00+00:00",
+      "league_country": "Mexico",
+      "league_logo": null,
+      "round": "",
+      "home_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/216.png",
+      "away_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/228.png",
+      "status": "NS",
+      "is_featured": false,
+      "home_xg_adjustment": 1.0,
+      "away_xg_adjustment": 1.0,
+      "xg_home": 1.224,
+      "xg_away": 2.253,
+      "home_win_probability": 0.18826,
+      "draw_probability": 0.22045,
+      "away_win_probability": 0.59129,
+      "most_likely_score": "1-1",
+      "score_matrix": [
+        [
+          0.04235302369163548,
+          0.05904883700246134,
+          0.07909375891206431,
+          0.05938769415853987,
+          0.033443519431692194,
+          0.015066676796605546,
+          0.005656420973601607
+        ],
+        [
+          0.026991530639893645,
+          0.09715362097325675,
+          0.09683359481354976,
+          0.0727076825297008,
+          0.040944522732672815,
+          0.01844596206043604,
+          0.006925092247310758
+        ],
+        [
+          0.023364628992039775,
+          0.05263012378447078,
+          0.05927613767187186,
+          0.044507596849334675,
+          0.02506395813440761,
+          0.011291591401618953,
+          0.004239156072150339
+        ],
+        [
+          0.009535017039290052,
+          0.021478155173610698,
+          0.024190368394771518,
+          0.018163382542082863,
+          0.010228506858167973,
+          0.004608055897306092,
+          0.0017299836172846755
+        ],
+        [
+          0.0029184033899230695,
+          0.006573865637541249,
+          0.007403998633236373,
+          0.0055593059734302215,
+          0.003130661326112468,
+          0.001410397684266162,
+          0.0005294998459248573
+        ],
+        [
+          0.0007145936550480349,
+          0.0016096618753753276,
+          0.001812926363628746,
+          0.0013612390901137888,
+          0.0007665666533519237,
+          0.00034534678781935246,
+          0.00012965213498357034
+        ],
+        [
+          0.00014581148879729594,
+          0.00032844847256997676,
+          0.00036992420838498217,
+          0.00027775827134264987,
+          0.00015641648116801598,
+          7.046736131447845e-05,
+          2.6455273838712705e-05
+        ]
+      ],
+      "home_elo": 1515.9,
+      "away_elo": 1500.6,
+      "home_form": "WLDLD",
+      "away_form": "LDWLD",
+      "home_attack_strength": 1.02,
+      "away_attack_strength": 0.876,
+      "home_defense_strength": 1.752,
+      "away_defense_strength": 0.742,
+      "predictions": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "over15": {
+          "pick": "over",
+          "confidence": 79.0
+        },
+        "over25": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "over35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "corners_85": {
+          "pick": "under",
+          "confidence": 55.7
+        },
+        "corners_95": {
+          "pick": "under",
+          "confidence": 56.5
+        },
+        "cards_35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "fh_over05": {
+          "pick": "over",
+          "confidence": 64.5
+        }
+      },
+      "expected_corners": 4.0,
+      "expected_cards": 1.0,
+      "red_card_probability": 0.05,
+      "reasoning": {
+        "winner": "Model favours León win (59%). xG: Atlas 1.22 — León 2.25. Teams are closely matched on Elo. Home form: 36%, Away form: 55%.",
+        "over25": "Combined xG 3.48 goals expected. Poisson model gives Over 2.5 a 67% probability. Atlas scores 1.6/game at home, León concedes 1.1/game away.",
+        "btts": "Atlas scored in 86% of home games. León scored in 86% of away games. BTTS probability: 64%.",
+        "corners": "Expected 4.0 total corners. Atlas avg 0.0 at home, León avg 0.0 away.",
+        "cards": "Expected 1.0 total cards. Atlas avg 0.0 yellows at home, León avg 0.0 away."
+      },
+      "no_prediction_reason": null,
+      "data_freshness_score": 100.0,
+      "home_matches_used": 14,
+      "away_matches_used": 14,
+      "ml_used": false
+    },
+    {
+      "league_id": 262,
+      "league_name": "Liga MX",
+      "home_team_id": "team_262_fc_ju_rez",
+      "home_team_name": "FC Juárez",
+      "away_team_id": "team_262_cruz_azul",
+      "away_team_name": "Cruz Azul",
+      "match_date": "2027-01-09T03:00:00+00:00",
+      "season": 2025,
+      "referee_name": null,
+      "venue": "Estadio Olímpico Benito Juárez",
+      "data_source": "espn",
+      "home_corners": null,
+      "away_corners": null,
+      "home_yellow_cards": null,
+      "away_yellow_cards": null,
+      "home_red_cards": null,
+      "away_red_cards": null,
+      "id": "262_team_262_fc_ju_rez_team_262_cruz_azul_20270109",
+      "api_fixture_id": "espn_401944065",
+      "fixture_date": "2027-01-09T03:00:00+00:00",
+      "league_country": "Mexico",
+      "league_logo": null,
+      "round": "",
+      "home_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17851.png",
+      "away_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/218.png",
+      "status": "NS",
+      "is_featured": false,
+      "home_xg_adjustment": 1.0,
+      "away_xg_adjustment": 1.0,
+      "xg_home": 1.84,
+      "xg_away": 1.635,
+      "home_win_probability": 0.41774,
+      "draw_probability": 0.24783,
+      "away_win_probability": 0.33443,
+      "most_likely_score": "1-1",
+      "score_matrix": [
+        [
+          0.043235733644777924,
+          0.038659112500155426,
+          0.04154943973402794,
+          0.02264760856599244,
+          0.00925850343064344,
+          0.0030279536322948657,
+          0.0008252326512603627
+        ],
+        [
+          0.04503759348082806,
+          0.10568794288898731,
+          0.07647076567789769,
+          0.04168239039806812,
+          0.017040057601376227,
+          0.005572877376469804,
+          0.0015188212671036114
+        ],
+        [
+          0.052634298541248584,
+          0.08606910212063822,
+          0.07037132198168669,
+          0.03835772912257647,
+          0.015680912430036237,
+          0.005128374807647085,
+          0.0013976773930860938
+        ],
+        [
+          0.03229072911799875,
+          0.05280271874106697,
+          0.04317225381098831,
+          0.02353216581214662,
+          0.009620116723025074,
+          0.0031462177006030385,
+          0.0008574641126664687
+        ],
+        [
+          0.014857581689174124,
+          0.0242955401917078,
+          0.019864379195605828,
+          0.01082759929636509,
+          0.004426399588235543,
+          0.0014476349025076554,
+          0.00039453562825796074
+        ],
+        [
+          0.005469005864657005,
+          0.008943073951952527,
+          0.007311984452873479,
+          0.003985588320549112,
+          0.001629336847261929,
+          0.000532867591599062,
+          0.00014522670713842543
+        ],
+        [
+          0.001677596090522502,
+          0.002743252845275583,
+          0.002242922541256257,
+          0.0012225635792776149,
+          0.000499792684951216,
+          0.00016345504293745932,
+          4.4547722596044156e-05
+        ]
+      ],
+      "home_elo": 1500.1,
+      "away_elo": 1559.7,
+      "home_form": "LDWWD",
+      "away_form": "DLWWL",
+      "home_attack_strength": 1.169,
+      "away_attack_strength": 1.363,
+      "home_defense_strength": 0.818,
+      "away_defense_strength": 0.974,
+      "predictions": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "over15": {
+          "pick": "over",
+          "confidence": 76.7
+        },
+        "over25": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "over35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "corners_85": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "corners_95": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "cards_35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "fh_over05": {
+          "pick": "over",
+          "confidence": 62.0
+        }
+      },
+      "expected_corners": 4.0,
+      "expected_cards": 1.0,
+      "red_card_probability": 0.05,
+      "reasoning": {
+        "winner": "Model favours FC Juárez win (42%). xG: FC Juárez 1.84 — Cruz Azul 1.64. Elo gap of 60 pts favours away. Home form: 54%, Away form: 34%.",
+        "over25": "Combined xG 3.48 goals expected. Poisson model gives Over 2.5 a 67% probability. FC Juárez scores 1.8/game at home, Cruz Azul concedes 1.5/game away.",
+        "btts": "FC Juárez scored in 80% of home games. Cruz Azul scored in 80% of away games. BTTS probability: 69%.",
+        "corners": "Expected 4.0 total corners. FC Juárez avg 0.0 at home, Cruz Azul avg 0.0 away.",
+        "cards": "Expected 1.0 total cards. FC Juárez avg 0.0 yellows at home, Cruz Azul avg 0.0 away."
+      },
+      "no_prediction_reason": null,
+      "data_freshness_score": 100.0,
+      "home_matches_used": 9,
+      "away_matches_used": 18,
       "ml_used": false
     },
     {
@@ -92100,6 +93404,6 @@
       "ml_used": false
     }
   ],
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T11:16:24.229846"
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T11:24:42.252706"
 }
