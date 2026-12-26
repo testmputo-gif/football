@@ -327,17 +327,17 @@
     },
     "188": {
       "league_id": 188,
-      "sample_matches": 46,
-      "avg_goals_home": 1.413,
-      "avg_goals_away": 1.2609,
-      "avg_goals_total": 2.6739,
+      "sample_matches": 47,
+      "avg_goals_home": 1.4681,
+      "avg_goals_away": 1.2766,
+      "avg_goals_total": 2.7447,
       "avg_corners": 10.0,
       "avg_cards": 0.0,
-      "home_win_rate": 0.3913,
-      "draw_rate": 0.3261,
-      "away_win_rate": 0.2826,
-      "home_advantage_factor": 1.1207
+      "home_win_rate": 0.4043,
+      "draw_rate": 0.3191,
+      "away_win_rate": 0.2766,
+      "home_advantage_factor": 1.15
     }
   },
-  "last_updated": "2026-12-25T11:24:39.685742"
+  "last_updated": "2026-12-26T10:52:57.845372"
 }
