@@ -6750,6 +6750,16 @@
       "avg_corners": null,
       "avg_cards": 0.0
     },
+    "team_179_kilmarnock_team_179_rangers": {
+      "matches_played": 2,
+      "home_wins": 0,
+      "away_wins": 2,
+      "draws": 0,
+      "avg_goals": 4.5,
+      "btts_rate": 1.0,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
     "team_253_houston_dynamo_fc_team_253_minnesota_united_fc": {
       "matches_played": 2,
       "home_wins": 0,
@@ -6780,6 +6790,26 @@
       "avg_corners": null,
       "avg_cards": 0.0
     },
+    "team_179_celtic_team_179_motherwell": {
+      "matches_played": 2,
+      "home_wins": 1,
+      "away_wins": 0,
+      "draws": 1,
+      "avg_goals": 2.0,
+      "btts_rate": 0.5,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
+    "team_179_aberdeen_team_179_st_johnstone": {
+      "matches_played": 2,
+      "home_wins": 1,
+      "away_wins": 1,
+      "draws": 0,
+      "avg_goals": 3.0,
+      "btts_rate": 0.5,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
     "team_103_aalesund_team_103_sarpsborg_fk": {
       "matches_played": 2,
       "home_wins": 0,
@@ -6807,6 +6837,16 @@
       "draws": 1,
       "avg_goals": 2.5,
       "btts_rate": 1.0,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
+    "team_188_auckland_fc_team_188_melbourne_city_fc": {
+      "matches_played": 2,
+      "home_wins": 1,
+      "away_wins": 1,
+      "draws": 0,
+      "avg_goals": 3.5,
+      "btts_rate": 0.5,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -6894,6 +6934,16 @@
       "matches_played": 2,
       "home_wins": 0,
       "away_wins": 2,
+      "draws": 0,
+      "avg_goals": 4.0,
+      "btts_rate": 1.0,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
+    "team_179_dundee_team_179_st_mirren": {
+      "matches_played": 2,
+      "home_wins": 1,
+      "away_wins": 1,
       "draws": 0,
       "avg_goals": 4.0,
       "btts_rate": 1.0,
@@ -7141,5 +7191,5 @@
       "avg_cards": 0.0
     }
   },
-  "last_updated": "2026-12-26T10:52:57.873024"
+  "last_updated": "2026-12-27T11:01:26.993941"
 }
