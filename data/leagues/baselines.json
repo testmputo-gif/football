@@ -145,16 +145,16 @@
     },
     "40": {
       "league_id": 40,
-      "sample_matches": 267,
-      "avg_goals_home": 1.5581,
-      "avg_goals_away": 1.2322,
-      "avg_goals_total": 2.7903,
+      "sample_matches": 279,
+      "avg_goals_home": 1.5484,
+      "avg_goals_away": 1.2688,
+      "avg_goals_total": 2.8172,
       "avg_corners": 10.0,
       "avg_cards": 0.0,
-      "home_win_rate": 0.4232,
-      "draw_rate": 0.2959,
-      "away_win_rate": 0.2809,
-      "home_advantage_factor": 1.2644
+      "home_win_rate": 0.4194,
+      "draw_rate": 0.2939,
+      "away_win_rate": 0.2867,
+      "home_advantage_factor": 1.2203
     },
     "2": {
       "league_id": 2,
@@ -197,29 +197,29 @@
     },
     "94": {
       "league_id": 94,
-      "sample_matches": 153,
-      "avg_goals_home": 1.5033,
-      "avg_goals_away": 1.281,
-      "avg_goals_total": 2.7843,
+      "sample_matches": 155,
+      "avg_goals_home": 1.5161,
+      "avg_goals_away": 1.2839,
+      "avg_goals_total": 2.8,
       "avg_corners": 10.0,
       "avg_cards": 0.0,
-      "home_win_rate": 0.4183,
-      "draw_rate": 0.2614,
-      "away_win_rate": 0.3203,
-      "home_advantage_factor": 1.1735
+      "home_win_rate": 0.4194,
+      "draw_rate": 0.2645,
+      "away_win_rate": 0.3161,
+      "home_advantage_factor": 1.1809
     },
     "39": {
       "league_id": 39,
-      "sample_matches": 206,
-      "avg_goals_home": 1.6068,
-      "avg_goals_away": 1.2087,
-      "avg_goals_total": 2.8155,
+      "sample_matches": 209,
+      "avg_goals_home": 1.5885,
+      "avg_goals_away": 1.2201,
+      "avg_goals_total": 2.8086,
       "avg_corners": 10.0,
       "avg_cards": 0.0,
-      "home_win_rate": 0.4563,
-      "draw_rate": 0.2718,
-      "away_win_rate": 0.2718,
-      "home_advantage_factor": 1.3293
+      "home_win_rate": 0.4498,
+      "draw_rate": 0.2775,
+      "away_win_rate": 0.2727,
+      "home_advantage_factor": 1.302
     },
     "140": {
       "league_id": 140,
@@ -327,17 +327,17 @@
     },
     "188": {
       "league_id": 188,
-      "sample_matches": 51,
-      "avg_goals_home": 1.5098,
-      "avg_goals_away": 1.2353,
-      "avg_goals_total": 2.7451,
+      "sample_matches": 52,
+      "avg_goals_home": 1.5,
+      "avg_goals_away": 1.2692,
+      "avg_goals_total": 2.7692,
       "avg_corners": 10.0,
       "avg_cards": 0.0,
-      "home_win_rate": 0.4118,
-      "draw_rate": 0.3137,
-      "away_win_rate": 0.2745,
-      "home_advantage_factor": 1.2222
+      "home_win_rate": 0.4038,
+      "draw_rate": 0.3077,
+      "away_win_rate": 0.2885,
+      "home_advantage_factor": 1.1818
     }
   },
-  "last_updated": "2026-12-29T12:07:24.478838"
+  "last_updated": "2026-12-30T11:39:47.191727"
 }
