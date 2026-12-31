@@ -6880,6 +6880,16 @@
       "avg_corners": null,
       "avg_cards": 0.0
     },
+    "team_179_dundee_team_179_rangers": {
+      "matches_played": 2,
+      "home_wins": 0,
+      "away_wins": 1,
+      "draws": 1,
+      "avg_goals": 3.5,
+      "btts_rate": 0.5,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
     "team_197_kalamata_team_197_ofi_crete": {
       "matches_played": 2,
       "home_wins": 1,
@@ -7070,6 +7080,16 @@
       "avg_corners": null,
       "avg_cards": 0.0
     },
+    "team_179_falkirk_team_179_kilmarnock": {
+      "matches_played": 2,
+      "home_wins": 1,
+      "away_wins": 1,
+      "draws": 0,
+      "avg_goals": 3.0,
+      "btts_rate": 0.5,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
     "team_179_dundee_team_179_st_mirren": {
       "matches_played": 2,
       "home_wins": 1,
@@ -7170,6 +7190,16 @@
       "avg_corners": null,
       "avg_cards": 0.0
     },
+    "team_179_celtic_team_179_dundee_united": {
+      "matches_played": 2,
+      "home_wins": 1,
+      "away_wins": 0,
+      "draws": 1,
+      "avg_goals": 3.5,
+      "btts_rate": 1.0,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
     "team_179_dundee_team_179_kilmarnock": {
       "matches_played": 2,
       "home_wins": 1,
@@ -7177,6 +7207,16 @@
       "draws": 0,
       "avg_goals": 4.0,
       "btts_rate": 1.0,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
+    "team_179_hibernian_team_179_st_mirren": {
+      "matches_played": 2,
+      "home_wins": 1,
+      "away_wins": 0,
+      "draws": 1,
+      "avg_goals": 1.5,
+      "btts_rate": 0.5,
       "avg_corners": null,
       "avg_cards": 0.0
     },
@@ -7321,5 +7361,5 @@
       "avg_cards": 0.0
     }
   },
-  "last_updated": "2026-12-30T11:39:47.212006"
+  "last_updated": "2026-12-31T12:01:04.960642"
 }
