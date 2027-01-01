@@ -1,335 +1,9 @@
 {
   "model_version": "v1.0.0",
   "ml_active": false,
-  "total_fixtures": 577,
-  "predictions_made": 576,
+  "total_fixtures": 587,
+  "predictions_made": 586,
   "fixtures": [
-    {
-      "league_id": 188,
-      "league_name": "A-League",
-      "home_team_id": "team_188_auckland_fc",
-      "home_team_name": "Auckland FC",
-      "away_team_id": "team_188_adelaide_united_fc",
-      "away_team_name": "Adelaide United FC",
-      "match_date": "2027-01-01T04:00:00+00:00",
-      "season": 2025,
-      "referee_name": null,
-      "venue": "Go Media Stadium",
-      "data_source": "espn",
-      "home_corners": null,
-      "away_corners": null,
-      "home_yellow_cards": null,
-      "away_yellow_cards": null,
-      "home_red_cards": null,
-      "away_red_cards": null,
-      "id": "188_team_188_auckland_fc_team_188_adelaide_united_fc_20270101",
-      "api_fixture_id": "espn_401892109",
-      "fixture_date": "2027-01-01T04:00:00+00:00",
-      "league_country": "Australia",
-      "league_logo": null,
-      "round": "",
-      "home_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22344.png",
-      "away_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5321.png",
-      "status": "NS",
-      "is_featured": false,
-      "home_xg_adjustment": 1.0,
-      "away_xg_adjustment": 1.0,
-      "xg_home": 2.239,
-      "xg_away": 0.56,
-      "home_win_probability": 0.74597,
-      "draw_probability": 0.18603,
-      "away_win_probability": 0.068,
-      "most_likely_score": "2-0",
-      "score_matrix": [
-        [
-          0.07135029861152752,
-          0.024349816728710182,
-          0.009616449765016381,
-          0.0017947705346284062,
-          0.00025122586952687487,
-          2.813259357753016e-05,
-          2.625269785077563e-06
-        ],
-        [
-          0.12739056193713286,
-          0.0869264596275739,
-          0.02153569893137201,
-          0.004019325097008823,
-          0.0005626114441511572,
-          6.300194773006308e-05,
-          5.879198777779067e-06
-        ],
-        [
-          0.15384108642159694,
-          0.08613660623356899,
-          0.024114217814036876,
-          0.004500568157251855,
-          0.0006299742094354455,
-          7.054531618001767e-05,
-          6.5831288016781205e-06
-        ],
-        [
-          0.11484055624849933,
-          0.06429996045472762,
-          0.018000979138123797,
-          0.0033596210390550714,
-          0.00047026831593941995,
-          5.2661246350260865e-05,
-          4.91422799347899e-06
-        ],
-        [
-          0.06429534040400513,
-          0.035999371480358915,
-          0.010078138935400605,
-          0.0018809381057602278,
-          0.0002632873127949373,
-          2.9483249391988555e-05,
-          2.751309920337934e-06
-        ],
-        [
-          0.028797427896268418,
-          0.016123863689071306,
-          0.004513927097937806,
-          0.0008424588646333647,
-          0.0001179245239013024,
-          1.320533872561317e-05,
-          1.2322922400498587e-06
-        ],
-        [
-          0.010748470109832922,
-          0.006018137020475378,
-          0.0016847966653451135,
-          0.00031444280224932416,
-          4.4014633005945345e-05,
-          4.928814791853846e-06,
-          4.599458103156251e-07
-        ]
-      ],
-      "home_elo": 1503.6,
-      "away_elo": 1434.4,
-      "home_form": "DWLWL",
-      "away_form": "LLLDW",
-      "home_attack_strength": 0.662,
-      "away_attack_strength": 0.747,
-      "home_defense_strength": 0.56,
-      "away_defense_strength": 1.988,
-      "predictions": {
-        "winner": {
-          "pick": "home",
-          "confidence": 60.3
-        },
-        "over15": {
-          "pick": "over",
-          "confidence": 63.3
-        },
-        "over25": {
-          "pick": "no_pick",
-          "confidence": null
-        },
-        "over35": {
-          "pick": "no_pick",
-          "confidence": null
-        },
-        "btts": {
-          "pick": "no_pick",
-          "confidence": null
-        },
-        "corners_85": {
-          "pick": "no_pick",
-          "confidence": null
-        },
-        "corners_95": {
-          "pick": "no_pick",
-          "confidence": null
-        },
-        "cards_35": {
-          "pick": "no_pick",
-          "confidence": null
-        },
-        "fh_over05": {
-          "pick": "no_pick",
-          "confidence": null
-        }
-      },
-      "expected_corners": 4.0,
-      "expected_cards": 1.0,
-      "red_card_probability": 0.05,
-      "reasoning": {
-        "winner": "Model favours Auckland FC win (75%). xG: Auckland FC 2.24 — Adelaide United FC 0.56. Elo gap of 69 pts favours home. Home form: 35%, Away form: 0%.",
-        "over25": "Combined xG 2.80 goals expected. Poisson model gives Over 2.5 a 53% probability. Auckland FC scores 1.0/game at home, Adelaide United FC concedes 3.0/game away.",
-        "btts": "Auckland FC scored in 50% of home games. Adelaide United FC scored in 75% of away games. BTTS probability: 39%.",
-        "corners": "Expected 4.0 total corners. Auckland FC avg 0.0 at home, Adelaide United FC avg 0.0 away.",
-        "cards": "Expected 1.0 total cards. Auckland FC avg 0.0 yellows at home, Adelaide United FC avg 0.0 away."
-      },
-      "no_prediction_reason": null,
-      "data_freshness_score": 100.0,
-      "home_matches_used": 9,
-      "away_matches_used": 9,
-      "ml_used": false
-    },
-    {
-      "league_id": 188,
-      "league_name": "A-League",
-      "home_team_id": "team_188_western_sydney_wanderers_fc",
-      "home_team_name": "Western Sydney Wanderers FC",
-      "away_team_id": "team_188_macarthur_fc",
-      "away_team_name": "Macarthur FC",
-      "match_date": "2027-01-01T08:00:00+00:00",
-      "season": 2025,
-      "referee_name": null,
-      "venue": "CommBank Stadium",
-      "data_source": "espn",
-      "home_corners": null,
-      "away_corners": null,
-      "home_yellow_cards": null,
-      "away_yellow_cards": null,
-      "home_red_cards": null,
-      "away_red_cards": null,
-      "id": "188_team_188_western_sydney_wanderers_fc_team_188_macarthur_fc_20270101",
-      "api_fixture_id": "espn_401892108",
-      "fixture_date": "2027-01-01T08:00:00+00:00",
-      "league_country": "Australia",
-      "league_logo": null,
-      "round": "",
-      "home_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13696.png",
-      "away_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19340.png",
-      "status": "NS",
-      "is_featured": false,
-      "home_xg_adjustment": 1.0,
-      "away_xg_adjustment": 1.0,
-      "xg_home": 1.68,
-      "xg_away": 2.239,
-      "home_win_probability": 0.28234,
-      "draw_probability": 0.22385,
-      "away_win_probability": 0.4938,
-      "most_likely_score": "1-1",
-      "score_matrix": [
-        [
-          0.029864751181004737,
-          0.035108639625536134,
-          0.050294551250818824,
-          0.03754430461790468,
-          0.021019794006300083,
-          0.009414620823347614,
-          0.003513953134715328
-        ],
-        [
-          0.023881179131940426,
-          0.08525351866744822,
-          0.0844789010328427,
-          0.06306252894763091,
-          0.03530658994715764,
-          0.015813578230989278,
-          0.005902327224697738
-        ],
-        [
-          0.028293508797698874,
-          0.06336233766433366,
-          0.07094888553758241,
-          0.05296252784202899,
-          0.02965193886588789,
-          0.013280898995287387,
-          0.004957019250376307
-        ],
-        [
-          0.015841374927956724,
-          0.03547621309288223,
-          0.03972387817141078,
-          0.029653418622513306,
-          0.016601952210097925,
-          0.007435899939769301,
-          0.0027754069327978375
-        ],
-        [
-          0.006652121907247475,
-          0.014897197710084163,
-          0.016680880379803944,
-          0.01245208553807293,
-          0.0069715040835860555,
-          0.0031224886169536332,
-          0.001165450937380999
-        ],
-        [
-          0.0022346911714481808,
-          0.0050045138477954,
-          0.005603718127311866,
-          0.004183111194599749,
-          0.002341983331714236,
-          0.001048958188461854,
-          0.0003915176175114606
-        ],
-        [
-          0.0006255954492640483,
-          0.0014009994441114716,
-          0.001568744981049409,
-          0.0011710501032727524,
-          0.0006556315849331462,
-          0.00029365286691705744,
-          0.00010960424552227738
-        ]
-      ],
-      "home_elo": 1540.7,
-      "away_elo": 1523.7,
-      "home_form": "WWLWW",
-      "away_form": "WWWLD",
-      "home_attack_strength": 1.988,
-      "away_attack_strength": 0.933,
-      "home_defense_strength": 1.792,
-      "away_defense_strength": 0.497,
-      "predictions": {
-        "winner": {
-          "pick": "no_pick",
-          "confidence": null
-        },
-        "over15": {
-          "pick": "over",
-          "confidence": 81.6
-        },
-        "over25": {
-          "pick": "over",
-          "confidence": 58.6
-        },
-        "over35": {
-          "pick": "no_pick",
-          "confidence": null
-        },
-        "btts": {
-          "pick": "yes",
-          "confidence": 57.0
-        },
-        "corners_85": {
-          "pick": "no_pick",
-          "confidence": null
-        },
-        "corners_95": {
-          "pick": "no_pick",
-          "confidence": null
-        },
-        "cards_35": {
-          "pick": "no_pick",
-          "confidence": null
-        },
-        "fh_over05": {
-          "pick": "over",
-          "confidence": 67.0
-        }
-      },
-      "expected_corners": 4.0,
-      "expected_cards": 1.0,
-      "red_card_probability": 0.05,
-      "reasoning": {
-        "winner": "Model favours Macarthur FC win (49%). xG: Western Sydney Wanderers FC 1.68 — Macarthur FC 2.24. Teams are closely matched on Elo. Home form: 75%, Away form: 69%.",
-        "over25": "Combined xG 3.92 goals expected. Poisson model gives Over 2.5 a 75% probability. Western Sydney Wanderers FC scores 3.0/game at home, Macarthur FC concedes 0.8/game away.",
-        "btts": "Western Sydney Wanderers FC scored in 100% of home games. Macarthur FC scored in 100% of away games. BTTS probability: 74%.",
-        "corners": "Expected 4.0 total corners. Western Sydney Wanderers FC avg 0.0 at home, Macarthur FC avg 0.0 away.",
-        "cards": "Expected 1.0 total cards. Western Sydney Wanderers FC avg 0.0 yellows at home, Macarthur FC avg 0.0 away."
-      },
-      "no_prediction_reason": null,
-      "data_freshness_score": 100.0,
-      "home_matches_used": 8,
-      "away_matches_used": 9,
-      "ml_used": false
-    },
     {
       "league_id": 40,
       "league_name": "Championship",
@@ -2479,85 +2153,85 @@
       "is_featured": false,
       "home_xg_adjustment": 1.0,
       "away_xg_adjustment": 1.0,
-      "xg_home": 2.464,
-      "xg_away": 1.568,
-      "home_win_probability": 0.55933,
-      "draw_probability": 0.20979,
-      "away_win_probability": 0.23089,
+      "xg_home": 2.453,
+      "xg_away": 1.561,
+      "home_win_probability": 0.55868,
+      "draw_probability": 0.21044,
+      "away_win_probability": 0.23088,
       "most_likely_score": "2-1",
       "score_matrix": [
         [
-          0.027056356357045005,
-          0.019194027508257213,
-          0.022132357097209024,
-          0.011564878617594258,
-          0.004532269773128506,
-          0.0014209552888977855,
-          0.0003712477474711391
+          0.02745284951722137,
+          0.019487675494786194,
+          0.02232557832380424,
+          0.011614598719835357,
+          0.004531760660337549,
+          0.0014145545741505669,
+          0.00036795203035230634
         ],
         [
-          0.03533262827449387,
-          0.0786068119373101,
-          0.054523836722479596,
-          0.028490483444283534,
-          0.011165405293566796,
-          0.003500573112096438,
-          0.000914581825957313
+          0.035836991002819944,
+          0.07928953287417462,
+          0.05475580482548241,
+          0.02848601238479519,
+          0.011114614754174908,
+          0.003469342341497007,
+          0.0009024406564926003
         ],
         [
-          0.05466077925173783,
-          0.08568612115008464,
-          0.06716069051936865,
-          0.03509365181118723,
-          0.013753183461049324,
-          0.004311892220985294,
-          0.0011265521771771016
+          0.055133063188274566,
+          0.08604682877724724,
+          0.06714715557647054,
+          0.0349324553159512,
+          0.01362987483153193,
+          0.004254461617266233,
+          0.001106664824910771
         ],
         [
-          0.04488624791830365,
-          0.07036358664751785,
-          0.055150904291599606,
-          0.02881814670626919,
-          0.011293816351492037,
-          0.003540832492284629,
-          0.0009251002457318324
+          0.04507319218616243,
+          0.07034626821372619,
+          0.05489512958344158,
+          0.028558494321521036,
+          0.01114289560979141,
+          0.0034781699951776926,
+          0.0009047368938767293
         ],
         [
-          0.027644710884532832,
-          0.043335789910749094,
-          0.03396654598835606,
-          0.017748628385532733,
-          0.006955678014973768,
-          0.0021807412087088904,
-          0.000569754212448624
+          0.027636673935289385,
+          0.04313288637639509,
+          0.03365900490621988,
+          0.017510670031686715,
+          0.00683227785134142,
+          0.0021326434935252606,
+          0.0005547403527583728
         ],
         [
-          0.01362074266096582,
-          0.021351847188759897,
-          0.016735555091231227,
-          0.008744873507058926,
-          0.00342711127167197,
-          0.0010744664662275887,
-          0.00028072189071457897
+          0.013556363934480554,
+          0.021157578753222255,
+          0.01651044265491514,
+          0.008589348206009496,
+          0.003351374527598532,
+          0.0010461060331798473,
+          0.0002721116921936099
         ],
         [
-          0.005592529417627072,
-          0.008766837205288659,
-          0.0068714376666295955,
-          0.0035905503509591177,
-          0.0014071347709426424,
-          0.00044116429406247285,
-          0.00011526136797902421
+          0.005541398950370251,
+          0.00864852738257312,
+          0.006748929878268326,
+          0.0035110450975783286,
+          0.0013699324818431636,
+          0.0004276139901713929,
+          0.00011123037510595727
         ]
       ],
       "home_elo": 1539.5,
       "away_elo": 1447.0,
       "home_form": "LWWLW",
       "away_form": "LLLDL",
-      "home_attack_strength": 0.994,
-      "away_attack_strength": 1.045,
-      "home_defense_strength": 1.12,
-      "away_defense_strength": 1.458,
+      "home_attack_strength": 0.982,
+      "away_attack_strength": 1.04,
+      "home_defense_strength": 1.115,
+      "away_defense_strength": 1.44,
       "predictions": {
         "winner": {
           "pick": "no_pick",
@@ -2565,11 +2239,11 @@
         },
         "over15": {
           "pick": "over",
-          "confidence": 82.1
+          "confidence": 81.9
         },
         "over25": {
           "pick": "over",
-          "confidence": 60.3
+          "confidence": 60.0
         },
         "over35": {
           "pick": "no_pick",
@@ -2577,7 +2251,7 @@
         },
         "btts": {
           "pick": "yes",
-          "confidence": 56.0
+          "confidence": 55.7
         },
         "corners_85": {
           "pick": "no_pick",
@@ -2593,15 +2267,15 @@
         },
         "fh_over05": {
           "pick": "over",
-          "confidence": 67.7
+          "confidence": 67.6
         }
       },
       "expected_corners": 4.0,
       "expected_cards": 1.0,
       "red_card_probability": 0.05,
       "reasoning": {
-        "winner": "Model favours Wellington Phoenix win (56%). xG: Wellington Phoenix 2.46 — Newcastle Jets 1.57. Elo gap of 92 pts favours home. Home form: 43%, Away form: 14%.",
-        "over25": "Combined xG 4.03 goals expected. Poisson model gives Over 2.5 a 76% probability. Wellington Phoenix scores 1.5/game at home, Newcastle Jets concedes 2.2/game away.",
+        "winner": "Model favours Wellington Phoenix win (56%). xG: Wellington Phoenix 2.45 — Newcastle Jets 1.56. Elo gap of 92 pts favours home. Home form: 43%, Away form: 14%.",
+        "over25": "Combined xG 4.01 goals expected. Poisson model gives Over 2.5 a 76% probability. Wellington Phoenix scores 1.5/game at home, Newcastle Jets concedes 2.2/game away.",
         "btts": "Wellington Phoenix scored in 100% of home games. Newcastle Jets scored in 100% of away games. BTTS probability: 73%.",
         "corners": "Expected 4.0 total corners. Wellington Phoenix avg 0.0 at home, Newcastle Jets avg 0.0 away.",
         "cards": "Expected 1.0 total cards. Wellington Phoenix avg 0.0 yellows at home, Newcastle Jets avg 0.0 away."
@@ -2642,85 +2316,85 @@
       "is_featured": false,
       "home_xg_adjustment": 1.0,
       "away_xg_adjustment": 1.0,
-      "xg_home": 0.456,
-      "xg_away": 0.995,
-      "home_win_probability": 0.15211,
-      "draw_probability": 0.38095,
-      "away_win_probability": 0.46695,
+      "xg_home": 0.454,
+      "xg_away": 0.991,
+      "home_win_probability": 0.15201,
+      "draw_probability": 0.38199,
+      "away_win_probability": 0.466,
       "most_likely_score": "0-0",
       "score_matrix": [
         [
-          0.24807793665343678,
-          0.21932926144092266,
-          0.11603062682248781,
-          0.03849553313621563,
-          0.009578760229240618,
-          0.0019067697481599667,
-          0.0003163049275590033
+          0.24956451541050126,
+          0.21983121302382647,
+          0.11574531683481001,
+          0.038229745321990874,
+          0.009470232580576889,
+          0.0018767648986378225,
+          0.00030994016028559505
         ],
         [
-          0.09302328417576199,
-          0.12017265392809288,
-          0.0529244274265641,
-          0.017558761040147027,
-          0.004369108523083942,
-          0.0008697246573531555,
-          0.0001442744699541403
+          0.09327067681436864,
+          0.11987588989623292,
+          0.05255846059456031,
+          0.017359635948930634,
+          0.0043003108853029446,
+          0.0008522148167004228,
+          0.0001407398428421166
         ],
         [
-          0.02436810672254489,
-          0.024253853111722408,
-          0.01207006759825067,
-          0.004004491744198429,
-          0.0009964290174114773,
-          0.00019835142138635516,
-          3.290357004739564e-05
+          0.02430767281027076,
+          0.024085885277756396,
+          0.011933060687079,
+          0.003941393772587537,
+          0.0009763579485990032,
+          0.00019348989698466501,
+          3.195407678851915e-05
         ],
         [
-          0.0037049646031046806,
-          0.0036875933075545602,
-          0.0018351517299957556,
-          0.0006088491130890226,
-          0.00015149860762881436,
-          3.0157656627958115e-05,
-          5.0027096372075016e-06
+          0.0036792672581515496,
+          0.0036456969689257737,
+          0.0018062164904965308,
+          0.0005965787499343179,
+          0.00014778386481319072,
+          2.9287091706203713e-05,
+          4.836645178257579e-06
         ],
         [
-          0.00042248140776440156,
-          0.0004205005387994035,
-          0.0002092644787213849,
-          6.9427770024687e-05,
-          1.7275561815552322e-05,
-          3.4389125381598666e-06,
-          5.704647780960856e-07
+          0.00041767699223718544,
+          0.0004138660330302158,
+          0.0002050449228466244,
+          6.772468549359245e-05,
+          1.677668835271597e-05,
+          3.3247229725212654e-06,
+          5.490646014087137e-07
         ],
         [
-          3.854083566833959e-05,
-          3.836013104120704e-05,
-          1.909013683773571e-05,
-          6.333543266436256e-06,
-          1.5759618690314974e-06,
-          3.137145459544641e-07,
-          5.2040607854246074e-08
+          3.7932350678313504e-05,
+          3.758624916028345e-05,
+          1.862165276704806e-05,
+          6.150581831097395e-06,
+          1.52361570697823e-06,
+          3.019427932250218e-07,
+          4.9864635574316214e-08
         ],
         [
-          2.9299041068538117e-06,
-          2.9161668014741545e-06,
-          1.451246952780273e-06,
-          4.814808528532185e-07,
-          1.1980583898219662e-07,
-          2.384882218126958e-08,
-          3.956167219295095e-09
+          2.870765477320224e-06,
+          2.84457210222373e-06,
+          1.4093088600714942e-06,
+          4.654833584105324e-07,
+          1.1530905135274407e-07,
+          2.2851390209560563e-08,
+          3.773815009775856e-09
         ]
       ],
       "home_elo": 1536.8,
       "away_elo": 1513.2,
       "home_form": "DDWWD",
       "away_form": "DWWLL",
-      "home_attack_strength": 1.215,
-      "away_attack_strength": 0.995,
-      "home_defense_strength": 0.747,
-      "away_defense_strength": 0.221,
+      "home_attack_strength": 1.2,
+      "away_attack_strength": 0.991,
+      "home_defense_strength": 0.743,
+      "away_defense_strength": 0.218,
       "predictions": {
         "winner": {
           "pick": "no_pick",
@@ -2763,7 +2437,7 @@
       "expected_cards": 1.0,
       "red_card_probability": 0.05,
       "reasoning": {
-        "winner": "Model favours Brisbane Roar FC win (47%). xG: Sydney FC 0.46 — Brisbane Roar FC 0.99. Teams are closely matched on Elo. Home form: 67%, Away form: 100%.",
+        "winner": "Model favours Brisbane Roar FC win (47%). xG: Sydney FC 0.45 — Brisbane Roar FC 0.99. Teams are closely matched on Elo. Home form: 67%, Away form: 100%.",
         "over25": "Combined xG 1.45 goals expected. Poisson model gives Over 2.5 a 18% probability. Sydney FC scores 1.8/game at home, Brisbane Roar FC concedes 0.3/game away.",
         "btts": "Sydney FC scored in 83% of home games. Brisbane Roar FC scored in 100% of away games. BTTS probability: 24%.",
         "corners": "Expected 4.0 total corners. Sydney FC avg 0.0 at home, Brisbane Roar FC avg 0.0 away.",
@@ -7043,85 +6717,85 @@
       "is_featured": false,
       "home_xg_adjustment": 1.0,
       "away_xg_adjustment": 1.0,
-      "xg_home": 1.12,
-      "xg_away": 0.933,
-      "home_win_probability": 0.3798,
-      "draw_probability": 0.33682,
-      "away_win_probability": 0.28337,
+      "xg_home": 1.115,
+      "xg_away": 0.929,
+      "home_win_probability": 0.37927,
+      "draw_probability": 0.33765,
+      "away_win_probability": 0.28308,
       "most_likely_score": "1-1",
       "score_matrix": [
         [
-          0.14584214380792246,
-          0.10237317495475913,
-          0.05589952984353316,
-          0.017386815306435193,
-          0.004055955577975153,
-          0.0007569310588774246,
-          0.0001177167371285924
+          0.1470152997089933,
+          0.10292534283799477,
+          0.055910064879863976,
+          0.01731306097546898,
+          0.0040208603001674285,
+          0.0007470576151205204,
+          0.00011566659840729443
         ],
         [
-          0.1263314344889273,
-          0.15159488615692276,
-          0.06259061984042961,
-          0.019467991056936314,
-          0.004541447385716816,
-          0.000847534572906459,
-          0.0001318072542487384
+          0.1269973213109004,
+          0.1516261708809982,
+          0.06232622820666206,
+          0.019299884405992843,
+          0.004482288782776897,
+          0.0008327889352941052,
+          0.00012894034059362562
         ],
         [
-          0.08049039691334077,
-          0.07510644556355699,
-          0.03504131164407634,
-          0.010899140213811213,
-          0.0025425259178418515,
-          0.00047449159593017566,
-          7.37921925818133e-05
+          0.08050844911446695,
+          0.07479052429401863,
+          0.034739350873727405,
+          0.010757356501327626,
+          0.002498335086569784,
+          0.0004641793328325843,
+          7.186867972833762e-05
         ],
         [
-          0.03004165895556888,
-          0.0280321915347818,
-          0.013078568054528601,
-          0.004067916990951916,
-          0.0009489541540183392,
-          0.00017709584309249862,
-          2.754166916971766e-05
+          0.02991582990083933,
+          0.027791127857813874,
+          0.012908663910869629,
+          0.003997285388255938,
+          0.0009283468792058748,
+          0.00017248264147730775,
+          2.670541069414915e-05
         ],
         [
-          0.008409400134164895,
-          0.007846900718837688,
-          0.00366101326544917,
-          0.0011387101404778234,
-          0.0002656356362316957,
-          4.957348756487478e-05,
-          7.709591429471143e-06
+          0.008337232506337652,
+          0.007745100013336118,
+          0.003597511174780095,
+          0.001114002111475467,
+          0.0002587206774516117,
+          4.806912895514382e-05,
+          7.442521864590181e-06
         ],
         [
-          0.0018831985469533051,
-          0.0017572325963853609,
-          0.0008198462139838835,
-          0.00025500240775042923,
-          5.948636480480939e-05,
-          1.1101471955211087e-05,
-          1.7264835952565248e-06
+          0.0018588004035357357,
+          0.0017267834403406712,
+          0.0008020713370200856,
+          0.0002483686970198067,
+          5.768222240228096e-05,
+          1.07170954188349e-05,
+          1.6593231188775837e-06
         ],
         [
-          0.0003514357654000907,
-          0.00032792845103654937,
-          0.00015299676297431678,
-          4.758763566997389e-05,
-          1.1101132262378264e-05,
-          2.071716920108683e-06,
-          3.2219018261844583e-07
+          0.00034535230341304767,
+          0.0003208244615628485,
+          0.00014901932623566063,
+          4.614519205414976e-05,
+          1.071695935438743e-05,
+          1.991162462495612e-06,
+          3.0829079879736473e-07
         ]
       ],
       "home_elo": 1488.6,
       "away_elo": 1491.2,
       "home_form": "DDWDL",
       "away_form": "DLLLW",
-      "home_attack_strength": 0.828,
-      "away_attack_strength": 0.747,
-      "home_defense_strength": 0.933,
-      "away_defense_strength": 0.795,
+      "home_attack_strength": 0.818,
+      "away_attack_strength": 0.743,
+      "home_defense_strength": 0.929,
+      "away_defense_strength": 0.786,
       "predictions": {
         "winner": {
           "pick": "no_pick",
@@ -7164,9 +6838,9 @@
       "expected_cards": 1.0,
       "red_card_probability": 0.05,
       "reasoning": {
-        "winner": "Model favours Melbourne Victory win (38%). xG: Melbourne Victory 1.12 — Perth Glory FC 0.93. Teams are closely matched on Elo. Home form: 42%, Away form: 38%.",
-        "over25": "Combined xG 2.05 goals expected. Poisson model gives Over 2.5 a 34% probability. Melbourne Victory scores 1.2/game at home, Perth Glory FC concedes 1.2/game away.",
-        "btts": "Melbourne Victory scored in 100% of home games. Perth Glory FC scored in 60% of away games. BTTS probability: 43%.",
+        "winner": "Model favours Melbourne Victory win (38%). xG: Melbourne Victory 1.11 — Perth Glory FC 0.93. Teams are closely matched on Elo. Home form: 42%, Away form: 38%.",
+        "over25": "Combined xG 2.04 goals expected. Poisson model gives Over 2.5 a 34% probability. Melbourne Victory scores 1.2/game at home, Perth Glory FC concedes 1.2/game away.",
+        "btts": "Melbourne Victory scored in 100% of home games. Perth Glory FC scored in 60% of away games. BTTS probability: 42%.",
         "corners": "Expected 4.0 total corners. Melbourne Victory avg 0.0 at home, Perth Glory FC avg 0.0 away.",
         "cards": "Expected 1.0 total cards. Melbourne Victory avg 0.0 yellows at home, Perth Glory FC avg 0.0 away."
       },
@@ -14052,93 +13726,93 @@
       "is_featured": false,
       "home_xg_adjustment": 1.0,
       "away_xg_adjustment": 1.0,
-      "xg_home": 0.498,
-      "xg_away": 2.239,
-      "home_win_probability": 0.05837,
-      "draw_probability": 0.17995,
-      "away_win_probability": 0.76168,
+      "xg_home": 0.496,
+      "xg_away": 2.229,
+      "home_win_probability": 0.05851,
+      "draw_probability": 0.18086,
+      "away_win_probability": 0.76062,
       "most_likely_score": "0-2",
       "score_matrix": [
         [
-          0.07475072854998961,
-          0.13675298275384498,
-          0.1637160022760872,
-          0.12220947696542532,
-          0.06841950108354322,
-          0.030643961465249413,
-          0.011437435714137828
+          0.07556483272861637,
+          0.13782397292388382,
+          0.16421536919221136,
+          0.12203777920495087,
+          0.06801991019417343,
+          0.030329677992932368,
+          0.01126985423004576
         ],
         [
-          0.02303486670727422,
-          0.0822297608692898,
-          0.08148085866521523,
-          0.06082321203627478,
-          0.03405213675039149,
-          0.015251388125649296,
-          0.005692370140730402
+          0.023251624118419988,
+          0.08248441237223764,
+          0.08137016473821307,
+          0.06047079665588033,
+          0.03370446581951761,
+          0.015028623123900119,
+          0.005584312234508956
         ],
         [
-          0.008086303641114085,
-          0.018108607432845474,
-          0.020276363448041835,
-          0.015135745665028365,
-          0.00847381228234552,
-          0.003795280189589271,
-          0.0014165359539037917
+          0.008111722595417233,
+          0.0180848470385126,
+          0.020159817385223072,
+          0.014981906717819396,
+          0.00835043013829456,
+          0.0037234076974515967,
+          0.0013835379986259053
         ],
         [
-          0.0013415079669375927,
-          0.0030041960108686426,
-          0.0033638241047206996,
-          0.002511001849094454,
-          0.0014057951805448114,
-          0.000629632380511618,
-          0.00023500159676834344
+          0.0013398100456870259,
+          0.002987067105894558,
+          0.003329789145797154,
+          0.002474555667796218,
+          0.0013792372771001165,
+          0.0006149937918306552,
+          0.00022851842963613638
         ],
         [
-          0.00016691590854382227,
-          0.00037379435602054344,
-          0.00041854075447856444,
-          0.0003124291210536779,
-          0.0001749147866209279,
-          7.834143622838089e-05,
-          2.923985991926784e-05
+          0.0001659719255751563,
+          0.00037002952842715047,
+          0.00041248497730424216,
+          0.00030654104322411875,
+          0.000170856060858955,
+          7.618371288936e-05,
+          2.830822467573897e-05
         ],
         [
-          1.661468807441272e-05,
-          3.720721819410522e-05,
-          4.166124213537752e-05,
-          3.1098967360004295e-05,
-          1.741089057755206e-05,
-          7.79804955436178e-06,
-          2.910514378985108e-06
+          1.64481107857345e-05,
+          3.667057941559424e-05,
+          4.087798933849881e-05,
+          3.037875846684552e-05,
+          1.693213721346946e-05,
+          7.549940421130784e-06,
+          2.805395032927871e-06
         ],
         [
-          1.3781783005700284e-06,
-          3.086316186619272e-06,
-          3.4557747716127704e-06,
-          2.579640483994369e-06,
-          1.4442228153855715e-06,
-          6.468434817709366e-07,
-          2.4142540279114514e-07
+          1.358364009868281e-06,
+          3.0284326235425123e-06,
+          3.3759007485136216e-06,
+          2.5088238219816645e-06,
+          1.398337237664784e-06,
+          6.235103519371061e-07,
+          2.316829996972986e-07
         ]
       ],
       "home_elo": 1434.5,
-      "away_elo": 1540.7,
+      "away_elo": 1553.6,
       "home_form": "LLWLL",
-      "away_form": "WWLWW",
-      "home_attack_strength": 0.662,
-      "away_attack_strength": 0.995,
-      "home_defense_strength": 1.68,
-      "away_defense_strength": 0.442,
+      "away_form": "WLWWW",
+      "home_attack_strength": 0.655,
+      "away_attack_strength": 0.991,
+      "home_defense_strength": 1.672,
+      "away_defense_strength": 0.436,
       "predictions": {
         "winner": {
           "pick": "away",
-          "confidence": 61.8
+          "confidence": 62.2
         },
         "over15": {
           "pick": "over",
-          "confidence": 61.2
+          "confidence": 61.4
         },
         "over25": {
           "pick": "no_pick",
@@ -14173,8 +13847,8 @@
       "expected_cards": 1.0,
       "red_card_probability": 0.05,
       "reasoning": {
-        "winner": "Model favours Western Sydney Wanderers FC win (76%). xG: Central Coast Mariners FC 0.50 — Western Sydney Wanderers FC 2.24. Elo gap of 106 pts favours away. Home form: 6%, Away form: 53%.",
-        "over25": "Combined xG 2.74 goals expected. Poisson model gives Over 2.5 a 51% probability. Central Coast Mariners FC scores 1.0/game at home, Western Sydney Wanderers FC concedes 0.7/game away.",
+        "winner": "Model favours Western Sydney Wanderers FC win (76%). xG: Central Coast Mariners FC 0.50 — Western Sydney Wanderers FC 2.23. Elo gap of 119 pts favours away. Home form: 6%, Away form: 53%.",
+        "over25": "Combined xG 2.73 goals expected. Poisson model gives Over 2.5 a 51% probability. Central Coast Mariners FC scores 1.0/game at home, Western Sydney Wanderers FC concedes 0.7/game away.",
         "btts": "Central Coast Mariners FC scored in 50% of home games. Western Sydney Wanderers FC scored in 67% of away games. BTTS probability: 36%.",
         "corners": "Expected 4.0 total corners. Central Coast Mariners FC avg 0.0 at home, Western Sydney Wanderers FC avg 0.0 away.",
         "cards": "Expected 1.0 total cards. Central Coast Mariners FC avg 0.0 yellows at home, Western Sydney Wanderers FC avg 0.0 away."
@@ -14182,7 +13856,7 @@
       "no_prediction_reason": null,
       "data_freshness_score": 100.0,
       "home_matches_used": 9,
-      "away_matches_used": 8,
+      "away_matches_used": 9,
       "ml_used": false
     },
     {
@@ -14215,85 +13889,85 @@
       "is_featured": false,
       "home_xg_adjustment": 1.0,
       "away_xg_adjustment": 1.0,
-      "xg_home": 1.12,
-      "xg_away": 0.622,
-      "home_win_probability": 0.45997,
-      "draw_probability": 0.35199,
-      "away_win_probability": 0.18804,
-      "most_likely_score": "0-0",
+      "xg_home": 1.784,
+      "xg_away": 0.595,
+      "home_win_probability": 0.64807,
+      "draw_probability": 0.24656,
+      "away_win_probability": 0.10537,
+      "most_likely_score": "1-0",
       "score_matrix": [
         [
-          0.19108438734648125,
-          0.09313665898932422,
-          0.033906770165261016,
-          0.007031308235458807,
-          0.001093571326487259,
-          0.00013606551794548882,
-          1.4108076237120962e-05
+          0.10574742948832075,
+          0.04244679919485771,
+          0.01642970031499458,
+          0.003256506219150005,
+          0.0004841004043916195,
+          5.757168837056279e-05,
+          5.705598934589138e-06
         ],
         [
-          0.18033711414122305,
-          0.13793038598501375,
-          0.03796841619217211,
-          0.007873579115856554,
-          0.0012245687530106966,
-          0.00015236462186099853,
-          1.579806356167509e-05
+          0.15295131710470156,
+          0.11138207065938217,
+          0.029305583508894884,
+          0.005808615685183148,
+          0.0008634877420521634,
+          0.00010269036494547629,
+          1.0177051488471951e-05
         ],
         [
-          0.10985418396474336,
-          0.06834198226308358,
-          0.02125830064491045,
-          0.004408372241528345,
-          0.0006856290918247864,
-          8.530808666801814e-05,
-          8.845246088266737e-06
+          0.14783731105604492,
+          0.0879078340407178,
+          0.026136119598390108,
+          0.005180401004571446,
+          0.0007700996259354201,
+          9.158417401935247e-05,
+          9.076380778459627e-06
         ],
         [
-          0.04100448924010835,
-          0.02550952521984657,
-          0.007934934552305971,
-          0.001645481725139895,
-          0.0002559198903835796,
-          3.184234223610121e-05,
-          3.3016020415649095e-06
+          0.08789891845905776,
+          0.052266937764636014,
+          0.0155396268303619,
+          0.0030800860908070985,
+          0.00045787442792291345,
+          5.445276153064918e-05,
+          5.396500032706463e-06
         ],
         [
-          0.011479090352956734,
-          0.007141319164956719,
-          0.002221362401012994,
-          0.00046064793750788015,
-          7.16440467683809e-05,
-          8.914173310088289e-06,
-          9.242741184435705e-07
+          0.039196227652620895,
+          0.023307076210298146,
+          0.006929490846503982,
+          0.0013734839713776422,
+          0.00020417714606510824,
+          2.428178724705644e-05,
+          2.4064282873726506e-06
         ],
         [
-          0.0025708310045711733,
-          0.0015993536210889905,
-          0.0004974912782563749,
-          0.00010316566587804486,
-          1.6045237998989985e-05,
-          1.996398008993195e-06,
-          2.0699833239010798e-07
+          0.01398282744888783,
+          0.008314545671970703,
+          0.0024720204116080017,
+          0.0004899754523775603,
+          7.283797379016077e-05,
+          8.662263221738696e-06,
+          8.584670904727863e-07
         ],
         [
-          0.00047979789417446176,
-          0.0002984896704895615,
-          9.284751399572661e-05,
-          1.925395685339833e-05,
-          2.9945458840954004e-06,
-          3.725906366252183e-07,
-          3.863239699607003e-08
+          0.004156851206834129,
+          0.002471769700165894,
+          0.0007348886388588485,
+          0.0001456611731768713,
+          2.1653461745111128e-05,
+          2.5751400751257487e-06,
+          2.5520732298981633e-07
         ]
       ],
       "home_elo": 1491.2,
-      "away_elo": 1523.7,
+      "away_elo": 1510.8,
       "home_form": "DLLLW",
-      "away_form": "WWWLD",
-      "home_attack_strength": 1.325,
-      "away_attack_strength": 0.933,
-      "home_defense_strength": 0.498,
-      "away_defense_strength": 0.497,
+      "away_form": "WWLDL",
+      "home_attack_strength": 1.31,
+      "away_attack_strength": 0.892,
+      "home_defense_strength": 0.495,
+      "away_defense_strength": 0.786,
       "predictions": {
         "winner": {
           "pick": "no_pick",
@@ -14336,16 +14010,16 @@
       "expected_cards": 1.0,
       "red_card_probability": 0.05,
       "reasoning": {
-        "winner": "Model favours Perth Glory FC win (46%). xG: Perth Glory FC 1.12 — Macarthur FC 0.62. Elo gap of 33 pts favours away. Home form: 57%, Away form: 69%.",
-        "over25": "Combined xG 1.74 goals expected. Poisson model gives Over 2.5 a 25% probability. Perth Glory FC scores 2.0/game at home, Macarthur FC concedes 0.8/game away.",
-        "btts": "Perth Glory FC scored in 67% of home games. Macarthur FC scored in 100% of away games. BTTS probability: 33%.",
+        "winner": "Model favours Perth Glory FC win (65%). xG: Perth Glory FC 1.78 — Macarthur FC 0.59. Teams are closely matched on Elo. Home form: 57%, Away form: 46%.",
+        "over25": "Combined xG 2.38 goals expected. Poisson model gives Over 2.5 a 42% probability. Perth Glory FC scores 2.0/game at home, Macarthur FC concedes 1.2/game away.",
+        "btts": "Perth Glory FC scored in 67% of home games. Macarthur FC scored in 100% of away games. BTTS probability: 39%.",
         "corners": "Expected 4.0 total corners. Perth Glory FC avg 0.0 at home, Macarthur FC avg 0.0 away.",
         "cards": "Expected 1.0 total cards. Perth Glory FC avg 0.0 yellows at home, Macarthur FC avg 0.0 away."
       },
       "no_prediction_reason": null,
       "data_freshness_score": 100.0,
       "home_matches_used": 8,
-      "away_matches_used": 9,
+      "away_matches_used": 10,
       "ml_used": false
     },
     {
@@ -15552,85 +15226,85 @@
       "is_featured": false,
       "home_xg_adjustment": 1.0,
       "away_xg_adjustment": 1.0,
-      "xg_home": 0.836,
-      "xg_away": 1.433,
-      "home_win_probability": 0.20321,
-      "draw_probability": 0.30213,
-      "away_win_probability": 0.49465,
+      "xg_home": 0.832,
+      "xg_away": 1.427,
+      "home_win_probability": 0.20316,
+      "draw_probability": 0.30298,
+      "away_win_probability": 0.49387,
       "most_likely_score": "1-1",
       "score_matrix": [
         [
-          0.1195710678721205,
-          0.13216461168098095,
-          0.10626537012911198,
-          0.0507699220033974,
-          0.018192085839671707,
-          0.005214930007981299,
-          0.0012457566817708477
+          0.12062182860463022,
+          0.13296531797502764,
+          0.10638179722969231,
+          0.05060160748523657,
+          0.018051885379611356,
+          0.00515194013713816,
+          0.0012252869353392435
         ],
         [
-          0.070378472230413,
-          0.14008936881717424,
-          0.08884494668734144,
-          0.04244704562014797,
-          0.015209798776340823,
-          0.004360029781803644,
-          0.0010415357876498769
+          0.0708433501387689,
+          0.14025188856300952,
+          0.08855610855131373,
+          0.0421226334018247,
+          0.015027051270633624,
+          0.0042886638683985,
+          0.0010199737706830469
         ],
         [
-          0.03615777680031635,
-          0.05182480912844641,
-          0.037140154606745676,
-          0.017744282547433834,
-          0.006358203805093566,
-          0.0018226380477897786,
-          0.0004353967403222782
+          0.03620205589259111,
+          0.05165965240689297,
+          0.03685867585419597,
+          0.01753221224466228,
+          0.0062545342256963,
+          0.001785020524939919,
+          0.0004245317822610072
         ],
         [
-          0.0100767721044457,
-          0.014443000570189442,
-          0.010350549923544547,
-          0.004945135105370183,
-          0.0017719610110814884,
-          0.0005079490461456889,
-          0.00012134025140637894
+          0.010045306229984178,
+          0.014334462929437703,
+          0.010227504407088013,
+          0.004864818766349504,
+          0.0017355012049438453,
+          0.0004953055111850224,
+          0.00011779860706876425
         ],
         [
-          0.0021062136218793987,
-          0.0030188282742173085,
-          0.0021634377573443685,
-          0.0010336158060347074,
-          0.0003703694377818143,
-          0.0001061698318790695,
-          2.5362138564355718e-05
+          0.0020905203053981146,
+          0.0029831331305280938,
+          0.002128437416148325,
+          0.0010124133779793652,
+          0.00036117370898544696,
+          0.000103077617028457,
+          2.4514969915979695e-05
         ],
         [
-          0.0003521870515684832,
-          0.0005047884117943685,
-          0.0003617556913961849,
-          0.0001728343694107913,
-          6.193071724940295e-05,
-          1.7753014065898048e-05,
-          4.240888345637724e-06
+          0.0003480451504195676,
+          0.0004966538791588158,
+          0.00035435786906690895,
+          0.00016855400328604173,
+          6.013084759178843e-05,
+          1.7161117560505022e-05,
+          4.081431962132246e-06
         ],
         [
-          4.907531616768565e-05,
-          7.033947101764888e-05,
-          5.040865316218291e-05,
-          2.408351268367925e-05,
-          8.629702642304564e-06,
-          2.47378424145132e-06,
-          5.909443162862986e-07
+          4.8287590740681904e-05,
+          6.890548317562384e-05,
+          4.9163413817476464e-05,
+          2.3385088740838107e-05,
+          8.342520376745222e-06,
+          2.380923912933243e-06,
+          5.66255602141842e-07
         ]
       ],
       "home_elo": 1513.2,
       "away_elo": 1488.6,
       "home_form": "DWWLL",
       "away_form": "DDWDL",
-      "home_attack_strength": 0.53,
-      "away_attack_strength": 0.896,
-      "home_defense_strength": 1.194,
-      "away_defense_strength": 0.927,
+      "home_attack_strength": 0.524,
+      "away_attack_strength": 0.892,
+      "home_defense_strength": 1.189,
+      "away_defense_strength": 0.917,
       "predictions": {
         "winner": {
           "pick": "no_pick",
@@ -15673,8 +15347,8 @@
       "expected_cards": 1.0,
       "red_card_probability": 0.05,
       "reasoning": {
-        "winner": "Model favours Melbourne Victory win (49%). xG: Brisbane Roar FC 0.84 — Melbourne Victory 1.43. Teams are closely matched on Elo. Home form: 23%, Away form: 36%.",
-        "over25": "Combined xG 2.27 goals expected. Poisson model gives Over 2.5 a 40% probability. Brisbane Roar FC scores 0.8/game at home, Melbourne Victory concedes 1.4/game away.",
+        "winner": "Model favours Melbourne Victory win (49%). xG: Brisbane Roar FC 0.83 — Melbourne Victory 1.43. Teams are closely matched on Elo. Home form: 23%, Away form: 36%.",
+        "over25": "Combined xG 2.26 goals expected. Poisson model gives Over 2.5 a 39% probability. Brisbane Roar FC scores 0.8/game at home, Melbourne Victory concedes 1.4/game away.",
         "btts": "Brisbane Roar FC scored in 60% of home games. Melbourne Victory scored in 80% of away games. BTTS probability: 45%.",
         "corners": "Expected 4.0 total corners. Brisbane Roar FC avg 0.0 at home, Melbourne Victory avg 0.0 away.",
         "cards": "Expected 1.0 total cards. Brisbane Roar FC avg 0.0 yellows at home, Melbourne Victory avg 0.0 away."
@@ -15715,85 +15389,85 @@
       "is_featured": false,
       "home_xg_adjustment": 1.0,
       "away_xg_adjustment": 1.0,
-      "xg_home": 0.597,
-      "xg_away": 0.498,
-      "home_win_probability": 0.2988,
-      "draw_probability": 0.4675,
-      "away_win_probability": 0.23369,
+      "xg_home": 0.595,
+      "xg_away": 0.495,
+      "home_win_probability": 0.29819,
+      "draw_probability": 0.46853,
+      "away_win_probability": 0.23328,
       "most_likely_score": "0-0",
       "score_matrix": [
         [
-          0.3474887905136841,
-          0.15358457383929075,
-          0.04143716456435656,
-          0.006874503969678608,
-          0.0008553699075330443,
-          8.51444912319741e-05,
-          7.062816062877482e-06
+          0.349075785169593,
+          0.15370725531506274,
+          0.04126994040585911,
+          0.006816252169756564,
+          0.000844342635065599,
+          8.367231348073553e-05,
+          6.909769952449999e-06
         ],
         [
-          0.18688338070253246,
-          0.11237548768515777,
-          0.02474775124544139,
-          0.004105698736050748,
-          0.000510857388940958,
-          5.085132419367025e-05,
-          4.218165428402637e-06
+          0.18701703617627638,
+          0.11192025619238677,
+          0.02453766982524169,
+          0.004052706244357178,
+          0.0005020167365124868,
+          4.9748644691837863e-05,
+          4.108308662290266e-06
         ],
         [
-          0.05966728412979876,
-          0.029696745850444194,
-          0.007390119451284373,
-          0.0012260347936053908,
-          0.0001525511182572736,
-          1.5185111419625777e-05,
-          1.2596193517548677e-06
+          0.05942465529271365,
+          0.029444198241572184,
+          0.007294622121226716,
+          0.0012047990225424892,
+          0.00014924083735216534,
+          1.4789406111285229e-05,
+          1.22132865354401e-06
         ],
         [
-          0.011878476086701981,
-          0.005911984944211628,
-          0.0014712142250180318,
-          0.00024407722237910665,
-          3.036965460463605e-05,
-          3.0230298814932556e-06,
-          2.5076318733761195e-07
+          0.011777277090877468,
+          0.005835498408894299,
+          0.0014457094546321304,
+          0.00023877718528459075,
+          2.9577802111147313e-05,
+          2.931088668906081e-06,
+          2.420531663324562e-07
         ],
         [
-          0.0017735622988396278,
-          0.0008827120189347827,
-          0.00021966539006882004,
-          3.644290365678287e-05,
-          4.534459979749687e-06,
-          4.5136529188995297e-07,
-          3.744117778683251e-08
+          0.0017505897382838634,
+          0.0008673960503396001,
+          0.000214892127975772,
+          3.5492150441063116e-05,
+          4.396482859087381e-06,
+          4.3568082046414664e-07,
+          3.597909651195483e-08
         ],
         [
-          0.00021184692076026387,
-          0.0001054374144352054,
-          2.62383996965475e-05,
-          4.35300013329304e-06,
-          5.416282160762607e-07,
-          5.3914287244099e-08,
-          4.47224110986545e-09
+          0.0002081679429387658,
+          0.0001031446989340947,
+          2.5553475640902428e-05,
+          4.220479411145319e-06,
+          5.227991304455825e-07,
+          5.180812967794783e-08,
+          4.278383647462284e-09
         ],
         [
-          2.108708833485774e-05,
-          1.049516350775875e-05,
-          2.611751212530168e-06,
-          4.3329446565935303e-07,
-          5.391327849403335e-08,
-          5.366588919712336e-09,
-          4.451636256976176e-10
+          2.0628235312022285e-05,
+          1.022104119761647e-05,
+          2.5322011694933357e-06,
+          4.182250215551228e-07,
+          5.180636043910196e-08,
+          5.133885049663206e-09,
+          4.239629954018483e-10
         ]
       ],
-      "home_elo": 1434.4,
+      "home_elo": 1455.7,
       "away_elo": 1536.8,
-      "home_form": "LLLDW",
+      "home_form": "LLDWW",
       "away_form": "DDWWD",
-      "home_attack_strength": 0.795,
-      "away_attack_strength": 0.498,
-      "home_defense_strength": 0.747,
-      "away_defense_strength": 0.442,
+      "home_attack_strength": 0.786,
+      "away_attack_strength": 0.495,
+      "home_defense_strength": 0.743,
+      "away_defense_strength": 0.436,
       "predictions": {
         "winner": {
           "pick": "no_pick",
@@ -15836,7 +15510,7 @@
       "expected_cards": 1.0,
       "red_card_probability": 0.05,
       "reasoning": {
-        "winner": "Model favours Draw (47%). xG: Adelaide United FC 0.60 — Sydney FC 0.50. Elo gap of 102 pts favours away. Home form: 47%, Away form: 56%.",
+        "winner": "Model favours Draw (47%). xG: Adelaide United FC 0.59 — Sydney FC 0.49. Elo gap of 81 pts favours away. Home form: 47%, Away form: 56%.",
         "over25": "Combined xG 1.09 goals expected. Poisson model gives Over 2.5 a 10% probability. Adelaide United FC scores 1.2/game at home, Sydney FC concedes 0.7/game away.",
         "btts": "Adelaide United FC scored in 60% of home games. Sydney FC scored in 67% of away games. BTTS probability: 19%.",
         "corners": "Expected 4.0 total corners. Adelaide United FC avg 0.0 at home, Sydney FC avg 0.0 away.",
@@ -15844,7 +15518,7 @@
       },
       "no_prediction_reason": null,
       "data_freshness_score": 100.0,
-      "home_matches_used": 9,
+      "home_matches_used": 10,
       "away_matches_used": 9,
       "ml_used": false
     },
@@ -21909,85 +21583,85 @@
       "is_featured": false,
       "home_xg_adjustment": 1.0,
       "away_xg_adjustment": 1.0,
-      "xg_home": 0.653,
-      "xg_away": 1.026,
-      "home_win_probability": 0.21275,
-      "draw_probability": 0.36658,
-      "away_win_probability": 0.42067,
+      "xg_home": 0.65,
+      "xg_away": 1.022,
+      "home_win_probability": 0.21254,
+      "draw_probability": 0.36748,
+      "away_win_probability": 0.41998,
       "most_likely_score": "0-0",
       "score_matrix": [
         [
-          0.20271811083205982,
-          0.17512080290091192,
-          0.09820574505931928,
-          0.033596977521760524,
-          0.008620347754980206,
-          0.0017694542997187654,
-          0.0003026722942610192
+          0.2040769584956611,
+          0.17572801679353897,
+          0.09807807694566799,
+          0.03340784710556649,
+          0.008534661488472955,
+          0.0017442715537496966,
+          0.00029707126808032594
         ],
         [
-          0.10556288609560675,
-          0.14127544411830095,
-          0.06415681722234352,
-          0.02194856466681049,
-          0.00563158575880915,
-          0.0011559665477999844,
-          0.0001977327400697609
+          0.10593748437359306,
+          0.14106801236282815,
+          0.063784904598659,
+          0.02172673452453194,
+          0.005550502067099731,
+          0.0011343839328304985,
+          0.00019319977597035448
         ],
         [
-          0.03979051767104576,
-          0.04083797114820054,
-          0.020956498999192698,
-          0.007169387344756572,
-          0.0018395289297058553,
-          0.0003775906108015892,
-          6.45883968186695e-05
+          0.03972539957750546,
+          0.04059439530083862,
+          0.020741200181330285,
+          0.00706497176558309,
+          0.0018048796216749911,
+          0.00036887229637428597,
+          6.282356701170849e-05
         ],
         [
-          0.008664913876683836,
-          0.008893010787722106,
-          0.004563556083537712,
-          0.0015612293462597226,
-          0.00040058186428592696,
-          8.222537214239334e-05,
-          1.406498152382904e-05
+          0.00861178121589286,
+          0.008800164495267835,
+          0.004496334335622307,
+          0.0015315639814511442,
+          0.0003912667610193118,
+          7.996514941987189e-05,
+          1.3619065385390662e-05
         ],
         [
-          0.0014151750885296082,
-          0.0014524284381722998,
-          0.0007453312261889388,
-          0.0002549838243924582,
-          6.542401728649945e-05,
-          1.3429250418069368e-05,
-          2.2971274448223043e-06
+          0.0014001641864994576,
+          0.0014307928699859107,
+          0.000731045778967048,
+          0.00024901248445593246,
+          6.361491222464634e-05,
+          1.3001298521048665e-05,
+          2.214283796600306e-06
         ],
         [
-          0.0001849039064620222,
-          0.00018977135355995433,
-          9.738346615022436e-05,
-          3.3315669274378534e-05,
-          8.548169389613674e-06,
-          1.7546386191250565e-06,
-          3.001380123431143e-07
+          0.00018211886252174648,
+          0.00018610272459369185,
+          9.508686695498083e-05,
+          3.2388966137041005e-05,
+          8.274369224325124e-06,
+          1.6910743188473667e-06,
+          2.880111134290451e-07
         ],
         [
-          2.013264112572323e-05,
-          2.066261676277792e-05,
-          1.0603271791795118e-05,
-          3.627464806981296e-06,
-          9.307387274607532e-07,
-          1.9104793565535027e-07,
-          3.2679519899342454e-08
+          1.974011357978434e-05,
+          2.017192986008318e-05,
+          1.0306596074928985e-05,
+          3.5106845135310085e-06,
+          8.968702419264574e-07,
+          1.8329786746783226e-07,
+          3.1217920058393846e-08
         ]
       ],
       "home_elo": 1546.9,
       "away_elo": 1539.5,
       "home_form": "LWDWW",
       "away_form": "LWWLW",
-      "home_attack_strength": 1.159,
-      "away_attack_strength": 2.053,
-      "home_defense_strength": 0.373,
-      "away_defense_strength": 0.331,
+      "home_attack_strength": 1.146,
+      "away_attack_strength": 2.044,
+      "home_defense_strength": 0.372,
+      "away_defense_strength": 0.327,
       "predictions": {
         "winner": {
           "pick": "no_pick",
@@ -22030,8 +21704,8 @@
       "expected_cards": 1.0,
       "red_card_probability": 0.05,
       "reasoning": {
-        "winner": "Model favours Wellington Phoenix win (42%). xG: Melbourne City FC 0.65 — Wellington Phoenix 1.03. Teams are closely matched on Elo. Home form: 84%, Away form: 88%.",
-        "over25": "Combined xG 1.68 goals expected. Poisson model gives Over 2.5 a 24% probability. Melbourne City FC scores 1.8/game at home, Wellington Phoenix concedes 0.5/game away.",
+        "winner": "Model favours Wellington Phoenix win (42%). xG: Melbourne City FC 0.65 — Wellington Phoenix 1.02. Teams are closely matched on Elo. Home form: 84%, Away form: 88%.",
+        "over25": "Combined xG 1.67 goals expected. Poisson model gives Over 2.5 a 24% probability. Melbourne City FC scores 1.8/game at home, Wellington Phoenix concedes 0.5/game away.",
         "btts": "Melbourne City FC scored in 75% of home games. Wellington Phoenix scored in 75% of away games. BTTS probability: 32%.",
         "corners": "Expected 4.0 total corners. Melbourne City FC avg 0.0 at home, Wellington Phoenix avg 0.0 away.",
         "cards": "Expected 1.0 total cards. Melbourne City FC avg 0.0 yellows at home, Wellington Phoenix avg 0.0 away."
@@ -31200,93 +30874,93 @@
       "is_featured": false,
       "home_xg_adjustment": 1.0,
       "away_xg_adjustment": 1.0,
-      "xg_home": 0.523,
-      "xg_away": 2.464,
-      "home_win_probability": 0.0519,
-      "draw_probability": 0.15864,
-      "away_win_probability": 0.78946,
+      "xg_home": 0.52,
+      "xg_away": 2.453,
+      "home_win_probability": 0.05204,
+      "draw_probability": 0.15948,
+      "away_win_probability": 0.78847,
       "most_likely_score": "0-2",
       "score_matrix": [
         [
-          0.05972009275242387,
-          0.11746502947355707,
-          0.15523478146908892,
-          0.12747404633871903,
-          0.07850833590345334,
-          0.03868118402675881,
-          0.015881901589320756
+          0.06041691025851257,
+          0.118500138765391,
+          0.15586327266535815,
+          0.12742680585945051,
+          0.07813382158863952,
+          0.038327220304204705,
+          0.01566730627850397
         ],
         [
-          0.0181736824514838,
-          0.07442691540899904,
-          0.08112889723577049,
-          0.0666205647199052,
-          0.04103007493157002,
-          0.02021558425351813,
-          0.008300209204115715
+          0.018365665005315876,
+          0.07472713828797985,
+          0.08109763190285449,
+          0.06630177860010401,
+          0.040654015497052526,
+          0.019942137431975253,
+          0.00815189759431885
         ],
         [
-          0.0069864109449328474,
-          0.017211079838696606,
-          0.021199817155676634,
-          0.01740864031179258,
-          0.010721581533459815,
-          0.00528254055548534,
-          0.002168930226793885
+          0.007014488909890903,
+          0.01720419251897176,
+          0.02109806174277974,
+          0.017248826947706106,
+          0.010576399198390752,
+          0.00518807315270082,
+          0.002120767705915011
         ],
         [
-          0.0012170807990200807,
-          0.0029982883868679457,
-          0.003693153839114532,
-          0.003032704778967644,
-          0.001867773184594374,
-          0.0009202548677428073,
-          0.0003778425509538187
+          0.001216575763002957,
+          0.002983852980522192,
+          0.003659196114261867,
+          0.002991594266436426,
+          0.0018343447526822324,
+          0.0008998066908855263,
+          0.00036782075260501237
         ],
         [
-          0.0001590178794611682,
-          0.0003917418315009676,
-          0.00048252958430755404,
-          0.0003962385105175165,
-          0.0002440341934305136,
-          0.00012023604164168938,
-          4.9367076755504144e-05
+          0.00015824993874884218,
+          0.00038813411031437704,
+          0.0004759815036283395,
+          0.0003891410825548406,
+          0.00023860819324535384,
+          0.00011704520018297193,
+          4.7845447312396244e-05
         ],
         [
-          1.6621204448339642e-05,
-          4.094647151884972e-05,
-          5.0435981792265793e-05,
-          4.1416482951060204e-05,
-          2.550746013680009e-05,
-          1.2567566848189667e-05,
-          5.160050420433912e-06
+          1.6467888889843997e-05,
+          4.039021723199485e-05,
+          4.953183917380645e-05,
+          4.049500531028554e-05,
+          2.483017210393493e-05,
+          1.2180019574995459e-05,
+          4.978918263443506e-06
         ],
         [
-          1.4477640200461869e-06,
-          3.566578366633253e-06,
-          4.393147318625348e-06,
-          3.6075179773985058e-06,
-          2.2217874248283205e-06,
-          1.0946782562530729e-06,
-          4.494581222165688e-07
+          1.4280751419365659e-06,
+          3.502590137221661e-06,
+          4.29534038829569e-06,
+          3.5116772309456504e-06,
+          2.1532420936787204e-06,
+          1.0562363700473427e-06,
+          4.317656897808351e-07
         ]
       ],
-      "home_elo": 1523.7,
+      "home_elo": 1510.8,
       "away_elo": 1539.5,
-      "home_form": "WWWLD",
+      "home_form": "WWLDL",
       "away_form": "LWWLW",
-      "home_attack_strength": 0.927,
-      "away_attack_strength": 2.053,
-      "home_defense_strength": 0.896,
-      "away_defense_strength": 0.331,
+      "home_attack_strength": 0.917,
+      "away_attack_strength": 2.044,
+      "home_defense_strength": 0.892,
+      "away_defense_strength": 0.327,
       "predictions": {
         "winner": {
           "pick": "away",
-          "confidence": 65.6
+          "confidence": 65.4
         },
         "over15": {
           "pick": "over",
-          "confidence": 66.6
+          "confidence": 66.4
         },
         "over25": {
           "pick": "no_pick",
@@ -31314,22 +30988,22 @@
         },
         "fh_over05": {
           "pick": "over",
-          "confidence": 54.1
+          "confidence": 53.8
         }
       },
       "expected_corners": 4.0,
       "expected_cards": 1.0,
       "red_card_probability": 0.05,
       "reasoning": {
-        "winner": "Model favours Wellington Phoenix win (79%). xG: Macarthur FC 0.52 — Wellington Phoenix 2.46. Teams are closely matched on Elo. Home form: 40%, Away form: 88%.",
-        "over25": "Combined xG 2.99 goals expected. Poisson model gives Over 2.5 a 57% probability. Macarthur FC scores 1.4/game at home, Wellington Phoenix concedes 0.5/game away.",
+        "winner": "Model favours Wellington Phoenix win (79%). xG: Macarthur FC 0.52 — Wellington Phoenix 2.45. Teams are closely matched on Elo. Home form: 40%, Away form: 88%.",
+        "over25": "Combined xG 2.97 goals expected. Poisson model gives Over 2.5 a 57% probability. Macarthur FC scores 1.4/game at home, Wellington Phoenix concedes 0.5/game away.",
         "btts": "Macarthur FC scored in 80% of home games. Wellington Phoenix scored in 75% of away games. BTTS probability: 38%.",
         "corners": "Expected 4.0 total corners. Macarthur FC avg 0.0 at home, Wellington Phoenix avg 0.0 away.",
         "cards": "Expected 1.0 total cards. Macarthur FC avg 0.0 yellows at home, Wellington Phoenix avg 0.0 away."
       },
       "no_prediction_reason": null,
       "data_freshness_score": 100.0,
-      "home_matches_used": 9,
+      "home_matches_used": 10,
       "away_matches_used": 8,
       "ml_used": false
     },
@@ -31660,6 +31334,332 @@
       "ml_used": false
     },
     {
+      "league_id": 188,
+      "league_name": "A-League",
+      "home_team_id": "team_188_melbourne_victory",
+      "home_team_name": "Melbourne Victory",
+      "away_team_id": "team_188_auckland_fc",
+      "away_team_name": "Auckland FC",
+      "match_date": "2027-01-15T08:40:00+00:00",
+      "season": 2025,
+      "referee_name": null,
+      "venue": "Melbourne Rectangular Stadium",
+      "data_source": "espn",
+      "home_corners": null,
+      "away_corners": null,
+      "home_yellow_cards": null,
+      "away_yellow_cards": null,
+      "home_red_cards": null,
+      "away_red_cards": null,
+      "id": "188_team_188_melbourne_victory_team_188_auckland_fc_20270115",
+      "api_fixture_id": "espn_401892097",
+      "fixture_date": "2027-01-15T08:40:00+00:00",
+      "league_country": "Australia",
+      "league_logo": null,
+      "round": "",
+      "home_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5328.png",
+      "away_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22344.png",
+      "status": "NS",
+      "is_featured": false,
+      "home_xg_adjustment": 1.0,
+      "away_xg_adjustment": 1.0,
+      "xg_home": 2.23,
+      "xg_away": 1.672,
+      "home_win_probability": 0.49327,
+      "draw_probability": 0.2245,
+      "away_win_probability": 0.28222,
+      "most_likely_score": "1-1",
+      "score_matrix": [
+        [
+          0.030294139119722195,
+          0.02423135026931399,
+          0.028528591972544735,
+          0.01590192462560085,
+          0.00664783615263018,
+          0.002223314551048413,
+          0.0006196411733849026
+        ],
+        [
+          0.035603026040626665,
+          0.08596249537463908,
+          0.06360498910227332,
+          0.03545361591942224,
+          0.014821465652727213,
+          0.00495691823579844,
+          0.0013815007105291437
+        ],
+        [
+          0.05071317626036469,
+          0.08480303975673523,
+          0.07090421151162479,
+          0.0395222248676209,
+          0.016522356978372503,
+          0.005525767459400772,
+          0.0015400398611076461
+        ],
+        [
+          0.037688634458212,
+          0.0630232811671621,
+          0.05269405519957384,
+          0.029371827912407493,
+          0.012278960192691576,
+          0.004106598033008728,
+          0.001144515166598328
+        ],
+        [
+          0.021006865553521995,
+          0.035127873780842665,
+          0.029370576805446528,
+          0.01637124955273321,
+          0.006844038517524935,
+          0.002288932830862369,
+          0.0006379290885520323
+        ],
+        [
+          0.009367033997966387,
+          0.015663640400947778,
+          0.013096441769266,
+          0.007299996791950403,
+          0.0030517804435749897,
+          0.001020643065055203,
+          0.00028445478672360755
+        ],
+        [
+          0.0034806607112766595,
+          0.005820392853381459,
+          0.004866457230079794,
+          0.002712578179144408,
+          0.0011339995447545127,
+          0.00037925689364914184,
+          0.0001056994776039453
+        ]
+      ],
+      "home_elo": 1488.6,
+      "away_elo": 1482.3,
+      "home_form": "DDWDL",
+      "away_form": "WLWLL",
+      "home_attack_strength": 0.818,
+      "away_attack_strength": 1.338,
+      "home_defense_strength": 0.929,
+      "away_defense_strength": 1.571,
+      "predictions": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "over15": {
+          "pick": "over",
+          "confidence": 81.9
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 58.8
+        },
+        "over35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "btts": {
+          "pick": "yes",
+          "confidence": 57.2
+        },
+        "corners_85": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "corners_95": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "cards_35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "fh_over05": {
+          "pick": "over",
+          "confidence": 67.3
+        }
+      },
+      "expected_corners": 4.0,
+      "expected_cards": 1.0,
+      "red_card_probability": 0.05,
+      "reasoning": {
+        "winner": "Model favours Melbourne Victory win (49%). xG: Melbourne Victory 2.23 — Auckland FC 1.67. Teams are closely matched on Elo. Home form: 42%, Away form: 49%.",
+        "over25": "Combined xG 3.90 goals expected. Poisson model gives Over 2.5 a 74% probability. Melbourne Victory scores 1.2/game at home, Auckland FC concedes 2.4/game away.",
+        "btts": "Melbourne Victory scored in 100% of home games. Auckland FC scored in 80% of away games. BTTS probability: 73%.",
+        "corners": "Expected 4.0 total corners. Melbourne Victory avg 0.0 at home, Auckland FC avg 0.0 away.",
+        "cards": "Expected 1.0 total cards. Melbourne Victory avg 0.0 yellows at home, Auckland FC avg 0.0 away."
+      },
+      "no_prediction_reason": null,
+      "data_freshness_score": 100.0,
+      "home_matches_used": 9,
+      "away_matches_used": 10,
+      "ml_used": false
+    },
+    {
+      "league_id": 203,
+      "league_name": "Turkey Super Lig",
+      "home_team_id": "team_203_gaziantep_fk",
+      "home_team_name": "Gaziantep FK",
+      "away_team_id": "team_203_galatasaray",
+      "away_team_name": "Galatasaray",
+      "match_date": "2027-01-15T17:00:00+00:00",
+      "season": 2025,
+      "referee_name": null,
+      "venue": "Gaziantep Stadium",
+      "data_source": "espn",
+      "home_corners": null,
+      "away_corners": null,
+      "home_yellow_cards": null,
+      "away_yellow_cards": null,
+      "home_red_cards": null,
+      "away_red_cards": null,
+      "id": "203_team_203_gaziantep_fk_team_203_galatasaray_20270115",
+      "api_fixture_id": "espn_401888213",
+      "fixture_date": "2027-01-15T17:00:00+00:00",
+      "league_country": "Turkey",
+      "league_logo": null,
+      "round": "",
+      "home_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20070.png",
+      "away_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+      "status": "NS",
+      "is_featured": false,
+      "home_xg_adjustment": 1.0,
+      "away_xg_adjustment": 1.0,
+      "xg_home": 0.456,
+      "xg_away": 3.953,
+      "home_win_probability": 0.01342,
+      "draw_probability": 0.05805,
+      "away_win_probability": 0.92853,
+      "most_likely_score": "0-3",
+      "score_matrix": [
+        [
+          0.016787198871090186,
+          0.05057370626866478,
+          0.10627419543681564,
+          0.14005129843399958,
+          0.13842282770828465,
+          0.1094506338463528,
+          0.07211865176490333
+        ],
+        [
+          0.003015387225470476,
+          0.02771560612109423,
+          0.048483784267810075,
+          0.06389337422683933,
+          0.06315044295337748,
+          0.049932920193563074,
+          0.032901544344635915
+        ],
+        [
+          0.0014151551541059268,
+          0.005594800769936752,
+          0.011059492510226164,
+          0.014574528461136646,
+          0.014405060607532666,
+          0.011390050616595052,
+          0.007505073887063776
+        ],
+        [
+          0.00021520456875769037,
+          0.0008508089614669273,
+          0.0016818320658598099,
+          0.002216368363020373,
+          0.002190597156063086,
+          0.0017321004866220685,
+          0.0011413067921733112
+        ],
+        [
+          2.4544838571133567e-05,
+          9.703775684052839e-05,
+          0.00019181886703699432,
+          0.0002527846132567695,
+          0.00024984531639053004,
+          0.00019755215736608897,
+          0.00013017005696367752
+        ],
+        [
+          2.2395401880573784e-06,
+          8.853998186766909e-06,
+          1.7502093579144846e-05,
+          2.306477994020605e-05,
+          2.2796590217242623e-05,
+          1.8025215133381054e-05,
+          1.1877082548618714e-05
+        ],
+        [
+          1.7028496097691116e-07,
+          6.732197724172374e-07,
+          1.3307835858592638e-06,
+          1.7537462256776451e-06,
+          1.7333542377362054e-06,
+          1.370559488932726e-06,
+          9.030820474203846e-07
+        ]
+      ],
+      "home_elo": 1377.2,
+      "away_elo": 1585.1,
+      "home_form": "LLLLD",
+      "away_form": "WDWWD",
+      "home_attack_strength": 0.354,
+      "away_attack_strength": 1.521,
+      "home_defense_strength": 1.977,
+      "away_defense_strength": 0.59,
+      "predictions": {
+        "winner": {
+          "pick": "away",
+          "confidence": 82.0
+        },
+        "over15": {
+          "pick": "over",
+          "confidence": 85.0
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 66.7
+        },
+        "over35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "corners_85": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "corners_95": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "cards_35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "fh_over05": {
+          "pick": "over",
+          "confidence": 73.5
+        }
+      },
+      "expected_corners": 4.0,
+      "expected_cards": 1.0,
+      "red_card_probability": 0.05,
+      "reasoning": {
+        "winner": "Model favours Galatasaray win (93%). xG: Gaziantep FK 0.46 — Galatasaray 3.95. Elo gap of 208 pts favours away. Home form: 0%, Away form: 75%.",
+        "over25": "Combined xG 4.41 goals expected. Poisson model gives Over 2.5 a 79% probability. Gaziantep FK scores 0.6/game at home, Galatasaray concedes 1.0/game away.",
+        "btts": "Gaziantep FK scored in 60% of home games. Galatasaray scored in 80% of away games. BTTS probability: 36%.",
+        "corners": "Expected 4.0 total corners. Gaziantep FK avg 0.0 at home, Galatasaray avg 0.0 away.",
+        "cards": "Expected 1.0 total cards. Gaziantep FK avg 0.0 yellows at home, Galatasaray avg 0.0 away."
+      },
+      "no_prediction_reason": null,
+      "data_freshness_score": 100.0,
+      "home_matches_used": 11,
+      "away_matches_used": 11,
+      "ml_used": false
+    },
+    {
       "league_id": 79,
       "league_name": "2. Bundesliga",
       "home_team_id": "team_79_dsc_arminia_bielefeld",
@@ -31986,6 +31986,169 @@
       "ml_used": false
     },
     {
+      "league_id": 135,
+      "league_name": "Serie A",
+      "home_team_id": "team_135_parma",
+      "home_team_name": "Parma",
+      "away_team_id": "team_135_internazionale",
+      "away_team_name": "Internazionale",
+      "match_date": "2027-01-15T17:30:00+00:00",
+      "season": 2025,
+      "referee_name": null,
+      "venue": "Ennio Tardini",
+      "data_source": "espn",
+      "home_corners": null,
+      "away_corners": null,
+      "home_yellow_cards": null,
+      "away_yellow_cards": null,
+      "home_red_cards": null,
+      "away_red_cards": null,
+      "id": "135_team_135_parma_team_135_internazionale_20270115",
+      "api_fixture_id": "espn_401875129",
+      "fixture_date": "2027-01-15T17:30:00+00:00",
+      "league_country": "Italy",
+      "league_logo": null,
+      "round": "",
+      "home_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
+      "away_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+      "status": "NS",
+      "is_featured": false,
+      "home_xg_adjustment": 1.0,
+      "away_xg_adjustment": 1.0,
+      "xg_home": 1.297,
+      "xg_away": 3.995,
+      "home_win_probability": 0.07723,
+      "draw_probability": 0.11117,
+      "away_win_probability": 0.8116,
+      "most_likely_score": "1-3",
+      "score_matrix": [
+        [
+          0.00946740431670855,
+          0.018789878385741386,
+          0.04514459735589563,
+          0.06011839838799232,
+          0.06004409225723265,
+          0.047975902374873224,
+          0.0319444028845612
+        ],
+        [
+          0.003526318040332697,
+          0.03312077026033982,
+          0.05854837717486453,
+          0.07796801544646564,
+          0.0778716472512678,
+          0.062220318533458545,
+          0.04142894295781929
+        ],
+        [
+          0.004757493397691826,
+          0.01900645260977139,
+          0.03796592140125194,
+          0.05055866087306221,
+          0.05049617054453381,
+          0.04034700596306686,
+          0.026864758136264377
+        ],
+        [
+          0.00205667665065288,
+          0.008216538421939274,
+          0.016412765618205767,
+          0.021856639329516113,
+          0.021829624599524398,
+          0.01744211460771581,
+          0.011613704143257115
+        ],
+        [
+          0.0006668299604040902,
+          0.002664023043593734,
+          0.005321460640803934,
+          0.007086511112012221,
+          0.00707775220899021,
+          0.005655203305553436,
+          0.0037654756626592494
+        ],
+        [
+          0.00017296338574228104,
+          0.0006909984144026806,
+          0.0013802886855443267,
+          0.0018381102047232076,
+          0.0018358383069201198,
+          0.0014668553737398362,
+          0.0009766948970754558
+        ],
+        [
+          3.7386258596449597e-05,
+          0.00014936019724479845,
+          0.00029835117712372056,
+          0.0003973098881456278,
+          0.00039681881450939874,
+          0.0003170626782707775,
+          0.00021111385993740755
+        ]
+      ],
+      "home_elo": 1437.8,
+      "away_elo": 1577.5,
+      "home_form": "LLLWL",
+      "away_form": "DWDDW",
+      "home_attack_strength": 0.54,
+      "away_attack_strength": 2.179,
+      "home_defense_strength": 1.332,
+      "away_defense_strength": 1.388,
+      "predictions": {
+        "winner": {
+          "pick": "away",
+          "confidence": 71.2
+        },
+        "over15": {
+          "pick": "over",
+          "confidence": 85.0
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 79.9
+        },
+        "over35": {
+          "pick": "over",
+          "confidence": 60.4
+        },
+        "btts": {
+          "pick": "yes",
+          "confidence": 56.1
+        },
+        "corners_85": {
+          "pick": "under",
+          "confidence": 54.7
+        },
+        "corners_95": {
+          "pick": "under",
+          "confidence": 55.5
+        },
+        "cards_35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "fh_over05": {
+          "pick": "over",
+          "confidence": 75.0
+        }
+      },
+      "expected_corners": 4.0,
+      "expected_cards": 1.0,
+      "red_card_probability": 0.05,
+      "reasoning": {
+        "winner": "Model favours Internazionale win (81%). xG: Parma 1.30 — Internazionale 4.00. Elo gap of 140 pts favours away. Home form: 43%, Away form: 63%.",
+        "over25": "Combined xG 5.29 goals expected. Poisson model gives Over 2.5 a 89% probability. Parma scores 0.8/game at home, Internazionale concedes 2.1/game away.",
+        "btts": "Parma scored in 67% of home games. Internazionale scored in 100% of away games. BTTS probability: 72%.",
+        "corners": "Expected 4.0 total corners. Parma avg 0.0 at home, Internazionale avg 0.0 away.",
+        "cards": "Expected 1.0 total cards. Parma avg 0.0 yellows at home, Internazionale avg 0.0 away."
+      },
+      "no_prediction_reason": null,
+      "data_freshness_score": 100.0,
+      "home_matches_used": 12,
+      "away_matches_used": 12,
+      "ml_used": false
+    },
+    {
       "league_id": 78,
       "league_name": "Bundesliga",
       "home_team_id": "team_78_vfb_stuttgart",
@@ -32146,6 +32309,1473 @@
       "data_freshness_score": 100.0,
       "home_matches_used": 54,
       "away_matches_used": 49,
+      "ml_used": false
+    },
+    {
+      "league_id": 78,
+      "league_name": "Bundesliga",
+      "home_team_id": "team_78_vfb_stuttgart",
+      "home_team_name": "VfB Stuttgart",
+      "away_team_id": "team_78_mainz",
+      "away_team_name": "Mainz",
+      "match_date": "2027-01-15T19:30:00+00:00",
+      "season": 2025,
+      "referee_name": null,
+      "venue": "MHPArena",
+      "data_source": "espn",
+      "home_corners": null,
+      "away_corners": null,
+      "home_yellow_cards": null,
+      "away_yellow_cards": null,
+      "home_red_cards": null,
+      "away_red_cards": null,
+      "id": "78_team_78_vfb_stuttgart_team_78_mainz_20270115",
+      "api_fixture_id": "espn_401884672",
+      "fixture_date": "2027-01-15T19:30:00+00:00",
+      "league_country": "Germany",
+      "league_logo": null,
+      "round": "",
+      "home_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+      "away_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
+      "status": "NS",
+      "is_featured": false,
+      "home_xg_adjustment": 1.0,
+      "away_xg_adjustment": 1.0,
+      "xg_home": 2.719,
+      "xg_away": 1.412,
+      "home_win_probability": 0.63545,
+      "draw_probability": 0.18953,
+      "away_win_probability": 0.17502,
+      "most_likely_score": "2-1",
+      "score_matrix": [
+        [
+          0.024632019306206863,
+          0.015003621150947938,
+          0.0163840720065814,
+          0.007712363896802403,
+          0.0027227918456172607,
+          0.0007690088832694808,
+          0.00018099518682734904
+        ],
+        [
+          0.03646884642792869,
+          0.07128117619894651,
+          0.04454032050618275,
+          0.020966165168579878,
+          0.007401946318759981,
+          0.002090561010667283,
+          0.0004920378540895239
+        ],
+        [
+          0.06071709551805466,
+          0.085742848640566,
+          0.06054173071250494,
+          0.028498401252722575,
+          0.01006114540007808,
+          0.002841609137687095,
+          0.0006688057679897407
+        ],
+        [
+          0.0550200807526631,
+          0.07769769643813916,
+          0.05486117022375528,
+          0.025824429262765704,
+          0.009117119777443476,
+          0.002574984242725492,
+          0.0006060524972196722
+        ],
+        [
+          0.0373932077144081,
+          0.052805558663265646,
+          0.03728520761091554,
+          0.017551014726235145,
+          0.006196253239388073,
+          0.001750032339690844,
+          0.00041189046988583417
+        ],
+        [
+          0.020330787800309693,
+          0.028710524543899846,
+          0.02027206785300566,
+          0.009542534002551149,
+          0.0033689195837146835,
+          0.0009514972990194892,
+          0.0002239459584258161
+        ],
+        [
+          0.009211586761472079,
+          0.013008324635579466,
+          0.009184981600150592,
+          0.0043235845434114635,
+          0.0015264088800994466,
+          0.0004311097046170958,
+          0.00010146668423193128
+        ]
+      ],
+      "home_elo": 1542.0,
+      "away_elo": 1474.2,
+      "home_form": "DLLWL",
+      "away_form": "LWWLD",
+      "home_attack_strength": 0.917,
+      "away_attack_strength": 1.412,
+      "home_defense_strength": 0.706,
+      "away_defense_strength": 1.153,
+      "predictions": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "over15": {
+          "pick": "over",
+          "confidence": 84.8
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 64.1
+        },
+        "over35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "btts": {
+          "pick": "yes",
+          "confidence": 55.4
+        },
+        "corners_85": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "corners_95": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "cards_35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "fh_over05": {
+          "pick": "over",
+          "confidence": 70.8
+        }
+      },
+      "expected_corners": 4.0,
+      "expected_cards": 1.0,
+      "red_card_probability": 0.05,
+      "reasoning": {
+        "winner": "Model favours VfB Stuttgart win (64%). xG: VfB Stuttgart 2.72 — Mainz 1.41. Elo gap of 68 pts favours home. Home form: 69%, Away form: 57%.",
+        "over25": "Combined xG 4.13 goals expected. Poisson model gives Over 2.5 a 78% probability. VfB Stuttgart scores 1.8/game at home, Mainz concedes 2.2/game away.",
+        "btts": "VfB Stuttgart scored in 83% of home games. Mainz scored in 100% of away games. BTTS probability: 71%.",
+        "corners": "Expected 4.0 total corners. VfB Stuttgart avg 0.0 at home, Mainz avg 0.0 away.",
+        "cards": "Expected 1.0 total cards. VfB Stuttgart avg 0.0 yellows at home, Mainz avg 0.0 away."
+      },
+      "no_prediction_reason": null,
+      "data_freshness_score": 100.0,
+      "home_matches_used": 54,
+      "away_matches_used": 11,
+      "ml_used": false
+    },
+    {
+      "league_id": 135,
+      "league_name": "Serie A",
+      "home_team_id": "team_135_atalanta",
+      "home_team_name": "Atalanta",
+      "away_team_id": "team_135_as_roma",
+      "away_team_name": "AS Roma",
+      "match_date": "2027-01-15T19:45:00+00:00",
+      "season": 2025,
+      "referee_name": null,
+      "venue": "New Balance Arena",
+      "data_source": "espn",
+      "home_corners": null,
+      "away_corners": null,
+      "home_yellow_cards": null,
+      "away_yellow_cards": null,
+      "home_red_cards": null,
+      "away_red_cards": null,
+      "id": "135_team_135_atalanta_team_135_as_roma_20270115",
+      "api_fixture_id": "espn_401875030",
+      "fixture_date": "2027-01-15T19:45:00+00:00",
+      "league_country": "Italy",
+      "league_logo": null,
+      "round": "",
+      "home_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+      "away_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+      "status": "NS",
+      "is_featured": false,
+      "home_xg_adjustment": 1.0,
+      "away_xg_adjustment": 1.0,
+      "xg_home": 2.367,
+      "xg_away": 3.955,
+      "home_win_probability": 0.21167,
+      "draw_probability": 0.15667,
+      "away_win_probability": 0.63165,
+      "most_likely_score": "2-3",
+      "score_matrix": [
+        [
+          0.004503060389279479,
+          0.005560430406183591,
+          0.015883460269692402,
+          0.020938778275764815,
+          0.0207023105279312,
+          0.01637481062363412,
+          0.010793256731662825
+        ],
+        [
+          0.0023361577234489433,
+          0.021487492882031053,
+          0.037601466087867845,
+          0.049569095643464726,
+          0.04900929734699363,
+          0.038764656813144185,
+          0.02555125080318097
+        ],
+        [
+          0.005691273968548529,
+          0.02250800298750849,
+          0.04450762705198799,
+          0.05867331920112242,
+          0.05801070424495419,
+          0.04588445791464508,
+          0.0302441808732217
+        ],
+        [
+          0.004491050050210225,
+          0.01776132523329604,
+          0.03512148278420453,
+          0.04629979414106542,
+          0.04577691702275859,
+          0.03620795592695575,
+          0.023866032593031234
+        ],
+        [
+          0.002657954615911399,
+          0.010511750227841031,
+          0.02078607591548872,
+          0.027401776906768576,
+          0.027092320624914613,
+          0.021429087298696126,
+          0.014124721565098097
+        ],
+        [
+          0.0012584536197567456,
+          0.0049769661396830665,
+          0.009841519610527939,
+          0.012973835267787436,
+          0.012827317951154455,
+          0.010145964237948593,
+          0.006687588597354138
+        ],
+        [
+          0.0004965301462755944,
+          0.00196369074437816,
+          0.003883028420812309,
+          0.005118901660050973,
+          0.005061092406283048,
+          0.004003148807462089,
+          0.002638626718016914
+        ]
+      ],
+      "home_elo": 1519.5,
+      "away_elo": 1570.9,
+      "home_form": "DWDWD",
+      "away_form": "WWLLL",
+      "home_attack_strength": 1.727,
+      "away_attack_strength": 1.695,
+      "home_defense_strength": 1.695,
+      "away_defense_strength": 0.791,
+      "predictions": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "over15": {
+          "pick": "over",
+          "confidence": 85.0
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 88.0
+        },
+        "over35": {
+          "pick": "over",
+          "confidence": 76.3
+        },
+        "btts": {
+          "pick": "yes",
+          "confidence": 80.4
+        },
+        "corners_85": {
+          "pick": "under",
+          "confidence": 54.7
+        },
+        "corners_95": {
+          "pick": "under",
+          "confidence": 55.5
+        },
+        "cards_35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "fh_over05": {
+          "pick": "over",
+          "confidence": 75.0
+        }
+      },
+      "expected_corners": 4.0,
+      "expected_cards": 1.0,
+      "red_card_probability": 0.05,
+      "reasoning": {
+        "winner": "Model favours AS Roma win (63%). xG: Atalanta 2.37 — AS Roma 3.96. Elo gap of 51 pts favours away. Home form: 53%, Away form: 37%.",
+        "over25": "Combined xG 6.32 goals expected. Poisson model gives Over 2.5 a 94% probability. Atalanta scores 2.7/game at home, AS Roma concedes 1.2/game away.",
+        "btts": "Atalanta scored in 83% of home games. AS Roma scored in 78% of away games. BTTS probability: 89%.",
+        "corners": "Expected 4.0 total corners. Atalanta avg 0.0 at home, AS Roma avg 0.0 away.",
+        "cards": "Expected 1.0 total cards. Atalanta avg 0.0 yellows at home, AS Roma avg 0.0 away."
+      },
+      "no_prediction_reason": null,
+      "data_freshness_score": 100.0,
+      "home_matches_used": 12,
+      "away_matches_used": 18,
+      "ml_used": false
+    },
+    {
+      "league_id": 61,
+      "league_name": "Ligue 1",
+      "home_team_id": "team_61_marseille",
+      "home_team_name": "Marseille",
+      "away_team_id": "team_61_lille",
+      "away_team_name": "Lille",
+      "match_date": "2027-01-15T19:45:00+00:00",
+      "season": 2025,
+      "referee_name": null,
+      "venue": "Stade Vélodrome",
+      "data_source": "espn",
+      "home_corners": null,
+      "away_corners": null,
+      "home_yellow_cards": null,
+      "away_yellow_cards": null,
+      "home_red_cards": null,
+      "away_red_cards": null,
+      "id": "61_team_61_marseille_team_61_lille_20270115",
+      "api_fixture_id": "espn_401876355",
+      "fixture_date": "2027-01-15T19:45:00+00:00",
+      "league_country": "France",
+      "league_logo": null,
+      "round": "",
+      "home_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
+      "away_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+      "status": "NS",
+      "is_featured": false,
+      "home_xg_adjustment": 1.0,
+      "away_xg_adjustment": 1.0,
+      "xg_home": 2.175,
+      "xg_away": 1.121,
+      "home_win_probability": 0.59886,
+      "draw_probability": 0.22491,
+      "away_win_probability": 0.17623,
+      "most_likely_score": "1-1",
+      "score_matrix": [
+        [
+          0.049125338766443344,
+          0.030003103544285297,
+          0.023452033531178307,
+          0.00876608680487172,
+          0.0024574930070046636,
+          0.0005511487179087043,
+          0.00010300636610378223
+        ],
+        [
+          0.06928952494001728,
+          0.10278303282950149,
+          0.05099874680661094,
+          0.019062715429435266,
+          0.00534405954505519,
+          0.0011985269371223696,
+          0.00022399744471676626
+        ],
+        [
+          0.0881953060982428,
+          0.09889901973894,
+          0.05545088813699418,
+          0.020726872071451446,
+          0.005810590780867538,
+          0.0013031571809315847,
+          0.00024355220525442073
+        ],
+        [
+          0.06392978074809828,
+          0.07168853908244725,
+          0.04019446473644011,
+          0.01502420532047083,
+          0.0042118998285917185,
+          0.0009446143626335908,
+          0.00017654271833114223
+        ],
+        [
+          0.034755394424964864,
+          0.03897343964587396,
+          0.02185170133962759,
+          0.008167901965628941,
+          0.0022897973074231387,
+          0.0005135391419873412,
+          9.597736354878464e-05
+        ],
+        [
+          0.015115802713536594,
+          0.016950313311127146,
+          0.009503733502954423,
+          0.0035523807667471076,
+          0.0009958777601480335,
+          0.00022334824519740302,
+          4.174243786819789e-05
+        ],
+        [
+          0.005478465896084444,
+          0.006143353096279576,
+          0.003444466752320378,
+          0.0012875000586705177,
+          0.000360938975523548,
+          8.094877708138567e-05,
+          1.512883745668055e-05
+        ]
+      ],
+      "home_elo": 1565.0,
+      "away_elo": 1492.7,
+      "home_form": "WLWWW",
+      "away_form": "WLLDL",
+      "home_attack_strength": 1.412,
+      "away_attack_strength": 0.714,
+      "home_defense_strength": 1.121,
+      "away_defense_strength": 0.824,
+      "predictions": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "over15": {
+          "pick": "over",
+          "confidence": 75.2
+        },
+        "over25": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "over35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "corners_85": {
+          "pick": "under",
+          "confidence": 54.7
+        },
+        "corners_95": {
+          "pick": "under",
+          "confidence": 55.5
+        },
+        "cards_35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "fh_over05": {
+          "pick": "over",
+          "confidence": 60.9
+        }
+      },
+      "expected_corners": 4.0,
+      "expected_cards": 1.0,
+      "red_card_probability": 0.05,
+      "reasoning": {
+        "winner": "Model favours Marseille win (60%). xG: Marseille 2.17 — Lille 1.12. Elo gap of 72 pts favours home. Home form: 60%, Away form: 29%.",
+        "over25": "Combined xG 3.30 goals expected. Poisson model gives Over 2.5 a 64% probability. Marseille scores 2.3/game at home, Lille concedes 1.3/game away.",
+        "btts": "Marseille scored in 100% of home games. Lille scored in 83% of away games. BTTS probability: 61%.",
+        "corners": "Expected 4.0 total corners. Marseille avg 0.0 at home, Lille avg 0.0 away.",
+        "cards": "Expected 1.0 total cards. Marseille avg 0.0 yellows at home, Lille avg 0.0 away."
+      },
+      "no_prediction_reason": null,
+      "data_freshness_score": 100.0,
+      "home_matches_used": 14,
+      "away_matches_used": 12,
+      "ml_used": false
+    },
+    {
+      "league_id": 40,
+      "league_name": "Championship",
+      "home_team_id": "team_40_west_ham_united",
+      "home_team_name": "West Ham United",
+      "away_team_id": "team_40_swansea_city",
+      "away_team_name": "Swansea City",
+      "match_date": "2027-01-15T20:00:00+00:00",
+      "season": 2025,
+      "referee_name": null,
+      "venue": "London Stadium",
+      "data_source": "espn",
+      "home_corners": null,
+      "away_corners": null,
+      "home_yellow_cards": null,
+      "away_yellow_cards": null,
+      "home_red_cards": null,
+      "away_red_cards": null,
+      "id": "40_team_40_west_ham_united_team_40_swansea_city_20270115",
+      "api_fixture_id": "espn_401880575",
+      "fixture_date": "2027-01-15T20:00:00+00:00",
+      "league_country": "England",
+      "league_logo": null,
+      "round": "",
+      "home_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
+      "away_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/318.png",
+      "status": "NS",
+      "is_featured": false,
+      "home_xg_adjustment": 1.0,
+      "away_xg_adjustment": 1.0,
+      "xg_home": 2.627,
+      "xg_away": 1.391,
+      "home_win_probability": 0.62438,
+      "draw_probability": 0.19535,
+      "away_win_probability": 0.18027,
+      "most_likely_score": "2-1",
+      "score_matrix": [
+        [
+          0.027026624754705787,
+          0.0167851869471085,
+          0.017734118752739236,
+          0.00822503917100222,
+          0.002861064185416798,
+          0.000796172575268333,
+          0.00018463140767703085
+        ],
+        [
+          0.0394250716621192,
+          0.07567519638998454,
+          0.04659021717706319,
+          0.0216084242250636,
+          0.007516449146112585,
+          0.002091665997581287,
+          0.000485054684775418
+        ],
+        [
+          0.06322380403272022,
+          0.08796911850416632,
+          0.0611997801207526,
+          0.028384302359098723,
+          0.00987342542926316,
+          0.002747561760691893,
+          0.0006371560781092662
+        ],
+        [
+          0.05536617112121863,
+          0.07703606802848804,
+          0.05359369861694725,
+          0.024856621103610834,
+          0.008646328234002902,
+          0.0024060870258590635,
+          0.0005579685213699783
+        ],
+        [
+          0.03636383026364903,
+          0.05059635595594354,
+          0.03519969180171361,
+          0.016325527527641076,
+          0.005678803607652426,
+          0.001580288801556219,
+          0.00036646696335808555
+        ],
+        [
+          0.019106658447424502,
+          0.026584858771077014,
+          0.018494984819634387,
+          0.008577926917574483,
+          0.002983815514887648,
+          0.000830331627903561,
+          0.00019255284854156996
+        ],
+        [
+          0.008366014488841148,
+          0.011640408723201193,
+          0.008098187937871218,
+          0.0037559189679408304,
+          0.0013064892481470997,
+          0.00036356783415054006,
+          8.431091837429856e-05
+        ]
+      ],
+      "home_elo": 1542.0,
+      "away_elo": 1497.4,
+      "home_form": "LWWDW",
+      "away_form": "LDDDD",
+      "home_attack_strength": 1.076,
+      "away_attack_strength": 1.138,
+      "home_defense_strength": 0.963,
+      "away_defense_strength": 1.292,
+      "predictions": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "over15": {
+          "pick": "over",
+          "confidence": 85.0
+        },
+        "over25": {
+          "pick": "over",
+          "confidence": 65.4
+        },
+        "over35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "btts": {
+          "pick": "yes",
+          "confidence": 57.6
+        },
+        "corners_85": {
+          "pick": "under",
+          "confidence": 57.7
+        },
+        "corners_95": {
+          "pick": "under",
+          "confidence": 58.5
+        },
+        "cards_35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "fh_over05": {
+          "pick": "over",
+          "confidence": 73.1
+        }
+      },
+      "expected_corners": 4.0,
+      "expected_cards": 1.0,
+      "red_card_probability": 0.05,
+      "reasoning": {
+        "winner": "Model favours West Ham United win (62%). xG: West Ham United 2.63 — Swansea City 1.39. Elo gap of 45 pts favours home. Home form: 52%, Away form: 38%.",
+        "over25": "Combined xG 4.02 goals expected. Poisson model gives Over 2.5 a 76% probability. West Ham United scores 1.7/game at home, Swansea City concedes 2.0/game away.",
+        "btts": "West Ham United scored in 89% of home games. Swansea City scored in 89% of away games. BTTS probability: 70%.",
+        "corners": "Expected 4.0 total corners. West Ham United avg 0.0 at home, Swansea City avg 0.0 away.",
+        "cards": "Expected 1.0 total cards. West Ham United avg 0.0 yellows at home, Swansea City avg 0.0 away."
+      },
+      "no_prediction_reason": null,
+      "data_freshness_score": 100.0,
+      "home_matches_used": 20,
+      "away_matches_used": 18,
+      "ml_used": false
+    },
+    {
+      "league_id": 140,
+      "league_name": "La Liga",
+      "home_team_id": "team_140_levante",
+      "home_team_name": "Levante",
+      "away_team_id": "team_140_espanyol",
+      "away_team_name": "Espanyol",
+      "match_date": "2027-01-15T20:00:00+00:00",
+      "season": 2025,
+      "referee_name": null,
+      "venue": "Estadi Ciutat de València",
+      "data_source": "espn",
+      "home_corners": null,
+      "away_corners": null,
+      "home_yellow_cards": null,
+      "away_yellow_cards": null,
+      "home_red_cards": null,
+      "away_red_cards": null,
+      "id": "140_team_140_levante_team_140_espanyol_20270115",
+      "api_fixture_id": "espn_401882731",
+      "fixture_date": "2027-01-15T20:00:00+00:00",
+      "league_country": "Spain",
+      "league_logo": null,
+      "round": "",
+      "home_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+      "away_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+      "status": "NS",
+      "is_featured": false,
+      "home_xg_adjustment": 1.0,
+      "away_xg_adjustment": 1.0,
+      "xg_home": 1.139,
+      "xg_away": 2.153,
+      "home_win_probability": 0.1821,
+      "draw_probability": 0.22728,
+      "away_win_probability": 0.59062,
+      "most_likely_score": "1-1",
+      "score_matrix": [
+        [
+          0.04935974134179407,
+          0.06866638195468588,
+          0.08678189673860902,
+          0.06229320385631459,
+          0.033536169920085145,
+          0.014443626248577575,
+          0.00518391385842324
+        ],
+        [
+          0.0306903344410508,
+          0.10371665679614865,
+          0.09882637257510977,
+          0.07093888938316475,
+          0.03819066127636295,
+          0.016448259863194616,
+          0.005903390241779377
+        ],
+        [
+          0.02426895085621435,
+          0.05226173061019706,
+          0.056271251743736386,
+          0.04039225561848159,
+          0.021745575183473212,
+          0.009365558477872639,
+          0.0033613614441247754
+        ],
+        [
+          0.009212414376189521,
+          0.01983838202361519,
+          0.021360383133226208,
+          0.01533276813452109,
+          0.008254549223228661,
+          0.0035551353692120846,
+          0.001275961811241419
+        ],
+        [
+          0.002622751776790088,
+          0.005647938702752822,
+          0.006081248685511098,
+          0.004365201479849101,
+          0.0023500499171834935,
+          0.0010121383196168184,
+          0.0003632631979950013
+        ],
+        [
+          0.0005973527982357928,
+          0.0012863634363762572,
+          0.0013850532677948237,
+          0.0009942097235149756,
+          0.0005352427577959494,
+          0.00023052263762632428,
+          8.273611316888423e-05
+        ],
+        [
+          0.00011337658431813361,
+          0.00024414967677193015,
+          0.0002628808453982681,
+          0.00018869937979851896,
+          0.00010158820020454488,
+          4.375281967250936e-05,
+          1.570317898995419e-05
+        ]
+      ],
+      "home_elo": 1431.8,
+      "away_elo": 1507.8,
+      "home_form": "DLLDL",
+      "away_form": "WDDDW",
+      "home_attack_strength": 1.167,
+      "away_attack_strength": 0.994,
+      "home_defense_strength": 1.615,
+      "away_defense_strength": 0.53,
+      "predictions": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "over15": {
+          "pick": "over",
+          "confidence": 74.7
+        },
+        "over25": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "over35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "corners_85": {
+          "pick": "under",
+          "confidence": 54.2
+        },
+        "corners_95": {
+          "pick": "under",
+          "confidence": 55.0
+        },
+        "cards_35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "fh_over05": {
+          "pick": "over",
+          "confidence": 60.4
+        }
+      },
+      "expected_corners": 4.0,
+      "expected_cards": 1.0,
+      "red_card_probability": 0.05,
+      "reasoning": {
+        "winner": "Model favours Espanyol win (59%). xG: Levante 1.14 — Espanyol 2.15. Elo gap of 76 pts favours away. Home form: 32%, Away form: 72%.",
+        "over25": "Combined xG 3.29 goals expected. Poisson model gives Over 2.5 a 64% probability. Levante scores 1.8/game at home, Espanyol concedes 0.8/game away.",
+        "btts": "Levante scored in 83% of home games. Espanyol scored in 100% of away games. BTTS probability: 61%.",
+        "corners": "Expected 4.0 total corners. Levante avg 0.0 at home, Espanyol avg 0.0 away.",
+        "cards": "Expected 1.0 total cards. Levante avg 0.0 yellows at home, Espanyol avg 0.0 away."
+      },
+      "no_prediction_reason": null,
+      "data_freshness_score": 100.0,
+      "home_matches_used": 12,
+      "away_matches_used": 11,
+      "ml_used": false
+    },
+    {
+      "league_id": 94,
+      "league_name": "Primeira Liga",
+      "home_team_id": "team_94_alverca",
+      "home_team_name": "Alverca",
+      "away_team_id": "team_94_fc_porto",
+      "away_team_name": "FC Porto",
+      "match_date": "2027-01-15T20:15:00+00:00",
+      "season": 2025,
+      "referee_name": null,
+      "venue": "Complexo Desportivo FC Alverca",
+      "data_source": "espn",
+      "home_corners": null,
+      "away_corners": null,
+      "home_yellow_cards": null,
+      "away_yellow_cards": null,
+      "home_red_cards": null,
+      "away_red_cards": null,
+      "id": "94_team_94_alverca_team_94_fc_porto_20270115",
+      "api_fixture_id": "espn_401885334",
+      "fixture_date": "2027-01-15T20:15:00+00:00",
+      "league_country": "Portugal",
+      "league_logo": null,
+      "round": "",
+      "home_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21613.png",
+      "away_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
+      "status": "NS",
+      "is_featured": false,
+      "home_xg_adjustment": 1.0,
+      "away_xg_adjustment": 1.0,
+      "xg_home": 1.471,
+      "xg_away": 1.56,
+      "home_win_probability": 0.34526,
+      "draw_probability": 0.27067,
+      "away_win_probability": 0.38406,
+      "most_likely_score": "1-1",
+      "score_matrix": [
+        [
+          0.06280683764452855,
+          0.061038247424686845,
+          0.058862980065969316,
+          0.03060795059289484,
+          0.011936789113214401,
+          0.0037241809810403966,
+          0.0009682617779369305
+        ],
+        [
+          0.05672209378366163,
+          0.12542201793099217,
+          0.08657223022618317,
+          0.04501638453421882,
+          0.017555931658785218,
+          0.005477307688691054,
+          0.0014240628229291983
+        ],
+        [
+          0.052322494874538314,
+          0.08162096123346302,
+          0.0636626878042506,
+          0.03310373346268845,
+          0.012910119022993301,
+          0.004027851985352898,
+          0.0010472141779519731
+        ],
+        [
+          0.02565095564427927,
+          0.0400144462006882,
+          0.031210453266384698,
+          0.016229012029101136,
+          0.006329149464589426,
+          0.0019746430835485087,
+          0.0005133937992276112
+        ],
+        [
+          0.009431481531640955,
+          0.014712727103592296,
+          0.011475627561723978,
+          0.00596717055504257,
+          0.00232713576500154,
+          0.0007260474047181874,
+          0.0001887673973251787
+        ],
+        [
+          0.002774254343277005,
+          0.004327723797333104,
+          0.0033755364412406323,
+          0.0017552331278881535,
+          0.0006845230499356666,
+          0.00021356561630397187,
+          5.552561070512514e-05
+        ],
+        [
+          0.000680035186357075,
+          0.0010608271971001152,
+          0.0008274236132807851,
+          0.00043024904696142743,
+          0.00016779274797092207,
+          5.234997073526573e-05,
+          1.361063707621272e-05
+        ]
+      ],
+      "home_elo": 1495.0,
+      "away_elo": 1645.6,
+      "home_form": "WWLLD",
+      "away_form": "WDWWW",
+      "home_attack_strength": 0.793,
+      "away_attack_strength": 1.56,
+      "home_defense_strength": 0.78,
+      "away_defense_strength": 1.039,
+      "predictions": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "over15": {
+          "pick": "over",
+          "confidence": 69.7
+        },
+        "over25": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "over35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "corners_85": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "corners_95": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "cards_35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "fh_over05": {
+          "pick": "over",
+          "confidence": 55.8
+        }
+      },
+      "expected_corners": 4.0,
+      "expected_cards": 1.0,
+      "red_card_probability": 0.05,
+      "reasoning": {
+        "winner": "Model favours FC Porto win (38%). xG: Alverca 1.47 — FC Porto 1.56. Elo gap of 151 pts favours away. Home form: 42%, Away form: 79%.",
+        "over25": "Combined xG 3.03 goals expected. Poisson model gives Over 2.5 a 58% probability. Alverca scores 1.2/game at home, FC Porto concedes 1.6/game away.",
+        "btts": "Alverca scored in 60% of home games. FC Porto scored in 100% of away games. BTTS probability: 62%.",
+        "corners": "Expected 4.0 total corners. Alverca avg 0.0 at home, FC Porto avg 0.0 away.",
+        "cards": "Expected 1.0 total cards. Alverca avg 0.0 yellows at home, FC Porto avg 0.0 away."
+      },
+      "no_prediction_reason": null,
+      "data_freshness_score": 100.0,
+      "home_matches_used": 10,
+      "away_matches_used": 15,
+      "ml_used": false
+    },
+    {
+      "league_id": 262,
+      "league_name": "Liga MX",
+      "home_team_id": "team_262_necaxa",
+      "home_team_name": "Necaxa",
+      "away_team_id": "team_262_tigres_uanl",
+      "away_team_name": "Tigres UANL",
+      "match_date": "2027-01-16T01:00:00+00:00",
+      "season": 2025,
+      "referee_name": null,
+      "venue": "Estadio Victoria",
+      "data_source": "espn",
+      "home_corners": null,
+      "away_corners": null,
+      "home_yellow_cards": null,
+      "away_yellow_cards": null,
+      "home_red_cards": null,
+      "away_red_cards": null,
+      "id": "262_team_262_necaxa_team_262_tigres_uanl_20270116",
+      "api_fixture_id": "espn_401944067",
+      "fixture_date": "2027-01-16T01:00:00+00:00",
+      "league_country": "Mexico",
+      "league_logo": null,
+      "round": "",
+      "home_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/229.png",
+      "away_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/232.png",
+      "status": "NS",
+      "is_featured": false,
+      "home_xg_adjustment": 1.0,
+      "away_xg_adjustment": 1.0,
+      "xg_home": 1.969,
+      "xg_away": 0.852,
+      "home_win_probability": 0.6207,
+      "draw_probability": 0.23694,
+      "away_win_probability": 0.14236,
+      "most_likely_score": "2-0",
+      "score_matrix": [
+        [
+          0.07283631010726387,
+          0.03789102950335656,
+          0.021688165132967074,
+          0.006157226569874113,
+          0.0013110182027963424,
+          0.0002233172625445216,
+          3.1699661405671215e-05
+        ],
+        [
+          0.1047218773139094,
+          0.11333421005734522,
+          0.04271064804579539,
+          0.012125467292960252,
+          0.00258179687852669,
+          0.00043978017248638896,
+          6.242635433508814e-05
+        ],
+        [
+          0.11595309740938192,
+          0.09875655517898228,
+          0.04205518183091785,
+          0.01193938174957032,
+          0.002542174894197723,
+          0.0004330310113702017,
+          6.146831768481886e-05
+        ],
+        [
+          0.07611573566980397,
+          0.06482731395371606,
+          0.027606516559761023,
+          0.00783743466638646,
+          0.0016687739835875176,
+          0.0002842569516009778,
+          4.034998913782055e-05
+        ],
+        [
+          0.03747380630183167,
+          0.03191621528442152,
+          0.013591424232127605,
+          0.0038585780720232954,
+          0.0008215819300988925,
+          0.00013994727700529914,
+          1.9865375587922678e-05
+        ],
+        [
+          0.014759483267313914,
+          0.01257056306616451,
+          0.0053531364526279,
+          0.0015197446992959599,
+          0.0003235893533833355,
+          5.511982093916348e-05,
+          7.824203290886939e-06
+        ],
+        [
+          0.0048443247834570645,
+          0.0041258822616296945,
+          0.0017569945449324807,
+          0.0004988072263770221,
+          0.00010620777813605812,
+          1.8091305081570118e-05,
+          2.568042608699533e-06
+        ]
+      ],
+      "home_elo": 1460.2,
+      "away_elo": 1466.1,
+      "home_form": "LDLWD",
+      "away_form": "LDLLW",
+      "home_attack_strength": 0.866,
+      "away_attack_strength": 0.568,
+      "home_defense_strength": 1.022,
+      "away_defense_strength": 1.407,
+      "predictions": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "over15": {
+          "pick": "over",
+          "confidence": 65.8
+        },
+        "over25": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "over35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "corners_85": {
+          "pick": "under",
+          "confidence": 54.7
+        },
+        "corners_95": {
+          "pick": "under",
+          "confidence": 55.5
+        },
+        "cards_35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "fh_over05": {
+          "pick": "over",
+          "confidence": 53.2
+        }
+      },
+      "expected_corners": 4.0,
+      "expected_cards": 1.0,
+      "red_card_probability": 0.05,
+      "reasoning": {
+        "winner": "Model favours Necaxa win (62%). xG: Necaxa 1.97 — Tigres UANL 0.85. Teams are closely matched on Elo. Home form: 56%, Away form: 16%.",
+        "over25": "Combined xG 2.82 goals expected. Poisson model gives Over 2.5 a 53% probability. Necaxa scores 1.3/game at home, Tigres UANL concedes 2.2/game away.",
+        "btts": "Necaxa scored in 83% of home games. Tigres UANL scored in 67% of away games. BTTS probability: 51%.",
+        "corners": "Expected 4.0 total corners. Necaxa avg 0.0 at home, Tigres UANL avg 0.0 away.",
+        "cards": "Expected 1.0 total cards. Necaxa avg 0.0 yellows at home, Tigres UANL avg 0.0 away."
+      },
+      "no_prediction_reason": null,
+      "data_freshness_score": 100.0,
+      "home_matches_used": 12,
+      "away_matches_used": 12,
+      "ml_used": false
+    },
+    {
+      "league_id": 262,
+      "league_name": "Liga MX",
+      "home_team_id": "team_262_puebla",
+      "home_team_name": "Puebla",
+      "away_team_id": "team_262_quer_taro",
+      "away_team_name": "Querétaro",
+      "match_date": "2027-01-16T03:00:00+00:00",
+      "season": 2025,
+      "referee_name": null,
+      "venue": "Estadio Cuauhtémoc",
+      "data_source": "espn",
+      "home_corners": null,
+      "away_corners": null,
+      "home_yellow_cards": null,
+      "away_yellow_cards": null,
+      "home_red_cards": null,
+      "away_red_cards": null,
+      "id": "262_team_262_puebla_team_262_quer_taro_20270116",
+      "api_fixture_id": "espn_401944073",
+      "fixture_date": "2027-01-16T03:00:00+00:00",
+      "league_country": "Mexico",
+      "league_logo": null,
+      "round": "",
+      "home_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/231.png",
+      "away_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/222.png",
+      "status": "NS",
+      "is_featured": false,
+      "home_xg_adjustment": 1.0,
+      "away_xg_adjustment": 1.0,
+      "xg_home": 1.5,
+      "xg_away": 1.363,
+      "home_win_probability": 0.39071,
+      "draw_probability": 0.27973,
+      "away_win_probability": 0.32956,
+      "most_likely_score": "1-1",
+      "score_matrix": [
+        [
+          0.07241714968418801,
+          0.06276895885287628,
+          0.053124970913275275,
+          0.02413131625847286,
+          0.008220998727468318,
+          0.0022405680437197293,
+          0.0005088742180197381
+        ],
+        [
+          0.0706046940064843,
+          0.1321283906969404,
+          0.07966934875616398,
+          0.03618874924336474,
+          0.012328695968828983,
+          0.0033600883693362567,
+          0.0007631378775645386
+        ],
+        [
+          0.06433935565135739,
+          0.08767590715242882,
+          0.05973843394279581,
+          0.027135394476032845,
+          0.00924442086239246,
+          0.0025194936349723874,
+          0.0005722233506346744
+        ],
+        [
+          0.03216236781570936,
+          0.04382799214982358,
+          0.02986242970187596,
+          0.013564614210495657,
+          0.0046211601128027585,
+          0.001259460561532853,
+          0.0002860466613246499
+        ],
+        [
+          0.01205814730005561,
+          0.016431762370123792,
+          0.011195866490491913,
+          0.005085574456327591,
+          0.001732541262403576,
+          0.0004721903889848583,
+          0.00010724312328948081
+        ],
+        [
+          0.0036166221875945335,
+          0.004928408559812218,
+          0.003357996726302428,
+          0.0015253256539114887,
+          0.0005196442715957633,
+          0.0001416249275345688,
+          3.2165626236286204e-05
+        ],
+        [
+          0.0009039500929895984,
+          0.0012318221657806323,
+          0.0008393084197215455,
+          0.00038124476242562164,
+          0.0001298815478270701,
+          3.5398186422029264e-05,
+          8.039579286742836e-06
+        ]
+      ],
+      "home_elo": 1461.6,
+      "away_elo": 1442.1,
+      "home_form": "LLLWD",
+      "away_form": "LLLLD",
+      "home_attack_strength": 0.649,
+      "away_attack_strength": 0.818,
+      "home_defense_strength": 1.136,
+      "away_defense_strength": 1.428,
+      "predictions": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "over15": {
+          "pick": "over",
+          "confidence": 67.2
+        },
+        "over25": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "over35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "corners_85": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "corners_95": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "cards_35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "fh_over05": {
+          "pick": "over",
+          "confidence": 53.9
+        }
+      },
+      "expected_corners": 4.0,
+      "expected_cards": 1.0,
+      "red_card_probability": 0.05,
+      "reasoning": {
+        "winner": "Model favours Puebla win (39%). xG: Puebla 1.50 — Querétaro 1.36. Teams are closely matched on Elo. Home form: 24%, Away form: 24%.",
+        "over25": "Combined xG 2.86 goals expected. Poisson model gives Over 2.5 a 54% probability. Puebla scores 1.0/game at home, Querétaro concedes 2.2/game away.",
+        "btts": "Puebla scored in 100% of home games. Querétaro scored in 80% of away games. BTTS probability: 59%.",
+        "corners": "Expected 4.0 total corners. Puebla avg 0.0 at home, Querétaro avg 0.0 away.",
+        "cards": "Expected 1.0 total cards. Puebla avg 0.0 yellows at home, Querétaro avg 0.0 away."
+      },
+      "no_prediction_reason": null,
+      "data_freshness_score": 100.0,
+      "home_matches_used": 12,
+      "away_matches_used": 13,
+      "ml_used": false
+    },
+    {
+      "league_id": 262,
+      "league_name": "Liga MX",
+      "home_team_id": "team_262_tijuana",
+      "home_team_name": "Tijuana",
+      "away_team_id": "team_262_am_rica",
+      "away_team_name": "América",
+      "match_date": "2027-01-16T03:00:00+00:00",
+      "season": 2025,
+      "referee_name": null,
+      "venue": "Estadio Caliente",
+      "data_source": "espn",
+      "home_corners": null,
+      "away_corners": null,
+      "home_yellow_cards": null,
+      "away_yellow_cards": null,
+      "home_red_cards": null,
+      "away_red_cards": null,
+      "id": "262_team_262_tijuana_team_262_am_rica_20270116",
+      "api_fixture_id": "espn_401943974",
+      "fixture_date": "2027-01-16T03:00:00+00:00",
+      "league_country": "Mexico",
+      "league_logo": null,
+      "round": "",
+      "home_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10125.png",
+      "away_team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/227.png",
+      "status": "NS",
+      "is_featured": false,
+      "home_xg_adjustment": 1.0,
+      "away_xg_adjustment": 1.0,
+      "xg_home": 1.718,
+      "xg_away": 1.278,
+      "home_win_probability": 0.46268,
+      "draw_probability": 0.26602,
+      "away_win_probability": 0.2713,
+      "most_likely_score": "1-1",
+      "score_matrix": [
+        [
+          0.06440873595266806,
+          0.0497150475567069,
+          0.04089117985379031,
+          0.01741338588527342,
+          0.0055615784823337564,
+          0.0014210288760127445,
+          0.0003025704352454947
+        ],
+        [
+          0.07180493240215242,
+          0.12430349471027177,
+          0.07026672896135903,
+          0.029922875071716613,
+          0.00955692472588924,
+          0.002441872580690448,
+          0.0005199320450310975
+        ],
+        [
+          0.07398099320502698,
+          0.09451374996719593,
+          0.06037259399928309,
+          0.025709487472932682,
+          0.008211230903819514,
+          0.0020980367820035597,
+          0.00044672132495510316
+        ],
+        [
+          0.042375906136050856,
+          0.05413695631358364,
+          0.03458108989444722,
+          0.014726253065293288,
+          0.004703347913664561,
+          0.0012017439330366262,
+          0.00025587951871377986
+        ],
+        [
+          0.01820451452856449,
+          0.0232570131852463,
+          0.014855893615015619,
+          0.00632633758951951,
+          0.002020538868297092,
+          0.0005162642379455273,
+          0.00010992478605724047
+        ],
+        [
+          0.006256467496538592,
+          0.00799289356668919,
+          0.005105624508060398,
+          0.0021742148321974636,
+          0.00069441213250472,
+          0.00017742799014295698,
+          3.777858783061519e-05
+        ],
+        [
+          0.0017918350909525054,
+          0.0022891427437233347,
+          0.0014622368229086366,
+          0.0006226891506678824,
+          0.0001988777256964118,
+          5.081488859827317e-05,
+          1.0819683695148885e-05
+        ]
+      ],
+      "home_elo": 1522.3,
+      "away_elo": 1510.8,
+      "home_form": "WDDLW",
+      "away_form": "DDLDL",
+      "home_attack_strength": 1.19,
+      "away_attack_strength": 1.533,
+      "home_defense_strength": 0.568,
+      "away_defense_strength": 0.893,
+      "predictions": {
+        "winner": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "over15": {
+          "pick": "over",
+          "confidence": 70.5
+        },
+        "over25": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "over35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "btts": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "corners_85": {
+          "pick": "under",
+          "confidence": 55.2
+        },
+        "corners_95": {
+          "pick": "under",
+          "confidence": 56.0
+        },
+        "cards_35": {
+          "pick": "no_pick",
+          "confidence": null
+        },
+        "fh_over05": {
+          "pick": "over",
+          "confidence": 56.7
+        }
+      },
+      "expected_corners": 4.0,
+      "expected_cards": 1.0,
+      "red_card_probability": 0.05,
+      "reasoning": {
+        "winner": "Model favours Tijuana win (46%). xG: Tijuana 1.72 — América 1.28. Teams are closely matched on Elo. Home form: 77%, Away form: 49%.",
+        "over25": "Combined xG 3.00 goals expected. Poisson model gives Over 2.5 a 57% probability. Tijuana scores 1.8/game at home, América concedes 1.4/game away.",
+        "btts": "Tijuana scored in 83% of home games. América scored in 75% of away games. BTTS probability: 61%.",
+        "corners": "Expected 4.0 total corners. Tijuana avg 0.0 at home, América avg 0.0 away.",
+        "cards": "Expected 1.0 total cards. Tijuana avg 0.0 yellows at home, América avg 0.0 away."
+      },
+      "no_prediction_reason": null,
+      "data_freshness_score": 100.0,
+      "home_matches_used": 13,
+      "away_matches_used": 15,
       "ml_used": false
     },
     {
@@ -93926,6 +95556,6 @@
       "ml_used": false
     }
   ],
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T12:01:09.366237"
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T12:18:51.442186"
 }

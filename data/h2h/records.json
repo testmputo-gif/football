@@ -7230,6 +7230,16 @@
       "avg_corners": null,
       "avg_cards": 0.0
     },
+    "team_188_macarthur_fc_team_188_western_sydney_wanderers_fc": {
+      "matches_played": 2,
+      "home_wins": 0,
+      "away_wins": 1,
+      "draws": 1,
+      "avg_goals": 2.0,
+      "btts_rate": 0.5,
+      "avg_corners": null,
+      "avg_cards": 0.0
+    },
     "team_98_gamba_osaka_team_98_machida_zelvia": {
       "matches_played": 2,
       "home_wins": 1,
@@ -7361,5 +7371,5 @@
       "avg_cards": 0.0
     }
   },
-  "last_updated": "2026-12-31T12:01:04.960642"
+  "last_updated": "2027-01-01T12:18:47.747294"
 }
