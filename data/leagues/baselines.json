@@ -145,16 +145,16 @@
     },
     "40": {
       "league_id": 40,
-      "sample_matches": 279,
-      "avg_goals_home": 1.5484,
-      "avg_goals_away": 1.2688,
-      "avg_goals_total": 2.8172,
+      "sample_matches": 291,
+      "avg_goals_home": 1.5773,
+      "avg_goals_away": 1.2577,
+      "avg_goals_total": 2.8351,
       "avg_corners": 10.0,
       "avg_cards": 0.0,
-      "home_win_rate": 0.4194,
-      "draw_rate": 0.2939,
-      "away_win_rate": 0.2867,
-      "home_advantage_factor": 1.2203
+      "home_win_rate": 0.4296,
+      "draw_rate": 0.2852,
+      "away_win_rate": 0.2852,
+      "home_advantage_factor": 1.2541
     },
     "2": {
       "league_id": 2,
@@ -210,16 +210,16 @@
     },
     "39": {
       "league_id": 39,
-      "sample_matches": 216,
-      "avg_goals_home": 1.5741,
-      "avg_goals_away": 1.2639,
-      "avg_goals_total": 2.838,
+      "sample_matches": 217,
+      "avg_goals_home": 1.5806,
+      "avg_goals_away": 1.2627,
+      "avg_goals_total": 2.8433,
       "avg_corners": 10.0,
       "avg_cards": 0.0,
-      "home_win_rate": 0.4398,
-      "draw_rate": 0.2731,
-      "away_win_rate": 0.287,
-      "home_advantage_factor": 1.2454
+      "home_win_rate": 0.4424,
+      "draw_rate": 0.2719,
+      "away_win_rate": 0.2857,
+      "home_advantage_factor": 1.2518
     },
     "140": {
       "league_id": 140,
@@ -327,17 +327,17 @@
     },
     "188": {
       "league_id": 188,
-      "sample_matches": 55,
-      "avg_goals_home": 1.5273,
-      "avg_goals_away": 1.3455,
-      "avg_goals_total": 2.8727,
+      "sample_matches": 57,
+      "avg_goals_home": 1.5263,
+      "avg_goals_away": 1.3684,
+      "avg_goals_total": 2.8947,
       "avg_corners": 10.0,
       "avg_cards": 0.0,
-      "home_win_rate": 0.4,
-      "draw_rate": 0.2909,
-      "away_win_rate": 0.3091,
-      "home_advantage_factor": 1.1351
+      "home_win_rate": 0.386,
+      "draw_rate": 0.2982,
+      "away_win_rate": 0.3158,
+      "home_advantage_factor": 1.1154
     }
   },
-  "last_updated": "2027-01-01T12:18:47.711739"
+  "last_updated": "2027-01-02T11:11:52.291632"
 }
